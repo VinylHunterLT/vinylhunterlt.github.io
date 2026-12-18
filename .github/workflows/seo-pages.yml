@@ -1,0 +1,102 @@
+name: Vinil.lt - SEO pages
+on:
+  schedule:
+    - cron: '12,42 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/seo-pages.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vinyl-seo-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out publication repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: public-site
+
+      - name: Load private generator temporarily
+        uses: actions/checkout@v4
+        with:
+          repository: VinylHunterLT/vinylhunter-engine
+          ref: main
+          token: ${{ secrets.ENGINE_READ_TOKEN }}
+          persist-credentials: false
+          path: engine
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate and validate static SEO pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          output="$RUNNER_TEMP/seo-output"
+          log="$RUNNER_TEMP/private-seo.log"
+          if ! python "$GITHUB_WORKSPACE/engine/generate_seo.py" --site "$GITHUB_WORKSPACE/public-site" --output "$output" > "$log" 2>&1; then
+            echo "::error::Private SEO generation failed; previous pages retained."
+            exit 1
+          fi
+          test -f "$output/albumai/index.html"
+          test -f "$output/atlikejai/index.html"
+          test -f "$output/sitemap.xml"
+          if find "$output" -type f ! -name '*.html' ! -name 'katalogas.css' ! -name 'manifest.json' ! -name 'sitemap.xml' | grep -q .; then
+            echo "::error::Unexpected output; refusing publication."
+            exit 1
+          fi
+          echo "Generated $(find "$output" -name index.html | wc -l) static pages."
+
+      - name: Publish only approved generated pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/public-site"
+          base=$(git rev-parse HEAD)
+          output="$RUNNER_TEMP/seo-output"
+          mkdir -p albumai atlikejai
+          rsync -r --delete "$output/albumai/" albumai/
+          rsync -r --delete "$output/atlikejai/" atlikejai/
+          cp "$output/sitemap.xml" sitemap.xml
+          git config user.name "Vinyl Hunter LT"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- albumai atlikejai sitemap.xml
+          if git diff --cached --quiet; then
+            echo "SEO pages unchanged."
+            exit 0
+          fi
+          git commit -qm "Refresh Vinil.lt album and artist pages"
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            if ! git diff --quiet "$base" origin/main -- records.json foreign_records.json stock_history.json albumai atlikejai sitemap.xml; then
+              echo "::error::Catalogue or pages changed concurrently; refusing stale publication."
+              exit 1
+            fi
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              echo "Static SEO pages published."
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "::error::SEO publication failed after retry."
+          exit 1
+
+      - name: Remove temporary private engine files and logs
+        if: always()
+        shell: bash
+        run: |
+          rm -rf "$GITHUB_WORKSPACE/engine" "$RUNNER_TEMP/seo-output"
+          rm -f "$RUNNER_TEMP/private-seo.log"
