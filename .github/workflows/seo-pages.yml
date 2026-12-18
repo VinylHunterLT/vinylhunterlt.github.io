@@ -55,6 +55,8 @@ jobs:
           test -s "$output/sitemap.xml"
           test -s "$output/albumai/manifest.json"
           test -s "$output/albumai/katalogas.css"
+          grep -q 'vhAnalyticsConsent' "$output/albumai/index.html"
+          grep -q 'vhAnalyticsConsent' "$output/atlikejai/index.html"
           if find "$output" -type f ! -name '*.html' ! -name 'katalogas.css' ! -name 'manifest.json' ! -name 'sitemap.xml' | grep -q .; then
             echo "::error::Unexpected output; refusing publication."
             exit 1
