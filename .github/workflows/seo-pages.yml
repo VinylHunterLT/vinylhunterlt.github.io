@@ -52,7 +52,9 @@ jobs:
           fi
           test -f "$output/albumai/index.html"
           test -f "$output/atlikejai/index.html"
-          test -f "$output/sitemap.xml"
+          test -s "$output/sitemap.xml"
+          test -s "$output/albumai/manifest.json"
+          test -s "$output/albumai/katalogas.css"
           if find "$output" -type f ! -name '*.html' ! -name 'katalogas.css' ! -name 'manifest.json' ! -name 'sitemap.xml' | grep -q .; then
             echo "::error::Unexpected output; refusing publication."
             exit 1
