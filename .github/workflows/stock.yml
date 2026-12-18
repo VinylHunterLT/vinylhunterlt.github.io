@@ -1,0 +1,83 @@
+name: Vinyl Stock Watch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/stock.yml'
+permissions:
+  contents: write
+concurrency:
+  group: vinyl-stock-watch
+  cancel-in-progress: false
+jobs:
+  stock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: public-site
+      - name: Load private engine temporarily
+        uses: actions/checkout@v4
+        with:
+          repository: VinylHunterLT/vinylhunter-engine
+          ref: main
+          token: ${{ secrets.ENGINE_READ_TOKEN }}
+          persist-credentials: false
+          path: engine
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Update stock without exposing engine logs
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd engine
+          cp ../public-site/{records,stock_history}.json .
+          if ! python -u stock_watch.py > "$RUNNER_TEMP/stock.log" 2>&1; then
+            echo "::error::Private stock scan failed; previous history retained."
+            exit 1
+          fi
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          old = json.loads(Path("../public-site/stock_history.json").read_text())
+          current = json.loads(Path("stock_history.json").read_text())
+          assert isinstance(current, dict) and set(old) <= set(current)
+          for key, entry in old.items():
+              previous = entry.get("observations", [])
+              assert current[key].get("observations", [])[:len(previous)] == previous
+          print("Stock history validated:", len(current))
+          PY
+      - name: Publish stock history only
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd public-site
+          base=$(git rev-parse HEAD)
+          cp ../engine/stock_history.json .
+          git config user.name "Vinyl Hunter LT"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stock_history.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update stock history from private engine"
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            if ! git diff --quiet "$base" origin/main -- stock_history.json; then
+              echo "::error::Stock history changed concurrently; refusing stale publication."
+              exit 1
+            fi
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+      - name: Remove temporary private engine and logs
+        if: always()
+        run: |
+          rm -rf "$GITHUB_WORKSPACE/engine"
+          rm -f "$RUNNER_TEMP/stock.log"

@@ -1,0 +1,702 @@
+
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#141414">
+<title>Vinil.lt – vinilinės plokštelės, kainų palyginimas | Vinyl Hunter LT</title>
+<meta name="description" content="Ieškok lietuviškų ir užsienio atlikėjų vinilinių plokštelių (LP), palygink Lietuvos parduotuvių kainas, atrask naujus leidimus ir stebėk pasiūlymus vienoje vietoje.">
+<link rel="canonical" href="https://vinil.lt/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="lt_LT">
+<meta property="og:site_name" content="Vinyl Hunter LT">
+<meta property="og:title" content="Vinil.lt – vinilinės plokštelės ir kainų palyginimas">
+<meta property="og:description" content="Lietuviški ir užsienio vinilai, nauji leidimai ir Lietuvos parduotuvių pasiūlymai vienoje vietoje.">
+<meta property="og:url" content="https://vinil.lt/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Vinyl Hunter LT","alternateName":"Vinil.lt","url":"https://vinil.lt/","inLanguage":"lt"}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#141414;color:white;font-family:Arial,sans-serif}
+header{padding:24px 18px;border-bottom:1px solid #333}
+h1{color:#dfb875;font-size:26px;margin:0}
+small,.subtitle{color:#aaa}
+nav{display:flex;gap:7px;padding:12px 15px;overflow:auto}
+button{background:#292929;color:white;border:0;padding:12px;border-radius:10px;cursor:pointer;white-space:nowrap}
+button.active{background:#dfb875;color:#141414}
+main{padding:16px;max-width:1100px;margin:auto}
+input,select{width:100%;padding:13px;border:1px solid #444;border-radius:10px;background:#222;color:white;font-size:16px}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.record{display:flex;gap:15px;background:#222;border:1px solid #333;border-radius:16px;padding:15px;margin-bottom:12px}
+.cover{width:110px;height:110px;object-fit:cover;border-radius:8px;background:#333}
+.info{flex:1;min-width:0}
+h3{margin:7px 0}
+.record-title h2{font-size:1.17em;font-weight:bold;margin:7px 0}
+p{margin:8px 0}
+.price{color:#dfb875;font-size:24px;font-weight:bold}
+.oldprice{color:#999;text-decoration:line-through;font-size:15px}
+.link{display:inline-block;background:#dfb875;color:#141414;padding:10px 15px;border-radius:8px;text-decoration:none;margin-top:10px}
+footer{text-align:center;padding:25px;color:#888;font-size:12px}
+#status{font-size:13px;color:#aaa;line-height:1.6}
+.tag{display:inline-block;background:#343434;border-radius:6px;padding:5px 8px;margin:3px 2px;font-size:12px}
+.discount{color:#7ed69a;font-size:13px}
+.shops{margin-top:10px;padding:12px;border:1px solid #444;border-radius:10px;background:#222}
+.shops summary{cursor:pointer}
+.shops label{display:flex;align-items:center;gap:8px;padding:7px 0}
+.shops input{width:auto;accent-color:#dfb875}
+.shops small{margin-left:auto}
+@media(max-width:450px){
+.cover{width:85px;height:85px}
+.record{gap:10px;padding:12px}
+h1{font-size:23px}
+}
+.viewbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0}
+.viewbuttons{display:flex;gap:5px}
+.viewbuttons button{padding:9px 12px}
+#results.grid-view{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.grid-view .record{flex-direction:column;gap:8px;margin:0;padding:12px;min-width:0}
+.grid-view .cover{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.grid-view .info{display:flex;flex-direction:column;align-items:flex-start;width:100%;overflow-wrap:anywhere}
+.grid-view .link{margin-top:auto;width:100%;text-align:center}
+.grid-view .info h2{font-size:16px}
+.grid-view .info p{font-size:14px}
+@media(max-width:800px){#results.grid-view{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){#results.grid-view{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid-view .record{padding:9px}.grid-view .link{font-size:12px;padding:9px 5px}}
+.brand-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px max(16px,calc((100% - 1068px)/2));background:linear-gradient(120deg,#1d1b17,#141414)}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand svg{flex-shrink:0}
+.brand h1{color:#fff;font-size:clamp(17px,4vw,28px);letter-spacing:1px;white-space:nowrap}
+.brand h1 span{color:#dfb875}
+.brand-country{color:#dfb875;font-size:10px;letter-spacing:5px;margin-top:3px}
+.brand .subtitle{font-size:12px;margin:5px 0 0}
+.language-buttons{display:flex;gap:5px;flex-shrink:0}
+.language-buttons button{padding:9px}
+@media(max-width:450px){.brand svg{width:40px;height:40px}.brand{gap:7px}.brand-header{gap:6px;padding:14px 10px}.brand h1{letter-spacing:0}.brand-country{letter-spacing:3px}.language-buttons button{padding:8px}}
+.record{background:#1e1e1e;border-color:#35312b;transition:border-color .15s,background .15s}
+.record:hover{border-color:#9c8050;background:#24221f}
+.record .cover{box-shadow:0 3px 12px #0005}
+.info>small:first-child{color:#dfb875;font-size:11px;letter-spacing:.3px}
+.info h2{line-height:1.3}
+.info p{color:#c5c5c5;line-height:1.4}
+.price{margin:8px 0;font-variant-numeric:tabular-nums}
+.tag{background:#302e29;color:#d4c9b5;font-size:11px}
+.link{font-weight:600;font-size:13px}
+.link:hover{background:#f0d19a}
+.grid-view .record{overflow:hidden;padding:10px}
+.grid-view .cover{border-radius:9px}
+.grid-view .info{flex:1}
+.grid-view .link{margin-top:12px}
+.grid-view .info>small:first-child{margin-top:3px}
+.cover-placeholder{display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#a78a58;font-size:40px;background:radial-gradient(circle,#dfb875 0 7%,#222 8% 15%,#333 16% 17%,#222 18% 29%,#333 30% 31%,#222 32% 45%,#333 46% 47%,#222 48%);border:1px solid #444}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #dfb875;outline-offset:3px}
+
+body{background:#101010}
+.brand-header{position:relative;isolation:isolate;overflow:hidden;padding:14px max(16px,calc((100% - 1400px)/2));background:linear-gradient(100deg,#181715,#101010)}
+.brand-header:before{content:"";position:absolute;z-index:-1;left:40%;top:-180px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,#141414 0 2%,#b89553 2.5% 13%,#76603c 13.5% 15%,#151515 16% 20%,transparent 21%),repeating-radial-gradient(circle,#242424 0 1px,#111 2px 5px);transform:rotate(-20deg) scaleY(.65);opacity:.65;mask-image:linear-gradient(90deg,transparent,#000 25%,#000 70%,transparent)}
+.brand svg{width:48px;height:48px}
+.catalog-nav{max-width:1432px;margin:auto;padding:12px 16px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.catalog-nav nav{padding:0;gap:6px;max-width:100%;flex-shrink:0}
+.catalog-nav nav+nav{border-left:1px solid #444;padding-left:12px}
+.catalog-nav button{padding:9px 12px;font-size:13px;border-radius:9px}
+.catalog-nav .viewbuttons{margin-left:auto}
+.viewbuttons button.active{background:#211c13;color:#dfb875;box-shadow:inset 0 0 0 1px #dfb875}
+main{max-width:1432px;padding:12px 16px}
+.searchbar{display:grid;grid-template-columns:minmax(200px,2fr) minmax(240px,1.8fr) minmax(160px,1fr);gap:10px;align-items:start}
+.searchfield{position:relative;color:#dfb875}
+.searchfield svg{position:absolute;left:12px;top:11px;pointer-events:none}
+.searchfield input{padding-left:38px}
+.searchbar input,.searchbar select{height:42px;font-size:14px;padding-top:8px;padding-bottom:8px}
+.searchbar .filters{margin:0;grid-template-columns:minmax(90px, .7fr) minmax(130px,1fr)}
+.searchbar .shops{margin:0;min-height:42px;padding:11px;font-size:13px}
+.viewbar{border-top:1px solid #282828;border-bottom:1px solid #282828;margin:12px 0;padding:8px 0;flex-wrap:wrap}
+.viewbar p{margin:0}
+#count{font-weight:bold;font-size:15px}
+#status{font-size:11px}
+.grid-view .record{background:linear-gradient(145deg,#222,#171717);padding:12px;border-radius:14px}
+.grid-view .cover{object-fit:contain;background:#151515}
+.grid-view .link{background:#211c13;color:#dfb875;border:1px solid #dfb875}
+.grid-view .link:hover{background:#dfb875;color:#141414}
+@media(max-width:1050px){.catalog-nav{gap:8px}.catalog-nav .viewbuttons{margin-left:0}.searchbar{grid-template-columns:1fr 1fr}.searchfield{grid-column:1/-1}}
+@media(max-width:600px){.brand-header:before{opacity:.3}.brand svg{width:40px;height:40px}.catalog-nav{padding:8px 10px 0;gap:7px}.catalog-nav nav{flex-shrink:1;overflow:auto}.catalog-nav nav+nav{border:0;padding:0}.catalog-nav button{padding:8px;font-size:12px}main{padding:10px}.searchbar{grid-template-columns:1fr;gap:6px}.searchfield{grid-column:auto}.viewbar{gap:5px}.grid-view .record{padding:8px}}
+.record{position:relative}.favorite-toggle{position:absolute;top:8px;right:8px;z-index:1;background:#171717e8;border:1px solid #555;color:#eee;font-size:23px;line-height:1;padding:5px 8px;border-radius:50%}.favorite-toggle.saved{color:#dfb875;border-color:#dfb875}.record:not(.grid-view .record) .info{padding-right:30px}#favoritesButton{white-space:nowrap} @media(max-width:600px){.brand-header{flex-wrap:wrap}.language-buttons{margin-left:auto}}
+.brand-header:before{left:32%;top:-290px;width:850px;height:850px;transform:rotate(-18deg) scaleY(.55);opacity:.95;background:radial-gradient(circle,#080808 0 1.2%,transparent 1.5%),radial-gradient(circle,#d5b16b 0 13%,#9a7436 13.2% 13.6%,#c9a45f 14% 16%,#161616 16.3% 17%,transparent 17.5%),conic-gradient(from 25deg,#0009,#aaa6 12%,#fff1 19%,#000b 30%,#0008 46%,#aaa5 55%,#fff2 61%,#000b 75%,#0009),repeating-radial-gradient(circle,#101010 0 2px,#383838 2.5px,#141414 3px 5px);mask-image:linear-gradient(90deg,transparent 0%,#000 24%,#000 65%,transparent 95%);box-shadow:inset 0 0 35px #000}.brand-header:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#181715 0%,transparent 38%,transparent 65%,#101010 92%);pointer-events:none}@media(max-width:600px){.brand-header:before{left:15%;opacity:.4}}
+.catalog-nav button{border-radius:999px;padding:9px 15px}.searchbar .shops{position:relative}.shop-popup{position:absolute;right:0;top:calc(100% + 5px);width:max(100%,240px);max-width:85vw;max-height:60vh;overflow:auto;z-index:20;background:#222;border:1px solid #555;border-radius:12px;padding:8px 12px;box-shadow:0 8px 24px #0009}.searchbar .shops label{padding:5px 0;min-height:26px}.searchbar .shops input[type=checkbox]{height:14px;width:14px;margin:0;flex-shrink:0}.shop-popup small{font-size:11px}.link{border-radius:10px}.language-buttons button{border-radius:12px}
+body{background:#101010;isolation:isolate}body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(10,10,10,.65),rgba(10,10,10,.25)),url('vinyl-header.webp') center center / cover no-repeat}.brand-header{background:rgba(16,16,16,.48)}.brand-header:before,.brand-header:after{display:none}.record,.grid-view .record{background:rgba(25,25,25,.86)}.record:hover,.grid-view .record:hover{background:rgba(35,32,28,.94)}.catalog-nav{background:transparent}@media(max-width:600px){body:before{background-position:center,65% center}}
+
+.record-title,.record-price,.record-meta,.record-action{display:contents}
+.record-title>small{color:#dfb875;font-size:11px;letter-spacing:.3px}
+@media(min-width:850px){
+#results:not(.grid-view) .record{align-items:center;padding:12px;gap:16px;margin-bottom:9px}
+#results:not(.grid-view) .cover{width:135px;height:135px;flex-shrink:0;object-fit:contain}
+#results:not(.grid-view) .info{display:grid;grid-template-columns:minmax(140px,1.5fr) minmax(85px,.65fr) minmax(140px,1.1fr) minmax(135px,.85fr);align-items:center;gap:14px;padding-right:30px}
+#results:not(.grid-view) .record-title,#results:not(.grid-view) .record-price,#results:not(.grid-view) .record-meta,#results:not(.grid-view) .record-action{display:block;min-width:0;overflow-wrap:anywhere}
+#results:not(.grid-view) .info p,#results:not(.grid-view) .info h2{margin:4px 0}
+#results:not(.grid-view) .record-meta .tag{display:inline-block;margin:2px}
+#results:not(.grid-view) .record-action .link{margin:0;text-align:center;padding:10px 12px}
+}
+ .searchbar{position:sticky;top:0;z-index:40;background:#171717f5;padding:8px 0;box-shadow:0 5px 12px #0005}
+#results .record{cursor:pointer}#results .record:focus-visible{outline:2px solid #dfb875}
+#albumDialog{color:#eee;background:#191919;border:1px solid #665437;border-radius:16px;width:min(760px,94vw);max-height:88dvh;padding:0;overflow:auto}#albumDialog::backdrop{background:#000b}body:has(#albumDialog[open]){overflow:hidden}
+.album-head{display:flex;gap:15px;align-items:center;padding:18px}.album-head .cover{flex-shrink:0}.album-close{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;background:#191919;padding:8px 12px}.album-content{padding:0 18px 18px}.album-offer{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #39342c}.album-offer>.cover{width:60px;height:60px;flex:0 0 60px;object-fit:cover}.album-offer>.offer-description{flex:1;min-width:0;overflow-wrap:anywhere}.album-offer .price{font-size:19px;white-space:nowrap}.album-offer .link{margin:0}.related-album{display:flex;align-items:center;text-align:left;gap:12px;width:100%;white-space:normal;margin:6px 0}.related-album .cover{width:55px;height:55px;flex-shrink:0}.related-album>span{flex:1}.album-note{color:#aaa;font-size:12px}
+@media(max-width:600px){.searchbar{grid-template-columns:1fr 1fr}.searchfield{grid-column:1/-1}.searchbar .filters{grid-template-columns:1fr 1fr}.searchbar .shops{min-width:0}.searchbar input,.searchbar select{font-size:12px}.album-offer{flex-wrap:wrap}.album-offer>.offer-description{flex-basis:calc(100% - 72px)}.album-offer .price{margin-left:72px}.album-offer .link{font-size:12px}}
+.offer-count{font-size:12px;color:#dfb875;margin:3px 0 6px;font-weight:600}
+.stock-count{font-size:12px;color:inherit;margin:3px 0;overflow-wrap:anywhere}
+.stock-panel{background:#191919eF;border:1px solid #665437;border-radius:14px;padding:16px;margin:12px 0}.stock-entry{border-top:1px solid #39342c;padding:14px 0;display:grid;grid-template-columns:85px 1fr minmax(150px,1fr);gap:14px;align-items:center}.stock-entry .cover{width:85px;height:85px}.stock-entry svg{width:100%;max-width:330px}.stock-entry button{margin-top:8px}.stock-entry small{display:block}.stock-entry .price{font-size:20px}@media(max-width:600px){.stock-entry{grid-template-columns:65px 1fr}.stock-entry .cover{width:65px;height:65px}.stock-entry .stock-chart{grid-column:1/-1}}[hidden]{display:none!important}
+.footer-contact{max-width:760px;margin:0 auto 18px;padding:18px;border:1px solid #554632;border-radius:12px;background:#1c1c1c;color:#ccc;font-size:14px;line-height:1.6}.footer-contact a,.footer-contact summary{color:#dfb875}.footer-contact summary{cursor:pointer;font-weight:bold}.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:12px}.footer-contact details p{text-align:left}.footer-contact details{margin:8px 0}
+
+/* Keep the footer below the viewport while the first catalog is loading. */
+main.catalog-loading::after{content:"";display:block;min-height:100vh;min-height:100svh}
+main.catalog-loading #catalogLayout{display:none}
+main.catalog-loading #count:empty{display:none}
+.catalog-layout{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:12px;align-items:start}.catalog-content{min-width:0}
+.weekly-top{position:sticky;top:66px;background:#191919ed;border:1px solid #665437;border-radius:12px;padding:8px;min-width:0}
+.weekly-top h2{font-size:13px;color:#dfb875;text-align:center;margin:4px 0 8px}.weekly-top-note{font-size:10px;color:#aaa;text-align:center;margin:0 0 8px}
+.top-card{display:flex;flex-direction:column;align-items:center;width:100%;white-space:normal;text-align:center;padding:7px;margin:0 0 6px;border:1px solid #39342c;border-radius:8px;background:#242424;gap:3px;overflow-wrap:anywhere}.top-card:hover{border-color:#dfb875}.top-card .cover{width:90px;height:90px;object-fit:contain}.top-card strong{font-size:12px}.top-card small{font-size:11px}.top-card .top-price{color:#dfb875;font-size:12px;font-weight:bold}
+#results.grid-view{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.grid-view .record{padding:7px;gap:5px;border-radius:10px}.grid-view .info h2{font-size:14px;margin:4px 0}.grid-view .info p{font-size:12px;margin:3px 0}.grid-view .price{font-size:18px;margin:4px 0}.grid-view .tag{font-size:10px;padding:3px 4px}.grid-view .link{font-size:11px;padding:7px 4px;margin-top:6px}.grid-view .record-action{display:block;width:100%}
+@media(min-width:850px){#results:not(.grid-view) .cover{width:105px;height:105px}#results:not(.grid-view) .record{gap:10px;padding:10px}#results:not(.grid-view) .info{grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,1fr) minmax(0,.9fr);gap:8px}#results:not(.grid-view) .record-action .link{font-size:12px;padding:8px 5px;overflow-wrap:anywhere}}
+@media(max-width:850px){.catalog-layout{display:flex;flex-direction:column;gap:8px}.catalog-content{width:100%;order:2}.weekly-top{position:static;width:100%;order:1}.top-items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.top-card{margin:0}.top-card .cover{width:65px;height:65px}}
+@media(max-width:600px){#results.grid-view{grid-template-columns:repeat(auto-fill,minmax(125px,1fr))}}
+.fresh-tag{color:#a7e7b6;background:#203b2a;font-weight:700;letter-spacing:.3px}
+@media(min-width:851px) and (max-height:850px){.weekly-top{padding:5px}.weekly-top h2{margin:2px 0 4px}.weekly-top-note{margin:0 0 4px}.top-card{padding:4px;gap:2px;margin-bottom:4px}.top-card .cover{width:72px;height:72px}}
+@media(min-width:851px) and (max-height:650px){.top-card .cover{width:clamp(35px,10dvh,60px);height:clamp(35px,10dvh,60px)}.top-card{padding:3px;gap:1px}.top-card small{font-size:10px}}
+@media(min-width:851px){.weekly-top{position:sticky;top:66px;max-height:calc(100dvh - 78px);overflow-y:auto;scrollbar-width:thin}}
+.discogs-search{display:inline-flex;align-items:center;justify-content:center;gap:8px;max-width:100%;margin:16px 0 0;padding:11px 14px;min-height:44px;background:#211c13;color:#dfb875;border:1px solid #977946;border-radius:10px;font-family:inherit;font-weight:600;font-size:13px;line-height:1.45;white-space:normal;text-align:center;text-decoration:none;cursor:pointer}
+.discogs-search:hover,.discogs-search:focus-visible{background:#dfb875;color:#141414}
+.catalog-empty{grid-column:1/-1;text-align:center;padding:26px 8px;color:#ddd}
+@media(max-width:600px){.discogs-search{width:100%}}
+</style>
+<script>
+(function(){
+const key="vhAnalyticsConsent",id="G-B3ZGD3BQLY";
+let started=false,allowed=false;
+window.vhTrack=function(name,params){if(allowed&&started&&typeof window.gtag==="function")window.gtag("event",name,params);};
+function read(){try{return localStorage.getItem(key)}catch{return null}}
+function start(){allowed=true;window["ga-disable-"+id]=false;if(started)return;started=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag("js",new Date());gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false});const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s)}
+function init(){
+const panel=document.getElementById("analyticsConsent");
+const show=()=>{panel.hidden=false};
+document.getElementById("analyticsSettings").onclick=show;
+function choose(value){try{localStorage.setItem(key,value)}catch{}panel.hidden=true;if(value==="yes"){start()}else{allowed=false;window["ga-disable-"+id]=true;document.cookie.split(";").forEach(v=>{const n=v.split("=")[0].trim();if(/^_ga($|_)/.test(n)){for(const d of ["","; domain="+location.hostname,"; domain=."+location.hostname])document.cookie=n+"=; Max-Age=0; path=/"+d}});if(started)location.reload()}}
+document.getElementById("analyticsAccept").onclick=()=>choose("yes");
+document.getElementById("analyticsReject").onclick=()=>choose("no");
+if(read()==="yes")start();else if(read()!=="no")show();
+}
+document.addEventListener("DOMContentLoaded",init);
+})();
+</script>
+</head>
+<body>
+
+<header class="brand-header">
+<a class="brand" href="./" aria-label="Pradinis puslapis" data-aria-label="Pradinis puslapis" style="text-decoration:none;color:inherit;cursor:pointer"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><circle cx="26" cy="26" r="21" stroke="#dfb875" stroke-width="3" fill="#222"/><circle cx="26" cy="26" r="15" stroke="#777" fill="none"/><circle cx="26" cy="26" r="7" fill="#dfb875"/><circle cx="26" cy="26" r="2" fill="#222"/><path d="M42 42L57 57" stroke="#dfb875" stroke-width="7" stroke-linecap="round"/></svg><div class="brand-text"><h1>VINYL <span>HUNTER</span></h1><div class="brand-country">LITHUANIA</div><p class="subtitle" data-i18n="Rask. Palygink. Klausyk.">Rask. Palygink. Klausyk.</p></div></a>
+<div class="language-buttons"><button id="favoritesButton" onclick="toggleFavorites()" aria-pressed="false">♡ <span data-i18n="Įsiminti">Įsiminti</span> <span id="favoritesCount">0</span></button><button id="stockButton" onclick="toggleStock()" data-i18n="Likučių stebėjimas">Likučių stebėjimas</button><button id="langLT" onclick="setLanguage('lt')">LT</button><button id="langEN" onclick="setLanguage('en')">EN</button></div>
+</header>
+
+<div class="catalog-nav"><nav>
+<button class="active" onclick="setCountry('lt',this)" data-i18n="🇱🇹 Lietuviškos">🇱🇹 Lietuviškos</button>
+<button onclick="setCountry('foreign',this)" data-i18n="🌍 Užsienio">🌍 Užsienio</button>
+<button onclick="setCountry('all',this)" data-i18n="Visos">Visos</button>
+</nav>
+
+<nav>
+<button class="active" onclick="setType('all',this)" data-i18n="Visos">Visos</button>
+<button onclick="setType('recent',this)" data-i18n="🕒 Nauji radiniai">🕒 Nauji radiniai</button>
+<button onclick="setType('nauji',this)" data-i18n="Naujos">Naujos</button>
+<button onclick="setType('naudoti',this)" data-i18n="Naudotos">Naudotos</button>
+<button onclick="setType('anonsai',this)" data-i18n="Anonsai">Anonsai</button>
+<button onclick="setType('discount',this)" data-i18n="Atpigusios">Atpigusios</button>
+</nav><div class="viewbuttons"><button id="viewList" onclick="setView('list')" data-i18n="☰ Sąrašas">☰ Sąrašas</button><button id="viewGrid" onclick="setView('grid')" data-i18n="▦ Tinklelis">▦ Tinklelis</button></div></div>
+
+<main class="catalog-loading">
+
+<div class="searchbar"><div class="searchfield"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input id="search" aria-label="Ieškoti atlikėjo ar albumo" data-aria-label="Ieškoti atlikėjo ar albumo" data-placeholder="Ieškoti atlikėjo ar albumo..." placeholder="Ieškoti atlikėjo ar albumo..." oninput="render();vhSearchChanged()"></div>
+
+<div class="filters">
+<input id="maxprice" aria-label="Kaina iki €" data-aria-label="Kaina iki €" type="number" min="0" data-placeholder="Kaina iki €" placeholder="Kaina iki €" oninput="render()">
+<select id="sort" aria-label="Rikiuoti albumus" data-aria-label="Rikiuoti albumus" onchange="render()">
+<option value="recent" data-i18n="Naujausi radiniai">Naujausi radiniai</option>
+<option value="cheap" data-i18n="Pigiausios">Pigiausios</option>
+<option value="expensive" data-i18n="Brangiausios">Brangiausios</option>
+<option value="artist" data-i18n="Pagal atlikėją">Pagal atlikėją</option>
+</select>
+</div>
+
+<details class="shops"><summary id="shopSummary" data-i18n="Parduotuvės: visos">Parduotuvės: visos</summary>
+<div class="shop-popup"><label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
+<div id="shopOptions"></div></div></details></div>
+<div class="viewbar"><p id="count"></p><p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p></div>
+<section id="stockPanel" class="stock-panel" hidden></section><div class="catalog-layout" id="catalogLayout" aria-busy="true"><div class="catalog-content"><div id="results"></div>
+<button id="more" style="width:100%;margin:12px 0" hidden data-i18n="Rodyti daugiau">Rodyti daugiau</button></div><aside class="weekly-top" id="weeklyTop" hidden><h2 data-i18n="Savaitės TOP 3">Savaitės TOP 3</h2><p class="weekly-top-note" data-i18n="Redakcijos atranka">Redakcijos atranka</p><div class="top-items" id="topItems"></div></aside></div>
+
+</main>
+
+<dialog id="albumDialog" aria-labelledby="albumDialogTitle"><div class="album-close"><button id="closeAlbum" aria-label="Close">✕</button></div><div id="albumDetails"></div></dialog>
+<footer>
+<section class="footer-contact"><details><summary><span data-i18n="Apie mus">Apie mus</span></summary><p><span data-i18n="Vinil.lt – nepriklausomas vinilų paieškos ir kainų palyginimo projektas. Prekių neparduodame. Kainas ir likučius prieš pirkdami patikrinkite pardavėjo svetainėje.">Vinil.lt – nepriklausomas vinilų paieškos ir kainų palyginimo projektas. Prekių neparduodame. Kainas ir likučius prieš pirkdami patikrinkite pardavėjo svetainėje.</span></p></details><div class="footer-links"><a href="mailto:vinylhunterlt@gmail.com"><span data-i18n="Susisiekite su mumis">Susisiekite su mumis</span></a><a href="mailto:vinylhunterlt@gmail.com?subject=Parduotuves%20pasiulymas"><span data-i18n="Pasiūlyti parduotuvę">Pasiūlyti parduotuvę</span></a><a href="mailto:vinylhunterlt@gmail.com?subject=Klaida%20Vinil.lt"><span data-i18n="Pranešti apie klaidą">Pranešti apie klaidą</span></a></div><p><a href="mailto:vinylhunterlt@gmail.com">vinylhunterlt@gmail.com</a></p><details id="privacy"><summary><span data-i18n="Privatumo politika">Privatumo politika</span></summary><p><span data-i18n="Su jūsų sutikimu Google Analytics matuoja apsilankymus ir sąveikas, įskaitant išorinių nuorodų paspaudimus. Sutikimą galite bet kada pakeisti slapukų nustatymuose. Google gali tvarkyti įrenginio, naršyklės ir apytikslės vietos duomenis.">Su jūsų sutikimu Google Analytics matuoja apsilankymus ir sąveikas, įskaitant išorinių nuorodų paspaudimus. Sutikimą galite bet kada pakeisti slapukų nustatymuose. Google gali tvarkyti įrenginio, naršyklės ir apytikslės vietos duomenis.</span></p><p><span data-i18n="Naršyklėje saugome jūsų kalbos, rodinio, mėgstamų įrašų ir slapukų pasirinkimus. Svetainės talpinimo paslaugų teikėjas GitHub gali tvarkyti techninius prisijungimo duomenis.">Naršyklėje saugome jūsų kalbos, rodinio, mėgstamų įrašų ir slapukų pasirinkimus. Svetainės talpinimo paslaugų teikėjas GitHub gali tvarkyti techninius prisijungimo duomenis.</span></p><p><span data-i18n="Jei parašysite el. paštu, jūsų adresą ir žinutę naudosime atsakymui bei užklausai spręsti. Dėl privatumo ir duomenų teisių kreipkitės nurodytu el. paštu.">Jei parašysite el. paštu, jūsų adresą ir žinutę naudosime atsakymui bei užklausai spręsti. Dėl privatumo ir duomenų teisių kreipkitės nurodytu el. paštu.</span></p><p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a></p></details></section>
+<p style="max-width:760px;margin:0 auto 12px;line-height:1.6;color:#aaa">Vinil.lt – vinilinių plokštelių paieška ir kainų palyginimas. Atrask lietuviškų bei užsienio atlikėjų LP, naujus leidimus ir Lietuvos muzikos parduotuvių pasiūlymus. Plokštelės perkamos tiesiogiai pardavėjų svetainėse.</p>
+VINYL HUNTER LT © 2026<br>
+<span data-i18n="Versija 0.5">Versija 0.5</span>
+<br><button id="analyticsSettings" type="button" style="margin-top:10px">Slapukų nustatymai / Cookie settings</button>
+</footer>
+<section id="analyticsConsent" hidden aria-label="Analitikos slapukai" style="position:fixed;bottom:12px;left:12px;right:12px;max-width:560px;margin:auto;z-index:9999;background:#222;color:#fff;border:1px solid #777;border-radius:12px;padding:16px;box-shadow:0 4px 24px #0008">
+<strong>Analitikos slapukai / Analytics cookies</strong>
+<p>Su tavo sutikimu naudojame „Google Analytics“ lankomumui ir nuorodų paspaudimams matuoti. Atsisakius svetainė veiks kaip įprastai. Pasirinkimą gali pakeisti puslapio apačioje.</p>
+<p style="font-size:13px">With your consent, Google Analytics measures visits and link clicks. You can decline or change your choice anytime.</p>
+<p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color:#dfb875">Google privatumo politika / Privacy policy</a></p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button id="analyticsReject" type="button" style="border:1px solid #888">Atmesti / Decline</button><button id="analyticsAccept" type="button" style="border:1px solid #888">Sutikti / Accept</button></div>
+</section>
+
+<script>
+const translations={"Apie mus":"About us","Susisiekite su mumis":"Contact us","Pasiūlyti parduotuvę":"Suggest a shop","Pranešti apie klaidą":"Report an error","Privatumo politika":"Privacy policy","Vinil.lt – nepriklausomas vinilų paieškos ir kainų palyginimo projektas. Prekių neparduodame. Kainas ir likučius prieš pirkdami patikrinkite pardavėjo svetainėje.":"Vinil.lt is an independent vinyl search and price comparison project. We do not sell products. Check prices and availability with the seller before buying.","Su jūsų sutikimu Google Analytics matuoja apsilankymus ir sąveikas, įskaitant išorinių nuorodų paspaudimus. Sutikimą galite bet kada pakeisti slapukų nustatymuose. Google gali tvarkyti įrenginio, naršyklės ir apytikslės vietos duomenis.":"With your consent, Google Analytics measures visits and interactions, including outbound link clicks. You can change consent in cookie settings at any time. Google may process device, browser and approximate location data.","Naršyklėje saugome jūsų kalbos, rodinio, mėgstamų įrašų ir slapukų pasirinkimus. Svetainės talpinimo paslaugų teikėjas GitHub gali tvarkyti techninius prisijungimo duomenis.":"Your browser stores language, display, favorites and cookie preferences. Hosting provider GitHub may process technical access data.","Jei parašysite el. paštu, jūsų adresą ir žinutę naudosime atsakymui bei užklausai spręsti. Dėl privatumo ir duomenų teisių kreipkitės nurodytu el. paštu.":"If you email us, we use your address and message to respond and resolve your request. Contact us at the listed email for privacy and data rights requests.","Būklė nenurodyta":"Condition unspecified","Įsiminti":"Saved","Įsiminti pasiūlymą":"Save offer","Pašalinti iš įsimintų":"Remove saved offer","Rask. Palygink. Klausyk.":"Find. Compare. Listen.","☰ Sąrašas":"☰ List","▦ Tinklelis":"▦ Grid","Nepraleisk savo plokštelės":"Never miss your record","🇱🇹 Lietuviškos":"🇱🇹 Lithuanian","🌍 Užsienio":"🌍 International","Visos":"All","🕒 Nauji radiniai":"🕒 New finds","Naujos":"New","Naudotos":"Used","Anonsai":"Announcements","Atpigusios":"Price drops","Ieškoti atlikėjo ar albumo...":"Search artist or album...","Kaina iki €":"Max price €","Naujausi radiniai":"Latest finds","Pigiausios":"Lowest price","Brangiausios":"Highest price","Pagal atlikėją":"By artist","Parduotuvės: visos":"Stores: all","Visos parduotuvės":"All stores","Kraunami duomenys...":"Loading data...","Rodyti daugiau":"Show more","Versija 0.5":"Version 0.5","Parduotuvės: ":"Stores: ","visos":"all"," iš ":" of ","Rasta plokštelių: ":"Records found: ","Albumo viršelis":"Album cover"," Atpigo":" Price dropped","🇱🇹 Lietuviška":"🇱🇹 Lithuanian","Būklė nepatikslinta":"Condition unspecified","Vinilas: ":"Vinyl: ","Viršelis: ":"Sleeve: ","Aptikta: ":"Found: ","Peržiūrėti pasiūlymą":"View offer","Plokštelių nerasta.":"No records found.","Rodyti daugiau (":"Show more (","LT tikrinimas: ":"Main scan: "," | Šaltiniai: ":" | Sources: "," | Klaidos: ":" | Errors: "," | Užsienio tikrinimas: ":" | International scan: "," | Iš viso: ":" | Total: "," | Užsienio duomenys neatnaujinti":" | International data not updated","Nepavyko atnaujinti visų duomenų.":"Could not update all data.","Nauja plokštelė":"New record","Naudota plokštelė":"Used record","Atlikėjų parduotuvės":"Artist stores","Nežinoma":"Unknown"};
+let lang="lt";try{if(localStorage.getItem("vhLang")==="en")lang="en";}catch{}
+function t(s){return lang==="en"?(translations[s]||s):s;}
+Object.assign(translations,{"Ieškoti atlikėjo ar albumo":"Search artist or album","Rikiuoti albumus":"Sort albums","Pradinis puslapis":"Home"});
+function applyLanguage(){document.querySelectorAll("[data-aria-label]").forEach(e=>e.setAttribute("aria-label",t(e.dataset.ariaLabel)));document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));document.querySelectorAll("[data-placeholder]").forEach(e=>e.placeholder=t(e.dataset.placeholder));document.getElementById("langLT").classList.toggle("active",lang==="lt");document.getElementById("langEN").classList.toggle("active",lang==="en");}
+function setLanguage(value){lang=value;try{localStorage.setItem("vhLang",lang);}catch{}applyLanguage();updateShops();render();showStatus();}
+
+let view="list";try{if(localStorage.getItem("vhView")==="grid")view="grid";}catch{}
+function applyView(){document.getElementById("results").classList.toggle("grid-view",view==="grid");for(const [id,value] of [["viewList","list"],["viewGrid","grid"]]){const b=document.getElementById(id);b.classList.toggle("active",view===value);b.setAttribute("aria-pressed",String(view===value));}}
+function setView(value){view=value;try{localStorage.setItem("vhView",view);}catch{}applyView();}
+let favorites=new Set();let favoritesOnly=false;
+try{const saved=JSON.parse(localStorage.getItem("vhFavorites")||"[]");if(Array.isArray(saved))favorites=new Set(saved);}catch{}
+function updateFavorites(){document.getElementById("favoritesCount").textContent=favorites.size;const b=document.getElementById("favoritesButton");b.classList.toggle("active",favoritesOnly);b.setAttribute("aria-pressed",String(favoritesOnly));}
+function toggleFavorites(){if(stockMode){stockMode=false;favoritesOnly=false;}favoritesOnly=!favoritesOnly;updateFavorites();render();}
+function toggleFavorite(id){const item=records.find(x=>String(x.id)===String(id))||favoriteMeta[id]||stockHistory[id];if(!favorites.has(id)&&item)vhAlbumEvent("add_to_wishlist",item);if(favorites.has(id))favorites.delete(id);else favorites.add(id);try{localStorage.setItem("vhFavorites",JSON.stringify([...favorites]));}catch{}updateFavorites();rememberFavorites();if(favoritesOnly||stockMode)render();else for(const b of document.querySelectorAll(".favorite-toggle")){if(b.dataset.id===id){b.classList.toggle("saved",favorites.has(id));b.textContent=favorites.has(id)?"♥":"♡";b.setAttribute("aria-pressed",String(favorites.has(id)));b.setAttribute("aria-label",t(favorites.has(id)?"Pašalinti iš įsimintų":"Įsiminti pasiūlymą"));}}}
+document.getElementById("results").addEventListener("click",e=>{const b=e.target.closest(".favorite-toggle");if(b){toggleFavorite(b.dataset.id);return;}if(e.target.closest("a,button"))return;const card=e.target.closest(".record");if(card)openAlbum(card.dataset.recordId);});
+document.getElementById("results").addEventListener("keydown",e=>{if(e.target.matches(".record")&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openAlbum(e.target.dataset.recordId);}});
+let records=[];
+let country="lt";
+let category="all";
+let excludedShops=new Set();
+try{const saved=JSON.parse(localStorage.getItem("vhExcludedShops")||"[]");if(Array.isArray(saved))excludedShops=new Set(saved);}catch{}
+function normalizeSearch(value){
+return String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+}
+function saveShops(){
+try{localStorage.setItem("vhExcludedShops",JSON.stringify([...excludedShops]));}catch{}
+}
+function updateShops(){
+const counts=new Map();
+for(const r of records){const name=r.source||"Nežinoma";counts.set(name,(counts.get(name)||0)+1);}
+const names=[...counts.keys()].sort((a,b)=>a.localeCompare(b,"lt"));
+const container=document.getElementById("shopOptions");
+container.replaceChildren();
+for(const name of names){
+const label=document.createElement("label");
+const cb=document.createElement("input");cb.type="checkbox";cb.checked=!excludedShops.has(name);
+cb.onchange=()=>{if(cb.checked)excludedShops.delete(name);else excludedShops.add(name);saveShops();updateShops();render();};
+const count=document.createElement("small");count.textContent=counts.get(name);
+label.append(cb,document.createTextNode(t(name)),count);container.append(label);
+}
+const selected=names.filter(n=>!excludedShops.has(n)).length;
+const all=document.getElementById("allShops");all.checked=selected===names.length;all.indeterminate=selected>0&&selected<names.length;
+document.getElementById("shopSummary").textContent=t("Parduotuvės: ")+(selected===names.length?t("visos"):selected+t(" iš ")+names.length);
+}
+function toggleAllShops(checked){
+excludedShops=new Set(checked?[]:records.map(r=>r.source||"Nežinoma"));saveShops();updateShops();render();
+}
+
+function safe(value){
+return String(value??"").replace(/[&<>"']/g,c=>({
+"&":"&amp;","<":"&lt;",">":"&gt;",
+'"':"&quot;","'":"&#39;"
+}[c]));
+}
+
+function offerLinkLabel(r){return safe(t("Peržiūrėti pasiūlymą")+": "+[r.artist,r.album,r.seller||r.source].filter(Boolean).join(" – "));}
+function safeUrl(value){
+try{
+const u=new URL(value);
+return u.protocol==="https:"?safe(u.href):"";
+}catch{return ""}
+}
+
+function activate(button){
+button.parentElement.querySelectorAll("button")
+.forEach(b=>b.classList.remove("active"));
+button.classList.add("active");
+}
+
+function setCountry(value,button){
+stockMode=false;
+country=value;
+activate(button);
+render();
+}
+
+function setType(value,button){
+stockMode=false;
+category=value;
+activate(button);
+render();
+}
+
+function price(r){
+return Number(r.price_value ??
+parseFloat(String(r.price).replace(",",".")));
+}
+
+Object.assign(translations,{"NAUJA":"NEW","Aptikta per paskutines 24 valandas":"Found in the last 24 hours"});
+function isRecent(r){
+const age=Date.now()-Date.parse(r.first_seen);
+return age>=0 && age<86400000;
+}
+
+function isDiscount(r){
+return r.previous_price &&
+price(r)<parseFloat(
+String(r.previous_price).replace(",",".")
+);
+}
+
+Object.assign(translations,{"Visi šio albumo pasiūlymai":"All offers for this album","Kiti atlikėjo albumai":"Other albums by this artist","Nuo ":"From ","Pasiūlymai: ":"Offers: ","Skirtingi leidimai gali skirtis. Patikrink pardavėjo informaciją.":"Editions may differ. Check the seller details.","Kitų albumų nerasta.":"No other albums found.","Uždaryti":"Close"});
+function artistKey(r){return normalizeSearch(r.artist).replace(/[^\p{L}\p{N}]+/gu," ").trim();}
+function albumKey(r){return normalizeSearch(r.album).replace(/\b(?:\d+\s*)?lp\b|\bviniline plokstele\b|\bvinilas\b|\bvinyl\b/gu," ").replace(/[^\p{L}\p{N}]+/gu," ").trim();}
+function comparable(r){return ["nauji","naudoti","unknown","nepatikslinta"].includes(r.type)&&Number.isFinite(price(r))&&price(r)>0&&safeUrl(r.url);}
+function albumCover(r){return safeUrl(r.image)?'<img class="cover" referrerpolicy="no-referrer" src="'+safeUrl(r.image)+'" alt="'+t("Albumo viršelis")+'">':'<div class="cover cover-placeholder"></div>';}
+const albumDialog=document.getElementById("albumDialog");
+document.getElementById("closeAlbum").onclick=()=>albumDialog.close();
+albumDialog.addEventListener("click",e=>{if(e.target===albumDialog){const b=albumDialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)albumDialog.close();}});
+document.getElementById("albumDetails").addEventListener("click",e=>{const b=e.target.closest("[data-related]");if(b)openAlbum(b.dataset.related);});
+function discogsUrl(term){
+const url=new URL("https://www.discogs.com/shop/list");
+url.searchParams.set("q",term.trim());
+url.searchParams.set("formatName","Vinyl");
+url.searchParams.set("shipsFrom","Lithuania");
+return url.href;
+}
+function discogsLabel(){
+return lang==="en"?"Search Discogs · Vinyl shipped from Lithuania":"Ieškoti „Discogs“ · Vinilai iš Lietuvos";
+}
+function discogsAlbumLink(r){
+const term=[r.artist,r.album].filter(Boolean).join(" ").replace(/[„“”"]/g,"").replace(/\s+/g," ").trim();
+return term?'<a class="discogs-search" target="_blank" rel="noopener noreferrer" href="'+safe(discogsUrl(term))+'">'+discogsLabel()+' <span aria-hidden="true">↗</span></a>':"";
+}
+function openAlbum(id){
+const r=records.find(x=>String(x.id)===id);if(!r)return;
+vhAlbumEvent("view_item",r);
+const sameArtist=records.filter(x=>comparable(x)&&artistKey(r)&&artistKey(x)===artistKey(r)).sort((a,b)=>price(a)-price(b));
+const key=albumKey(r);
+const offers=sameArtist.filter(x=>key&&albumKey(x)===key);
+if(comparable(r)&&!offers.some(x=>String(x.id)===id))offers.push(r);
+offers.sort((a,b)=>price(a)-price(b));
+const groups=new Map();for(const x of sameArtist){const k=albumKey(x);if(!k||k===key)continue;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x);}
+const money=x=>price(x).toLocaleString(lang==="en"?"en-GB":"lt-LT",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
+document.getElementById("closeAlbum").setAttribute("aria-label",t("Uždaryti"));
+document.getElementById("albumDetails").innerHTML=`<div class="album-head">${albumCover(r)}<div><small>${safe(r.artist)}</small><h2 id="albumDialogTitle">${safe(r.album)}</h2>${offers.length?'<div class="price">'+t("Nuo ")+money(offers[0])+'</div>':""}<small>${t("Pasiūlymai: ")}${offers.length}</small></div></div><div class="album-content"><h3>${t("Visi šio albumo pasiūlymai")}</h3><p class="album-note">${t("Skirtingi leidimai gali skirtis. Patikrink pardavėjo informaciją.")}</p>${offers.map(x=>`<div class="album-offer">${albumCover(x)}<div class="offer-description"><strong>${safe(t(x.seller||x.source))}</strong><p><small>${safe(t(x.type==="naudoti"?"Naudota plokštelė":"Nauja plokštelė"))} · ${safe(x.album)} ${safe(x.year||"")} ${safe(x.condition||"")} ${safe(x.sleeve_condition||"")}</small></p>${Number.isFinite(Date.parse(x.first_seen))?`<p><small>${t("Aptikta: ")}${safe(new Date(x.first_seen).toLocaleString(lang==="en"?"en-GB":"lt-LT"))}</small></p>`:""}</div><div><span class="price">${money(x)}</span><div class="stock-count">${t("Likutis: ")}${stockText(x)}</div></div><a class="link" href="${safeUrl(x.url)}" aria-label="${offerLinkLabel(x)}" target="_blank" rel="noopener noreferrer">${t("Peržiūrėti pasiūlymą")}</a></div>`).join("")}${discogsAlbumLink(r)}<h3 style="margin-top:24px">${t("Kiti atlikėjo albumai")}</h3>${[...groups.values()].map(g=>`<button class="related-album" data-related="${safe(g[0].id)}">${albumCover(g[0])}<span><strong>${safe(g[0].album)}</strong><br><small>${t("Pasiūlymai: ")}${g.length}</small></span><strong style="color:#dfb875">${t("Nuo ")}${money(g[0])}</strong> ›</button>`).join("")||'<p>'+t("Kitų albumų nerasta.")+'</p>'}</div>`;
+if(!albumDialog.open)albumDialog.showModal();albumDialog.scrollTop=0;
+}
+Object.assign(translations,{"Likutis: ":"Stock: ","Pigiausio pasiūlymo likutis: ":"Lowest-price offer stock: "," vnt.":" units"});
+function stockText(r){return Number.isInteger(r?.stock)&&r.stock>=0?String(r.stock)+t(" vnt."):"—";}
+
+function cheapestStock(r){return `<div class="stock-count">${t("Likutis: ")}${stockText(r)}</div>`;}
+let offerCounts=new Map();
+// Build the next snapshot separately so filters stay usable while refreshing.
+async function prepareCatalog(rows,ranking){
+const counts=new Map();
+const targets=(ranking||weeklyPicks).map(([a,b])=>({artist:normalizeSearch(a),album:normalizeSearch(b)}));
+const artists=new Set(targets.map(t=>t.artist));
+let start=performance.now();
+for(let i=0;i<rows.length;i++){
+const r=rows[i];
+const artist=normalizeSearch(r.artist);
+if(artists.has(artist)&&(ranking||r.type==="nauji")&&Number.isFinite(price(r))&&price(r)>0&&safeUrl(r.url)){
+const album=normalizeSearch(r.album);
+for(const target of targets){
+if(artist===target.artist&&(ranking?album===target.album:album.includes(target.album))&&
+(!target.best||price(r)<price(target.best)))target.best=r;
+}
+}
+let key=null;
+if(comparable(r)){
+const a=artistKey(r),b=albumKey(r);
+if(a&&b){
+key=JSON.stringify([a,b]);
+counts.set(key,(counts.get(key)||0)+1);
+}
+}
+r.offerKey=key;
+if(i%128===0&&performance.now()-start>12){
+if(window.scheduler?.yield)await window.scheduler.yield();
+else await new Promise(resolve=>setTimeout(resolve,0));
+start=performance.now();
+}
+}
+return {counts,picks:targets.map(t=>t.best).filter(Boolean).slice(0,3)};
+}
+function offerCount(r){return offerCounts.get(r.offerKey)||(comparable(r)?1:0);}
+let filteredItems=[];
+let shown=0;
+const PAGE_SIZE=50;
+Object.assign(translations,{"Savaitės TOP 3":"Weekly TOP 3","Redakcijos atranka":"Editor's picks","Pagal 7 dienų peržiūras":"By views over 7 days"});
+let weeklyRanking=null,weeklyAlbums=[];
+const weeklyPicks=[["SEL","tarp tavęs ir manęs"],["Lemon Joy","beprotiška ir keista"],["Lilas ir Innomine","2009"]];
+function renderWeeklyTop(){
+const panel=document.getElementById("weeklyTop"),layout=document.getElementById("catalogLayout");
+layout.hidden=stockMode;
+const live=weeklyRanking!==null;
+const picks=weeklyAlbums;
+const note=panel.querySelector(".weekly-top-note");note.dataset.i18n=live?"Pagal 7 dienų peržiūras":"Redakcijos atranka";note.textContent=t(note.dataset.i18n);
+panel.hidden=stockMode||favoritesOnly||!picks.length;
+layout.style.gridTemplateColumns=panel.hidden?"minmax(0,1fr)":"";
+document.getElementById("topItems").innerHTML=picks.map(r=>'<button type="button" class="top-card" data-top-id="'+safe(r.id)+'">'+albumCover(r)+'<strong>'+safe(r.artist)+'</strong><small>'+safe(r.album)+'</small><span class="top-price">'+safe(r.price)+'</span></button>').join("");
+}
+document.getElementById("topItems").addEventListener("click",e=>{const b=e.target.closest("[data-top-id]");if(!b)return;const r=records.find(x=>String(x.id)===b.dataset.topId);if(r){vhAlbumEvent("weekly_top_click",r);openAlbum(String(r.id));}});
+function render(){
+renderWeeklyTop();
+if(stockMode){renderStock();return;}
+document.getElementById("stockPanel").hidden=true;document.getElementById("results").hidden=false;document.getElementById("stockButton").classList.remove("active");
+const q=normalizeSearch(document.getElementById("search").value);
+
+const max=document.getElementById("maxprice").value;
+const sort=document.getElementById("sort").value;
+
+let items=records.filter(r=>{
+if(favoritesOnly)return favorites.has(String(r.id)) && (!q || normalizeSearch((r.artist||"")+" "+(r.album||"")).includes(q));
+if(excludedShops.has(r.source||"Nežinoma"))return false;
+if(country!=="all" &&
+r.country_group!==country)return false;
+
+if(category==="recent" && !isRecent(r))return false;
+if(category==="discount" && !isDiscount(r))return false;
+
+if(!["all","recent","discount"].includes(category)
+&&r.type!==category)return false;
+
+if(max!=="" && !(price(r)<=Number(max)))return false;
+
+return !q || (r.searchKey ??= normalizeSearch((r.artist||"")+" "+(r.album||""))).includes(q);
+});
+
+const offerTotal=items.length;
+if(!favoritesOnly){
+const eligible=new Map();
+for(const r of records){
+if(!r.offerKey||excludedShops.has(r.source||"Nežinoma"))continue;
+if(country!=="all"&&r.country_group!==country)continue;
+if(!["all","recent","discount"].includes(category)&&r.type!==category)continue;
+const k=r.offerKey;
+if(!eligible.has(k)||price(r)<price(eligible.get(k)))eligible.set(k,r);
+}
+const seen=new Set();
+items=items.map(r=>eligible.get(r.offerKey)||r).filter(r=>{const k=String(r.id);if(seen.has(k))return false;seen.add(k);return true;});
+}
+items.sort((a,b)=>{
+if(sort==="cheap")return price(a)-price(b);
+if(sort==="expensive")return price(b)-price(a);
+if(sort==="artist")return String(a.artist)
+.localeCompare(String(b.artist),"lt");
+return String(b.first_seen||"")
+.localeCompare(String(a.first_seen||""));
+});
+
+document.getElementById("count").textContent=
+favoritesOnly?t("Rasta plokštelių: ")+items.length:(lang==="en"?"Albums found: ":"Rasta albumų: ")+items.length+" | "+(lang==="en"?"Offers: ":"Pasiūlymų: ")+offerTotal;
+
+filteredItems=items;
+shown=0;
+document.getElementById("results").replaceChildren();
+appendPage();
+}
+function appendPage(){
+const results=document.getElementById("results");
+const items=filteredItems.slice(shown,shown+PAGE_SIZE);
+results.insertAdjacentHTML("beforeend",items.map(r=>`
+<div class="record" tabindex="0" data-record-id="${safe(r.id)}" aria-label="${safe(r.artist+" – "+r.album)}">
+<button class="favorite-toggle ${favorites.has(String(r.id))?"saved":""}" data-id="${safe(r.id)}" aria-pressed="${favorites.has(String(r.id))}" aria-label="${t(favorites.has(String(r.id))?"Pašalinti iš įsimintų":"Įsiminti pasiūlymą")}">${favorites.has(String(r.id))?"♥":"♡"}</button>
+
+${safeUrl(r.image)?`
+<img class="cover" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+src="${safeUrl(r.image)}"
+alt="${t("Albumo viršelis")}">`:`<div class="cover cover-placeholder" role="img" aria-label="${t("Albumo viršelis")}"></div>`}
+
+<div class="info">
+
+<div class="record-title"><small>${safe(t(r.seller||r.source))}</small>
+
+<h2>${safe(r.artist)}</h2>
+<p>${safe(r.album)}</p>
+
+</div><div class="record-price">${isDiscount(r)?`
+<span class="oldprice">${safe(r.previous_price)}</span>
+<span class="discount">${t(" Atpigo")}</span>`:""}
+
+<div class="price">${safe(r.price)}</div>
+${offerCount(r)?`<div class="offer-count">${t("Pasiūlymai: ")}${offerCount(r)}</div>${cheapestStock(r)}`:""}
+
+</div><div class="record-meta">${r.country_group==="lt"?
+`<span class="tag">${t("🇱🇹 Lietuviška")}</span>`:""}
+
+${r.year?`<span class="tag">${safe(r.year)}${lang==="lt"?" m.":""}</span>`:""}
+
+<span class="tag">${safe(t(r.label||"Būklė nepatikslinta"))}</span>
+
+${r.condition?`
+<span class="tag">${t("Vinilas: ")}${safe(r.condition)}</span>`:""}
+
+${r.sleeve_condition?`
+<span class="tag">${t("Viršelis: ")}${safe(r.sleeve_condition)}</span>`:""}
+
+${r.record_label?`
+<p><small>${safe(r.record_label)}</small></p>`:""}
+
+${isRecent(r)?`<span class="tag fresh-tag" title="${t("Aptikta per paskutines 24 valandas")}">${t("NAUJA")}</span>`:""}
+
+</div><div class="record-action">${safeUrl(r.url)?`
+<a class="link" href="${safeUrl(r.url)}" aria-label="${offerLinkLabel(r)}"
+target="_blank" rel="noopener noreferrer">
+${t("Peržiūrėti pasiūlymą")}</a>`:""}</div>
+
+</div>
+</div>
+`).join(""));
+shown+=items.length;
+if(!filteredItems.length){
+const empty=document.createElement("div");
+empty.className="catalog-empty";
+empty.textContent=t("Plokštelių nerasta.");
+const term=document.getElementById("search").value.trim();
+if(term && records.length && !favoritesOnly){
+const button=document.createElement("button");
+button.type="button";
+button.className="discogs-search";
+button.textContent=discogsLabel()+" ↗";
+button.onclick=()=>window.open(discogsUrl(term),"_blank","noopener,noreferrer");
+empty.append(document.createElement("br"),button);
+}
+results.replaceChildren(empty);
+}
+const more=document.getElementById("more");
+more.hidden=shown>=filteredItems.length;
+more.textContent=t("Rodyti daugiau (")+shown+t(" iš ")+filteredItems.length+")";
+}
+document.getElementById("more").onclick=appendPage;
+if("IntersectionObserver" in window){
+const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)&&!document.getElementById("more").hidden)appendPage();},{rootMargin:"200px"});
+observer.observe(document.getElementById("more"));
+}
+
+Object.assign(translations,{"Likučių stebėjimas":"Stock watch","Mano stebimi":"My watchlist","Visi stebimi":"All tracked","Likutis nežinomas":"Stock unknown","Kataloge šiuo metu nėra":"Not currently in catalog","Paskutinis matavimas":"Last observation","Pašalinti":"Remove","Likučių istorija dar nekaupiama":"No stock history yet","Dar nepasirinkai stebimų vinilų.":"No saved records yet.","Nepavyko gauti likučių istorijos":"Stock history unavailable"});
+let stockMode=false, stockAll=false, stockHistory={}, stockError=false;
+let favoriteMeta={};try{favoriteMeta=JSON.parse(localStorage.getItem("vhFavoriteMeta")||"{}")||{};}catch{}
+function rememberFavorites(){for(const r of records)if(favorites.has(String(r.id)))favoriteMeta[r.id]={id:r.id,artist:r.artist,album:r.album,source:r.source,image:r.image,url:r.url};try{localStorage.setItem("vhFavoriteMeta",JSON.stringify(favoriteMeta));}catch{}}
+function toggleStock(){stockMode=!stockMode;favoritesOnly=false;updateFavorites();render();}
+function stockChart(points){const p=(points||[]).filter(x=>Number.isFinite(x.stock)&&Number.isFinite(Date.parse(x.at))).sort((a,b)=>Date.parse(a.at)-Date.parse(b.at)).slice(-168);if(!p.length)return "";const last=p[p.length-1],cut=Date.parse(last.at)-86400000,baseline=p.filter(x=>Date.parse(x.at)<=cut).pop();const delta=baseline?last.stock-baseline.stock:null;const lo=0,hi=Math.max(1,...p.map(x=>x.stock))*1.12;const start=Date.parse(p[0].at),end=Date.parse(last.at);const coords=p.map(x=>[44+280*(end>start?(Date.parse(x.at)-start)/(end-start):.5),12+90*(hi-x.stock)/(hi-lo)]);const fmt=x=>new Date(x).toLocaleString(lang==="en"?"en-GB":"lt-LT",{month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"});const grid=[0,0.5,1].map(f=>{const y=102-90*f;return '<line x1="44" x2="324" y1="'+y+'" y2="'+y+'" stroke="#555" stroke-dasharray="3 4"/><text x="38" y="'+(y+4)+'" text-anchor="end" fill="#aaa" font-size="10">'+Math.round(hi*f)+'</text>';}).join("");return '<small>'+ (lang==="en"?"24h stock change: ":"Likučio pokytis per 24 val.: ")+(delta===null?(lang==="en"?"not enough history":"dar nepakanka duomenų"):(delta>0?"+":"")+delta+t(" vnt."))+'</small><svg viewBox="0 0 340 132" role="img" aria-label="'+safe(t("Likučių stebėjimas"))+'">'+grid+'<polyline fill="none" stroke="#dfb875" stroke-width="2" points="'+coords.map(x=>x.join(",")).join(" ")+'"/>'+coords.map((xy,i)=>'<circle cx="'+xy[0]+'" cy="'+xy[1]+'" r="3" fill="#dfb875"><title>'+safe(fmt(p[i].at))+': '+p[i].stock+t(" vnt.")+'</title></circle>').join("")+'<text x="'+coords[coords.length-1][0]+'" y="'+Math.max(10,coords[coords.length-1][1]-7)+'" text-anchor="middle" fill="#dfb875" font-size="11">'+last.stock+'</text><text x="44" y="122" fill="#aaa" font-size="10">'+safe(fmt(p[0].at))+'</text>'+(p.length>1?'<text x="324" y="122" text-anchor="end" fill="#aaa" font-size="10">'+safe(fmt(last.at))+'</text>':"")+'</svg>';}
+function renderStock(){rememberFavorites();const panel=document.getElementById("stockPanel");panel.hidden=false;document.getElementById("results").hidden=true;document.getElementById("more").hidden=true;document.getElementById("stockButton").classList.add("active");const map=new Map(records.map(r=>[String(r.id),r]));const q=normalizeSearch(document.getElementById("search").value);const ids=(stockAll?Object.keys(stockHistory):[...favorites]).filter(id=>{const r=map.get(id)||stockHistory[id]||favoriteMeta[id]||{};return !q||normalizeSearch((r.artist||"")+" "+(r.album||"")).includes(q);});document.getElementById("count").textContent=t("Rasta plokštelių: ")+ids.length;panel.innerHTML='<h2>'+t("Likučių stebėjimas")+'</h2><button class="'+(!stockAll?"active":"")+'" onclick="stockAll=false;renderStock()">'+t("Mano stebimi")+' ('+favorites.size+')</button> <button class="'+(stockAll?"active":"")+'" onclick="stockAll=true;renderStock()">'+t("Visi stebimi")+' ('+Object.keys(stockHistory).length+')</button>'+(stockError?'<p>'+t("Nepavyko gauti likučių istorijos")+'</p>':"")+(ids.length?"":'<p>'+t("Dar nepasirinkai stebimų vinilų.")+'</p>')+ids.map(id=>{const h=stockHistory[id]||{},live=map.get(id),r=live||favoriteMeta[id]||h;const points=[...(h.observations||[])];if(live?.source==="GreenLP"&&Number.isInteger(live.stock)&&!live.stock_stale&&live.stock_checked_at&&Date.parse(live.stock_checked_at)>Date.parse(points.at(-1)?.at||"1970-01-01"))points.push({at:live.stock_checked_at,stock:live.stock});const stock=Number.isInteger(live?.stock)&&!live.stock_stale?live.stock:Number.isInteger(h.stock)?h.stock:null;return '<article class="stock-entry">'+albumCover(r)+'<div><small>'+safe(r.source||h.source||"")+'</small><h3>'+safe(r.artist||h.artist||id)+'</h3><p>'+safe(r.album||h.album||"")+'</p><div class="price">'+(stock===null?t("Likutis nežinomas"):stock+t(" vnt."))+'</div>'+(!live?'<small>'+t("Kataloge šiuo metu nėra")+'</small>':"")+((points.at(-1)?.at||h.last_checked)?'<small>'+t("Paskutinis matavimas")+': '+safe(new Date(points.at(-1)?.at||h.last_checked).toLocaleString(lang==="en"?"en-GB":"lt-LT"))+'</small>':"")+(safeUrl(r.url||h.url)?'<a class="link" target="_blank" rel="noopener noreferrer" href="'+safeUrl(r.url||h.url)+'" aria-label="'+offerLinkLabel(r)+'">'+t("Peržiūrėti pasiūlymą")+'</a> ':"")+'<button data-stock-id="'+safe(id)+'">'+(favorites.has(id)?"♥ "+t("Pašalinti"):"♡ "+t("Įsiminti"))+'</button></div><div class="stock-chart">'+(stockChart(points)||'<small>'+ (points.length?safe(new Date(points[0].at).toLocaleString())+": "+points[0].stock+t(" vnt."):t("Likučių istorija dar nekaupiama"))+'</small>')+'</div></article>';}).join("");}
+document.getElementById("stockPanel").addEventListener("click",e=>{const b=e.target.closest("[data-stock-id]");if(b){toggleFavorite(b.dataset.stockId);renderStock();}});
+let lastStatus=null;
+function showStatus(){
+if(!lastStatus)return;
+const {s,foreignCheck,foreignError}=lastStatus;
+document.getElementById("status").textContent=
+t("LT tikrinimas: ")+
+new Date(s.last_check).toLocaleString(lang==="en"?"en-GB":"lt-LT")+
+t(" | Šaltiniai: ")+(s.checked_sources||[]).length+
+t(" | Klaidos: ")+(s.errors||[]).length+
+(foreignCheck?
+t(" | Užsienio tikrinimas: ")+
+new Date(foreignCheck).toLocaleString(lang==="en"?"en-GB":"lt-LT"):"")+
+t(" | Iš viso: ")+records.length+
+(foreignError?t(" | Užsienio duomenys neatnaujinti"):"");
+
+}
+async function load(){
+try{
+const base="https://raw.githubusercontent.com/VinylHunterLT/vinylhunterlt.github.io/main/";
+
+const readJson=async name=>{
+const response=await fetch(base+name+".json",{cache:"no-store",signal:window.AbortSignal?.timeout?.(30000)});
+if(!response.ok)throw Error(name);
+return response.json();
+};
+// Start independent requests together. A failed auxiliary feed must not discard the catalog.
+const [main,foreign,history,ranking,status]=await Promise.allSettled(
+["records","foreign_records","stock_history","weekly_top","status"].map(readJson)
+);
+if(!Array.isArray(main.value))throw Error("Duomenys nepasiekiami");
+const mainRecords=main.value;
+const foreignError=!Array.isArray(foreign.value?.records);
+const foreignRecords=foreignError?records.filter(r=>r.country_group==="foreign"):foreign.value.records;
+const foreignCheck=foreignError?"":foreign.value.last_check;
+
+const merged=new Map();
+
+for(const r of foreignRecords){
+merged.set(r.id,r);
+}
+
+for(const r of mainRecords){
+merged.set(r.id,r);
+}
+
+// Exclude legacy CD offers from Vinilo namai before counts, filters and ranking.
+const nextRecords=Array.from(merged.values()).filter(r=>{
+if(r.source!=="Vinilo namai")return true;
+try{return !/^CD(?:N)?[-_]?\d/i.test(decodeURIComponent(String(r.image||"").split(/[?#]/,1)[0].split("/").pop()));}catch{return true;}
+});
+const artistCountryKey=v=>String(v||"").toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").replace(/[^\p{L}\p{N}]/gu,"");
+const ltArtists=new Set(["sel","natalijabunke","akli","lilasirinnomine",...nextRecords.filter(r=>r.country_group==="lt").map(r=>artistCountryKey(r.artist))]);
+for(const k of ["","various","variousartists","va","unknown","nezinomas","ivairusatlikejai","soundtrack"])ltArtists.delete(k);
+for(const r of nextRecords)if(r.country_group==="foreign"&&ltArtists.has(artistCountryKey(r.artist)))r.country_group="lt";
+
+const w=ranking.value;
+const nextRanking=Array.isArray(w?.albums)&&w.albums.length&&w.albums.every(a=>Array.isArray(a)&&a.length===2&&a.every(v=>typeof v==="string"))&&Date.now()-Date.parse(w.updated_at)<48*3600000?w.albums:null;
+const prepared=await prepareCatalog(nextRecords,nextRanking);
+records=nextRecords;
+offerCounts=prepared.counts;
+weeklyAlbums=prepared.picks;
+weeklyRanking=nextRanking;
+stockError=history.status!=="fulfilled";
+if(!stockError)stockHistory=history.value;
+rememberFavorites();
+
+updateShops();
+render();
+
+const s=status.value;
+if(!s){lastStatus=null;throw Error("Būsena nepasiekiama");}
+lastStatus={s,foreignCheck,foreignError};showStatus();
+}catch(e){
+document.getElementById("status").textContent=
+t("Nepavyko atnaujinti visų duomenų.");
+}finally{
+document.querySelector("main").classList.remove("catalog-loading");
+document.getElementById("catalogLayout").removeAttribute("aria-busy");
+}
+}
+
+function vhAlbumEvent(name,r){
+const artist=String(r.artist||"").slice(0,100),album=String(r.album||"").slice(0,100),shop=String(r.seller||r.source||"").slice(0,100);
+window.vhTrack(name,{artist_name:artist,album_name:album,shop_name:shop,items:[{item_id:String(r.id||"").slice(0,100),item_name:album||"Unknown",item_brand:artist,item_category:"Vinyl",affiliation:shop}]});
+}
+let vhSearchTimer;
+function vhSearchChanged(){
+clearTimeout(vhSearchTimer);
+vhSearchTimer=setTimeout(()=>{
+const q=normalizeSearch(document.getElementById("search").value);
+if(q.length<2||stockMode||!records.length)return;
+// Only send catalog-derived names, never arbitrary visitor text.
+const match=records.find(r=>normalizeSearch(r.artist)===q)||records.find(r=>normalizeSearch(r.album)===q);
+const term=match?(normalizeSearch(match.artist)===q?match.artist:match.album):"(unclassified)";
+window.vhTrack("search",{search_term:String(term).slice(0,100),result_count:filteredItems.length,search_found:filteredItems.length?"yes":"no"});
+},1500);
+}
+document.addEventListener("click",e=>{
+const a=e.target.closest("a.link[href]");if(!a)return;
+let url;try{url=new URL(a.href);if(!["http:","https:"].includes(url.protocol))return;}catch{return;}
+const r=records.find(x=>x.url===a.getAttribute("href")||x.url===a.href)||Object.values(stockHistory).find(x=>x.url===a.href);
+if(r)vhAlbumEvent("shop_click",r);
+else window.vhTrack("shop_click",{shop_name:url.hostname.slice(0,100)});
+},true);
+applyLanguage();
+applyView();
+updateFavorites();
+load();
+setInterval(load,300000);
+</script>
+</body>
+</html>

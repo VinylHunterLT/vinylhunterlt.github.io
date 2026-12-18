@@ -1,0 +1,195 @@
+name: Vinyl Hunter LT - free runner
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+    - cron: '17,27,47,57 * * * *'
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Task
+        type: choice
+        options:
+          - catalogue
+          - greenlp
+          - access-test
+        default: catalogue
+      force:
+        description: Run catalogue even if recently refreshed
+        type: boolean
+        default: false
+      publish:
+        description: Publish validated data to the live website
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/free-hunter.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vinyl-catalogue-publish
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ github.event.schedule == '17,27,47,57 * * * *' && 8 || 180 }}
+    env:
+      TASK: ${{ inputs.task || (github.event.schedule == '17,27,47,57 * * * *' && 'greenlp') || 'catalogue' }}
+    steps:
+      - name: Check out publication repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: public-site
+
+      - name: Avoid duplicating an already completed external scan
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          SKIP_IF_FRESH: ${{ github.event_name == 'workflow_dispatch' && !inputs.force }}
+        run: |
+          cd "$GITHUB_WORKSPACE/public-site"
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from zoneinfo import ZoneInfo
+          run = True
+          if os.environ["TASK"] == "catalogue" and (os.environ["EVENT"] == "schedule" or os.environ.get("SKIP_IF_FRESH") == "true"):
+              try:
+                  now = datetime.now(timezone.utc)
+                  last = datetime.fromisoformat(json.load(open("status.json"))["last_check"])
+                  if last.tzinfo is None:
+                      last = last.replace(tzinfo=timezone.utc)
+                  age = (now-last).total_seconds()
+                  local_now = now.astimezone(ZoneInfo("Europe/Vilnius"))
+                  local_last = last.astimezone(ZoneInfo("Europe/Vilnius"))
+                  if local_now.hour < 5:
+                      run = not (local_last.date() == local_now.date() and local_last.hour < 5 and age >= 0)
+                  else:
+                      run = not (0 <= age < 25*60)
+              except (OSError, KeyError, ValueError, TypeError):
+                  pass
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print("run=" + str(run).lower(), file=out)
+          if not run:
+              print("Recent completed catalogue scan found; skipping backup run.")
+          PY
+
+      - name: Check read-only engine credential
+        if: steps.plan.outputs.run == 'true'
+        env:
+          ENGINE_READ_TOKEN: ${{ secrets.ENGINE_READ_TOKEN }}
+        run: |
+          if [ -z "$ENGINE_READ_TOKEN" ]; then
+            echo "::error::Configure the ENGINE_READ_TOKEN secret before running this workflow."
+            exit 1
+          fi
+
+      - name: Load private engine temporarily
+        if: steps.plan.outputs.run == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: VinylHunterLT/vinylhunter-engine
+          ref: main
+          token: ${{ secrets.ENGINE_READ_TOKEN }}
+          persist-credentials: false
+          path: engine
+
+      - uses: actions/setup-python@v5
+        if: steps.plan.outputs.run == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Prepare and scan without exposing engine logs
+        if: steps.plan.outputs.run == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/engine"
+          log="$RUNNER_TEMP/private-engine.log"
+          if ! python -m py_compile *.py > "$log" 2>&1; then
+            echo "::error::Private engine syntax check failed."
+            exit 1
+          fi
+          if [ "$TASK" = "access-test" ]; then
+            echo "Private engine access and Python syntax verified."
+            exit 0
+          fi
+          cp ../public-site/{records,history,status}.json .
+          case "$TASK" in
+            catalogue) script=hunter.py ;;
+            greenlp) script=greenlp_refresh.py ;;
+            *) echo "::error::Unknown task."; exit 1 ;;
+          esac
+          if ! python -u "$script" > "$log" 2>&1; then
+            echo "::error::Private scan failed; previous catalogue retained."
+            exit 1
+          fi
+
+      - name: Validate data without printing private details
+        if: steps.plan.outputs.run == 'true' && env.TASK != 'access-test'
+        shell: bash
+        run: |
+          cd "$GITHUB_WORKSPACE/engine"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r = json.loads(Path("records.json").read_text())
+          previous = json.loads(Path("../public-site/records.json").read_text())
+          status = json.loads(Path("status.json").read_text())
+          history = json.loads(Path("history.json").read_text())
+          assert isinstance(r, list) and r, "Empty catalogue"
+          assert len(r) == len({x["id"] for x in r}), "Duplicate IDs"
+          assert status["total_records"] == len(r), "Catalogue/status mismatch"
+          assert isinstance(history, dict), "Invalid catalogue history"
+          assert len(r) >= 0.8 * len(previous), "Unexpected catalogue drop; refusing publication"
+          print("Records:", len(r), "Recorded scan errors:", len(status.get("errors", [])))
+          PY
+
+      - name: Publish only approved catalogue JSON files
+        if: steps.plan.outputs.run == 'true' && env.TASK != 'access-test' && (github.event_name != 'workflow_dispatch' || inputs.publish)
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/public-site"
+          base=$(git rev-parse HEAD)
+          files=(records.json history.json status.json)
+          for file in "${files[@]}"; do
+            cp "../engine/$file" "$file"
+          done
+          git config user.name "Vinyl Hunter LT"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "${files[@]}"
+          if git diff --cached --quiet; then
+            echo "No catalogue changes."
+            exit 0
+          fi
+          git commit -m "Update Vinil.lt catalogue"
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            if ! git diff --quiet "$base" origin/main -- "${files[@]}"; then
+              echo "::error::Catalogue changed concurrently; refusing stale publication."
+              exit 1
+            fi
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              echo "Catalogue published."
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "::error::Publication failed after retry."
+          exit 1
+
+      - name: Remove temporary private engine files and logs
+        if: always()
+        shell: bash
+        run: |
+          rm -rf "$GITHUB_WORKSPACE/engine"
+          rm -f "$RUNNER_TEMP/private-engine.log"
