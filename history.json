@@ -101,7 +101,7 @@
   },
   "Vinilo zona:2527": {
     "first_seen": "2026-12-10T19:59:09.396117+00:00",
-    "price": "20.00 €",
+    "price": "25.00 €",
     "country_group": "lt"
   },
   "Vinilo zona:2785": {
@@ -131,7 +131,8 @@
   },
   "Vinilo zona:4799": {
     "first_seen": "2026-12-10T19:59:09.396117+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "Vinilo zona:6058": {
     "first_seen": "2026-12-10T19:59:09.396117+00:00",
@@ -112537,12 +112538,12 @@
   },
   "GreenLP:18875": {
     "first_seen": "2026-12-14T22:01:06.269047+00:00",
-    "price": "35.00–60.00 €",
+    "price": "35.00 €",
     "country_group": "lt"
   },
   "GreenLP:18880": {
     "first_seen": "2026-12-14T22:01:06.269047+00:00",
-    "price": "50.00–75.00 €",
+    "price": "50.00 €",
     "country_group": "lt"
   },
   "Vinyloteka:138062": {
@@ -134256,6 +134257,26 @@
   "Vinilo paštas:32093530": {
     "first_seen": "2026-12-18T09:55:44.522924+00:00",
     "price": "80.00 €",
+    "country_group": "lt"
+  },
+  "Vinilo zona:2458": {
+    "first_seen": "2026-12-18T16:41:27.176332+00:00",
+    "price": "40.00 €",
+    "country_group": "lt"
+  },
+  "Vinilo zona:32280": {
+    "first_seen": "2026-12-18T16:41:27.176332+00:00",
+    "price": "30.00 €",
+    "country_group": "lt"
+  },
+  "Muzikumas:28278": {
+    "first_seen": "2026-12-18T16:41:27.176332+00:00",
+    "price": "39.90 €",
+    "country_group": "lt"
+  },
+  "Muzikumas:28675": {
+    "first_seen": "2026-12-18T16:41:27.176332+00:00",
+    "price": "39.90 €",
     "country_group": "lt"
   }
 }
