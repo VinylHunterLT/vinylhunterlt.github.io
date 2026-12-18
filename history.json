@@ -52011,7 +52011,7 @@
   },
   "Vinyloteka:88079": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
-    "price": "28.00 €",
+    "price": "24.00 €",
     "country_group": "lt"
   },
   "Vinyloteka:88062": {
@@ -134277,6 +134277,21 @@
   "Muzikumas:28675": {
     "first_seen": "2026-12-18T16:41:27.176332+00:00",
     "price": "39.90 €",
+    "country_group": "lt"
+  },
+  "Vinilo zona:2165": {
+    "first_seen": "2026-12-18T21:02:52.002733+00:00",
+    "price": "10.00 €",
+    "country_group": "lt"
+  },
+  "Vinilo zona:27601": {
+    "first_seen": "2026-12-18T21:02:52.002733+00:00",
+    "price": "30.00 €",
+    "country_group": "lt"
+  },
+  "Vinilo zona:30004": {
+    "first_seen": "2026-12-18T21:02:52.002733+00:00",
+    "price": "8.00 €",
     "country_group": "lt"
   }
 }
