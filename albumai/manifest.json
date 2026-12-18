@@ -3059,7 +3059,7 @@
     "kind": "album"
   },
   "/albumai/kamaniu-silelis-ziureti-i-saule-3505128df4ff/": {
-    "active": true,
+    "active": false,
     "album": "Žiūrėti į Saulę",
     "artist": "Kamanių Šilelis",
     "artist_path": "/atlikejai/kamaniu-silelis-58db52e84bcd/",
@@ -3816,7 +3816,14 @@
   },
   "/albumai/luctus-jauciant-pabaiga-arti-8232eba6397a/": {
     "active": true,
-    "album": "JAUČIANT PABAIGĄ ARTI 1LP",
+    "album": "JAUČIANT PABAIGĄ ARTI LP",
+    "artist": "LUCTUS",
+    "artist_path": "/atlikejai/luctus-a29d6476bee6/",
+    "kind": "album"
+  },
+  "/albumai/luctus-tamsosviesa-0d2c685736c4/": {
+    "active": true,
+    "album": "TAMSOŠVIESA LP",
     "artist": "LUCTUS",
     "artist_path": "/atlikejai/luctus-a29d6476bee6/",
     "kind": "album"
@@ -4978,8 +4985,8 @@
   },
   "/albumai/punkto-qq-c13c1413d06c/": {
     "active": true,
-    "album": "QQ",
-    "artist": "Punktò",
+    "album": "QQ LP",
+    "artist": "punkto",
     "artist_path": "/atlikejai/punkto-f8808a0489fe/",
     "kind": "album"
   },
@@ -6047,6 +6054,13 @@
     "artist_path": "/atlikejai/taruta-af975650b120/",
     "kind": "album"
   },
+  "/albumai/teisutis-makacinas-disko-muzika-683eb4b94225/": {
+    "active": true,
+    "album": "Disko Muzika",
+    "artist": "Teisutis Makačinas",
+    "artist_path": "/atlikejai/teisutis-makacinas-c3536bcabe93/",
+    "kind": "album"
+  },
   "/albumai/teisutis-makacinas-muzika-kino-filmui-mazasis-princas-411fd64ec56a/": {
     "active": true,
     "album": "Muzika Kino Filmui „Mažasis Princas”",
@@ -6874,7 +6888,7 @@
     "kind": "album"
   },
   "/albumai/vytautas-babravicius-tau-jaunyste-7-ebab80b36026/": {
-    "active": true,
+    "active": false,
     "album": "Tau, Jaunyste! 7“",
     "artist": "Vytautas Babravičius",
     "artist_path": "/atlikejai/vytautas-babravicius-3f812c2bd86d/",
@@ -8855,7 +8869,7 @@
   },
   "/atlikejai/luctus-a29d6476bee6/": {
     "active": true,
-    "artist": "Luctus",
+    "artist": "LUCTUS",
     "kind": "artist"
   },
   "/atlikejai/lukas-2b2ff63949b4/": {
@@ -9395,7 +9409,7 @@
   },
   "/atlikejai/punkto-f8808a0489fe/": {
     "active": true,
-    "artist": "Punktò",
+    "artist": "punktò",
     "kind": "artist"
   },
   "/atlikejai/pushaz-a6d42966d64f/": {
