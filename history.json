@@ -49322,7 +49322,7 @@
   },
   "Vinyloteka:91859": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
-    "price": "28.00 €",
+    "price": "29.00 €",
     "country_group": "lt"
   },
   "Vinyloteka:91835": {
@@ -134479,6 +134479,26 @@
   "Vinilo zona:13170": {
     "first_seen": "2026-12-19T07:58:27.339697+00:00",
     "price": "35.00 €",
+    "country_group": "lt"
+  },
+  "Vinilo zona:2257": {
+    "first_seen": "2026-12-19T11:04:15.646338+00:00",
+    "price": "25.00 €",
+    "country_group": "lt"
+  },
+  "Vinilo zona:14195": {
+    "first_seen": "2026-12-19T11:04:15.646338+00:00",
+    "price": "8.00 €",
+    "country_group": "lt"
+  },
+  "LPManija:42733": {
+    "first_seen": "2026-12-19T11:04:15.646338+00:00",
+    "price": "39.10 €",
+    "country_group": "lt"
+  },
+  "Vinyloteka:34852": {
+    "first_seen": "2026-12-19T11:04:15.646338+00:00",
+    "price": "27.00 €",
     "country_group": "lt"
   }
 }
