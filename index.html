@@ -296,6 +296,11 @@ const selected=names.filter(n=>!excludedShops.has(n)).length;
 const all=document.getElementById("allShops");all.checked=selected===names.length;all.indeterminate=selected>0&&selected<names.length;
 document.getElementById("shopSummary").textContent=t("Parduotuvės: ")+(selected===names.length?t("visos"):selected+t(" iš ")+names.length);
 }
+// Dismiss the shop filter on outside clicks without changing selections.
+document.addEventListener("click", e => {
+  const shops = document.querySelector("details.shops[open]");
+  if (shops && !shops.contains(e.target)) shops.open = false;
+}, true);
 function toggleAllShops(checked){
 excludedShops=new Set(checked?[]:records.map(r=>r.source||"Nežinoma"));saveShops();updateShops();render();
 }
