@@ -104,10 +104,21 @@ jobs:
           primary = task != "foreign" and (task != "catalogue" or force or main_due or event == "push")
           foreign_data = load("foreign_records.json")
           foreign_needed = bool(foreign_data.get("errors")) or not today(foreign_data.get("last_check"))
-          foreign_due = age(foreign_data.get("last_attempt")) >= 7200
-          # Nightly catalogue and LPManija share a runner so a delayed schedule
-          # cannot silently omit the foreign catalogue. Push is a one-off recovery.
-          foreign = (task == "foreign" or night or event == "push") and task != "access-test" and (foreign_needed and foreign_due or force and task == "foreign")
+          categories = foreign_data.get("category_status", {})
+          def category_ready(state):
+              if today(state.get("last_success")) and not state.get("error"):
+                  return False
+              if not state.get("error"):
+                  return True
+              if state.get("day") == local.date().isoformat() and state.get("failures", 0) >= 3:
+                  return False
+              delay = 86400 if "robots" in str(state["error"]).lower() else 7200
+              return age(state.get("last_attempt")) >= delay
+          foreign_due = age(foreign_data.get("last_attempt")) >= 7200 and any(category_ready(categories.get(cat, {})) for cat in ("33", "31"))
+          # Prefer the night. If the night was missed or a category failed,
+          # the next eligible catalogue/retry run catches up during the day.
+          catchup = event in ("schedule", "workflow_dispatch") and task in ("catalogue", "retry")
+          foreign = (task == "foreign" or night or event == "push" or catchup) and task != "access-test" and (foreign_needed and foreign_due or force and task == "foreign")
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               for k,v in {"run": primary or foreign, "primary": primary, "foreign": foreign, "task": task}.items():
                   print(f"{k}={str(v).lower() if isinstance(v,bool) else v}", file=out)
