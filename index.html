@@ -108,7 +108,10 @@ main{max-width:1432px;padding:12px 16px}
 .searchbar{display:grid;grid-template-columns:minmax(200px,2fr) minmax(240px,1.8fr) minmax(160px,1fr);gap:10px;align-items:start}
 .searchfield{position:relative;color:#dfb875}
 .searchfield svg{position:absolute;left:12px;top:11px;pointer-events:none}
-.searchfield input{padding-left:38px}
+.searchfield input{padding-left:38px;padding-right:42px}
+.searchfield .clear-search{position:absolute;right:4px;top:3px;width:36px;height:36px;padding:0;border:0;background:transparent;color:inherit;font-size:24px;line-height:1;cursor:pointer;border-radius:8px}
+.searchfield .clear-search[hidden]{display:none}
+.searchfield .clear-search:hover,.searchfield .clear-search:focus-visible{background:#ffffff15}
 .searchbar input,.searchbar select{height:42px;font-size:14px;padding-top:8px;padding-bottom:8px}
 .searchbar .filters{margin:0;grid-template-columns:minmax(90px, .7fr) minmax(130px,1fr)}
 .searchbar .shops{margin:0;min-height:42px;padding:11px;font-size:13px}
@@ -213,7 +216,7 @@ document.addEventListener("DOMContentLoaded",init);
 
 <main class="catalog-loading">
 
-<div class="searchbar"><div class="searchfield"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input id="search" aria-label="Ieškoti atlikėjo ar albumo" data-aria-label="Ieškoti atlikėjo ar albumo" data-placeholder="Ieškoti atlikėjo ar albumo..." placeholder="Ieškoti atlikėjo ar albumo..." oninput="render();vhSearchChanged()"></div>
+<div class="searchbar"><div class="searchfield"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input id="search" aria-label="Ieškoti atlikėjo ar albumo" data-aria-label="Ieškoti atlikėjo ar albumo" data-placeholder="Ieškoti atlikėjo ar albumo..." placeholder="Ieškoti atlikėjo ar albumo..." oninput="updateSearchClear();render();vhSearchChanged()"><button id="clearSearch" class="clear-search" type="button" aria-label="Išvalyti paiešką" data-aria-label="Išvalyti paiešką" onclick="clearSearch(true)" hidden>×</button></div>
 
 <div class="filters">
 <input id="maxprice" aria-label="Kaina iki €" data-aria-label="Kaina iki €" type="number" min="0" data-placeholder="Kaina iki €" placeholder="Kaina iki €" oninput="render()">
@@ -326,7 +329,18 @@ button.parentElement.querySelectorAll("button")
 button.classList.add("active");
 }
 
+function updateSearchClear(){
+document.getElementById("clearSearch").hidden=!document.getElementById("search").value;
+}
+function clearSearch(focus=false){
+const input=document.getElementById("search");
+input.value="";
+clearTimeout(vhSearchTimer);
+updateSearchClear();
+if(focus){render();input.focus();}
+}
 function setCountry(value,button){
+if(country!==value || stockMode)clearSearch();
 stockMode=false;
 country=value;
 activate(button);
@@ -697,7 +711,9 @@ const r=records.find(x=>x.url===a.getAttribute("href")||x.url===a.href)||Object.
 if(r)vhAlbumEvent("shop_click",r);
 else window.vhTrack("shop_click",{shop_name:url.hostname.slice(0,100)});
 },true);
+Object.assign(translations,{"Išvalyti paiešką":"Clear search"});
 applyLanguage();
+updateSearchClear();
 applyView();
 updateFavorites();
 load();
