@@ -321,6 +321,13 @@
     "artist_path": "/atlikejai/andrej-polevikov-c44d91e3c439/",
     "kind": "album"
   },
+  "/albumai/andrius-kaniava-gyvenimas-grazus-blue-291348e3f7b2/": {
+    "active": true,
+    "album": "Gyvenimas gražus (Blue Vinyl) (LP)",
+    "artist": "Andrius Kaniava",
+    "artist_path": "/atlikejai/andrius-kaniava-bcff4e6cf919/",
+    "kind": "album"
+  },
   "/albumai/andrius-kulikauskas-bun-tep-box-set-b29d5478401c/": {
     "active": true,
     "album": "Būn Tep 2LP Box Set",
@@ -3422,6 +3429,13 @@
     "artist_path": "/atlikejai/kipras-petrauskas-e3b29fcec81e/",
     "kind": "album"
   },
+  "/albumai/kipras-petrauskas-kipras-petrauskas-box-32121b686aa9/": {
+    "active": true,
+    "album": "Kipras Petrauskas BOX",
+    "artist": "Kipras Petrauskas",
+    "artist_path": "/atlikejai/kipras-petrauskas-e3b29fcec81e/",
+    "kind": "album"
+  },
   "/albumai/kipras-petrauskas-kipras-petrauskas-c729dedfc73a/": {
     "active": true,
     "album": "Kipras Petrauskas",
@@ -3816,7 +3830,7 @@
   },
   "/albumai/lilas-ir-innomine-aknb-72c35425a5d0/": {
     "active": true,
-    "album": "„AKNB“",
+    "album": "AKNB",
     "artist": "Lilas Ir Innomine",
     "artist_path": "/atlikejai/lilas-ir-innomine-ef35f339f07a/",
     "kind": "album"
@@ -3824,6 +3838,13 @@
   "/albumai/lilas-ir-innomine-aknb-su-atlikeju-parasais-d57d832dff52/": {
     "active": true,
     "album": "AKNB (su atlikėjų parašais)",
+    "artist": "Lilas Ir Innomine",
+    "artist_path": "/atlikejai/lilas-ir-innomine-ef35f339f07a/",
+    "kind": "album"
+  },
+  "/albumai/lilas-ir-innomine-leisk-man-slykstetis-9889333ad943/": {
+    "active": true,
+    "album": "Leisk Man Šlykštėtis",
     "artist": "Lilas Ir Innomine",
     "artist_path": "/atlikejai/lilas-ir-innomine-ef35f339f07a/",
     "kind": "album"
@@ -4138,7 +4159,7 @@
   },
   "/albumai/marijonas-mikutavicius-saules-vartai-9d373fc307b1/": {
     "active": true,
-    "album": "Saulės vartai",
+    "album": "Saulės Vartai LP",
     "artist": "Marijonas Mikutavičius",
     "artist_path": "/atlikejai/marijonas-mikutavicius-40b40e74e411/",
     "kind": "album"
@@ -7488,6 +7509,11 @@
   "/atlikejai/andrej-polevikov-c44d91e3c439/": {
     "active": true,
     "artist": "Andrej Polevikov",
+    "kind": "artist"
+  },
+  "/atlikejai/andrius-kaniava-bcff4e6cf919/": {
+    "active": true,
+    "artist": "Andrius Kaniava",
     "kind": "artist"
   },
   "/atlikejai/andrius-kulikauskas-708e235df1e6/": {
