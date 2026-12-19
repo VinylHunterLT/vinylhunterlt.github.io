@@ -131,7 +131,7 @@
   },
   "Vinilo zona:4799": {
     "first_seen": "2026-12-10T19:59:09.396117+00:00",
-    "price": "30.00 €",
+    "price": "35.00 €",
     "country_group": "lt"
   },
   "Vinilo zona:6058": {
@@ -12873,7 +12873,8 @@
   },
   "Vinilo zona:25946": {
     "first_seen": "2026-12-12T14:14:07.780430+00:00",
-    "price": "36.00 €"
+    "price": "36.00 €",
+    "country_group": "foreign"
   },
   "Vinilo zona:25948": {
     "first_seen": "2026-12-12T14:14:07.780430+00:00",
@@ -114884,7 +114885,7 @@
   },
   "CDholikas:10021031477594": {
     "first_seen": "2026-12-14T22:01:06.269047+00:00",
-    "price": "35.00 €",
+    "price": "90.00 €",
     "country_group": "foreign"
   },
   "CDholikas:10021031084378": {
@@ -134526,5 +134527,10 @@
     "first_seen": "2026-12-19T15:56:43.213126+00:00",
     "price": "80.00 €",
     "country_group": "lt"
+  },
+  "Vinilo zona:13174": {
+    "first_seen": "2026-12-19T22:01:11.894740+00:00",
+    "price": "8.00 €",
+    "country_group": "foreign"
   }
 }
