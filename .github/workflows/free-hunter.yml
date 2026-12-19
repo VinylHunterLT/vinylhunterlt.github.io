@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: '7,37 * * * *'
     - cron: '17,27,47,57 * * * *'
+    - cron: '52 * * * *'
+    - cron: '23 1 * * *'
   workflow_dispatch:
     inputs:
       task:
@@ -11,16 +13,32 @@ on:
         options:
           - catalogue
           - greenlp
+          - retry
+          - foreign
           - access-test
         default: catalogue
       force:
-        description: Run catalogue even if recently refreshed
+        description: Run even if recently refreshed
         type: boolean
         default: false
       publish:
         description: Publish validated data to the live website
         type: boolean
         default: true
+  workflow_call:
+    inputs:
+      task:
+        type: string
+        default: catalogue
+      force:
+        type: boolean
+        default: false
+      publish:
+        type: boolean
+        default: true
+    secrets:
+      ENGINE_READ_TOKEN:
+        required: true
   push:
     branches: [main]
     paths:
@@ -28,7 +46,6 @@ on:
 
 permissions:
   contents: write
-
 concurrency:
   group: vinyl-catalogue-publish
   cancel-in-progress: false
@@ -37,61 +54,80 @@ jobs:
   scan:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: ${{ github.event.schedule == '17,27,47,57 * * * *' && 8 || 180 }}
+    timeout-minutes: 300
     env:
-      TASK: ${{ inputs.task || (github.event.schedule == '17,27,47,57 * * * *' && 'greenlp') || 'catalogue' }}
+      REQUESTED_TASK: ${{ inputs.task || (github.event_name == 'push' && 'retry') || (github.event.schedule == '23 1 * * *' && 'foreign') || (github.event.schedule == '52 * * * *' && 'retry') || (github.event.schedule == '17,27,47,57 * * * *' && 'greenlp') || 'catalogue' }}
+      FORCE: ${{ inputs.force || false }}
+      PUBLISH: ${{ github.event_name != 'workflow_dispatch' || inputs.publish }}
     steps:
       - name: Check out publication repository
         uses: actions/checkout@v4
         with:
           ref: main
           path: public-site
-
-      - name: Avoid duplicating an already completed external scan
+      - name: Plan catalogue, delayed retries and nightly foreign refresh
         id: plan
         env:
           EVENT: ${{ github.event_name }}
-          SCHEDULE: ${{ github.event.schedule }}
-          SKIP_IF_FRESH: ${{ github.event_name == 'workflow_dispatch' && !inputs.force }}
         run: |
           cd "$GITHUB_WORKSPACE/public-site"
           python3 - <<'PY'
           import json, os
           from datetime import datetime, timezone
           from zoneinfo import ZoneInfo
-          run = True
-          if os.environ["TASK"] == "catalogue" and (os.environ["EVENT"] == "schedule" or os.environ.get("SKIP_IF_FRESH") == "true"):
+          now = datetime.now(timezone.utc)
+          local = now.astimezone(ZoneInfo("Europe/Vilnius"))
+          event = os.environ["EVENT"]
+          task = os.environ["REQUESTED_TASK"]
+          force = os.environ["FORCE"] == "true"
+          def load(path):
               try:
-                  now = datetime.now(timezone.utc)
-                  last = datetime.fromisoformat(json.load(open("status.json"))["last_check"])
-                  if last.tzinfo is None:
-                      last = last.replace(tzinfo=timezone.utc)
-                  age = (now-last).total_seconds()
-                  local_now = now.astimezone(ZoneInfo("Europe/Vilnius"))
-                  local_last = last.astimezone(ZoneInfo("Europe/Vilnius"))
-                  if local_now.hour < 5:
-                      run = not (local_last.date() == local_now.date() and local_last.hour < 5 and age >= 0)
-                  else:
-                      run = not (0 <= age < 25*60)
-              except (OSError, KeyError, ValueError, TypeError):
-                  pass
+                  return json.load(open(path))
+              except (OSError, ValueError):
+                  return {}
+          def parse(value):
+              try:
+                  last = datetime.fromisoformat(value)
+                  return last if last.tzinfo else last.replace(tzinfo=timezone.utc)
+              except (ValueError, TypeError):
+                  return None
+          def age(value):
+              last = parse(value)
+              return (now-last).total_seconds() if last else float("inf")
+          def today(value):
+              last = parse(value)
+              return bool(last and last.astimezone(local.tzinfo).date() == local.date())
+          status = load("status.json")
+          old = parse(status.get("last_check"))
+          night = local.hour < 5
+          night_done = bool(old and today(status.get("last_check")) and old.astimezone(local.tzinfo).hour < 5)
+          main_due = (not night_done) if night else not (0 <= age(status.get("last_check")) < 25*60)
+          # A delayed quick-refresh trigger doubles as a catalogue backstop.
+          if event == "schedule" and task in ("greenlp", "retry", "foreign") and (night and not night_done or task != "foreign" and not night and age(status.get("last_check")) >= 35*60):
+              task = "catalogue"
+          primary = task != "foreign" and (task != "catalogue" or force or main_due or event == "push")
+          foreign_data = load("foreign_records.json")
+          foreign_needed = bool(foreign_data.get("errors")) or not today(foreign_data.get("last_check"))
+          foreign_due = age(foreign_data.get("last_attempt")) >= 7200
+          # Nightly catalogue and LPManija share a runner so a delayed schedule
+          # cannot silently omit the foreign catalogue. Push is a one-off recovery.
+          foreign = (task == "foreign" or night or event == "push") and task != "access-test" and (foreign_needed and foreign_due or force and task == "foreign")
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
-              print("run=" + str(run).lower(), file=out)
-          if not run:
-              print("Recent completed catalogue scan found; skipping backup run.")
+              for k,v in {"run": primary or foreign, "primary": primary, "foreign": foreign, "task": task}.items():
+                  print(f"{k}={str(v).lower() if isinstance(v,bool) else v}", file=out)
+          print("Task:", task, "Run primary:", primary, "Run foreign:", foreign)
           PY
-
       - name: Check read-only engine credential
         if: steps.plan.outputs.run == 'true'
         env:
           ENGINE_READ_TOKEN: ${{ secrets.ENGINE_READ_TOKEN }}
         run: |
           if [ -z "$ENGINE_READ_TOKEN" ]; then
-            echo "::error::Configure the ENGINE_READ_TOKEN secret before running this workflow."
+            echo "::error::Configure ENGINE_READ_TOKEN before running this workflow."
             exit 1
           fi
-
       - name: Load private engine temporarily
+        id: engine
         if: steps.plan.outputs.run == 'true'
         uses: actions/checkout@v4
         with:
@@ -100,66 +136,130 @@ jobs:
           token: ${{ secrets.ENGINE_READ_TOKEN }}
           persist-credentials: false
           path: engine
-
-      - uses: actions/setup-python@v5
+      - name: Set up Python
+        id: python
         if: steps.plan.outputs.run == 'true'
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Prepare and scan without exposing engine logs
+      - name: Check private engine syntax
+        id: compile
         if: steps.plan.outputs.run == 'true'
+        run: |
+          cd "$GITHUB_WORKSPACE/engine"
+          if ! python -m py_compile *.py > "$RUNNER_TEMP/private-engine.log" 2>&1; then
+            echo "::error::Private engine syntax check failed."
+            exit 1
+          fi
+      - name: Scan catalogue or retry failed stores
+        if: steps.plan.outputs.primary == 'true' && steps.plan.outputs.task != 'access-test'
+        env:
+          TASK: ${{ steps.plan.outputs.task }}
         shell: bash
         run: |
           set -euo pipefail
           cd "$GITHUB_WORKSPACE/engine"
-          log="$RUNNER_TEMP/private-engine.log"
-          if ! python -m py_compile *.py > "$log" 2>&1; then
-            echo "::error::Private engine syntax check failed."
-            exit 1
-          fi
-          if [ "$TASK" = "access-test" ]; then
-            echo "Private engine access and Python syntax verified."
-            exit 0
-          fi
           cp ../public-site/{records,history,status}.json .
           case "$TASK" in
-            catalogue) script=hunter.py ;;
-            greenlp) script=greenlp_refresh.py ;;
+            catalogue) script=hunter.py; limit=165m ;;
+            greenlp) script=greenlp_refresh.py; limit=8m ;;
+            retry) script=hunter.py; limit=165m; export RETRY_FAILED_ONLY=1 ;;
             *) echo "::error::Unknown task."; exit 1 ;;
           esac
-          if ! python -u "$script" > "$log" 2>&1; then
+          if ! timeout "$limit" python -u "$script" > "$RUNNER_TEMP/private-engine.log" 2>&1; then
             echo "::error::Private scan failed; previous catalogue retained."
             exit 1
           fi
-
-      - name: Validate data without printing private details
-        if: steps.plan.outputs.run == 'true' && env.TASK != 'access-test'
-        shell: bash
+      - name: Validate main catalogue
+        if: steps.plan.outputs.primary == 'true' && steps.plan.outputs.task != 'access-test'
         run: |
           cd "$GITHUB_WORKSPACE/engine"
           python - <<'PY'
           import json
-          from pathlib import Path
-          r = json.loads(Path("records.json").read_text())
-          previous = json.loads(Path("../public-site/records.json").read_text())
-          status = json.loads(Path("status.json").read_text())
-          history = json.loads(Path("history.json").read_text())
-          assert isinstance(r, list) and r, "Empty catalogue"
-          assert len(r) == len({x["id"] for x in r}), "Duplicate IDs"
-          assert status["total_records"] == len(r), "Catalogue/status mismatch"
-          assert isinstance(history, dict), "Invalid catalogue history"
-          assert len(r) >= 0.8 * len(previous), "Unexpected catalogue drop; refusing publication"
-          print("Records:", len(r), "Recorded scan errors:", len(status.get("errors", [])))
+          r=json.load(open("records.json"))
+          old=json.load(open("../public-site/records.json"))
+          status=json.load(open("status.json"))
+          history=json.load(open("history.json"))
+          assert r and len(r)==len({x["id"] for x in r})==status["total_records"]
+          assert isinstance(history,dict) and len(r)>=0.8*len(old)
+          print("Records:",len(r),"Unresolved source errors:",len(status.get("errors",[])))
           PY
-
-      - name: Publish only approved catalogue JSON files
-        if: steps.plan.outputs.run == 'true' && env.TASK != 'access-test' && (github.event_name != 'workflow_dispatch' || inputs.publish)
+      - name: Publish only main catalogue JSON files
+        if: steps.plan.outputs.primary == 'true' && steps.plan.outputs.task != 'access-test' && env.PUBLISH == 'true'
+        env:
+          PUBLISH_FILES: records.json history.json status.json
         shell: bash
         run: |
           set -euo pipefail
           cd "$GITHUB_WORKSPACE/public-site"
           base=$(git rev-parse HEAD)
-          files=(records.json history.json status.json)
+          files=($PUBLISH_FILES)
+          for file in "${files[@]}"; do
+            cp "../engine/$file" "$file"
+          done
+          git config user.name "Vinyl Hunter LT"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "${files[@]}"
+          if git diff --cached --quiet; then
+            echo "No catalogue changes."
+            exit 0
+          fi
+          git commit -m "Update Vinil.lt catalogue"
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            if ! git diff --quiet "$base" origin/main -- "${files[@]}"; then
+              echo "::error::Catalogue changed concurrently; refusing stale publication."
+              exit 1
+            fi
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              echo "Catalogue published."
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "::error::Publication failed after retry."
+          exit 1
+
+      - name: Refresh LPManija foreign catalogue independently
+        id: foreign
+        if: ${{ !cancelled() && steps.plan.outputs.foreign == 'true' && steps.compile.outcome == 'success' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/engine"
+          cp ../public-site/foreign_records.json .
+          if [ "$REQUESTED_TASK" = "foreign" ] && [ "$FORCE" = "true" ]; then
+            export FORCE_FOREIGN=1
+          fi
+          # Honour the source crawl delay across consecutive runs.
+          sleep 120
+          result=0
+          timeout 115m python -u lpmanija_foreign.py > "$RUNNER_TEMP/private-engine.log" 2>&1 || result=$?
+          sleep 120
+          if [ "$result" -ne 0 ]; then
+            echo "::error::Foreign scan failed; previous catalogue retained."
+            exit 1
+          fi
+          python - <<'PY'
+          import json
+          d=json.load(open("foreign_records.json"))
+          old=json.load(open("../public-site/foreign_records.json"))
+          r=d["records"]
+          assert r and len(r)==d["total_records"]==len({x["id"] for x in r})
+          assert len(r)>=0.8*len(old["records"])
+          print("Foreign records:",len(r),"Category errors:",len(d.get("errors",[])))
+          PY
+      - name: Publish only foreign catalogue JSON
+        if: ${{ !cancelled() && steps.foreign.outcome == 'success' && env.PUBLISH == 'true' }}
+        env:
+          PUBLISH_FILES: foreign_records.json
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/public-site"
+          base=$(git rev-parse HEAD)
+          files=($PUBLISH_FILES)
           for file in "${files[@]}"; do
             cp "../engine/$file" "$file"
           done
@@ -189,7 +289,6 @@ jobs:
 
       - name: Remove temporary private engine files and logs
         if: always()
-        shell: bash
         run: |
           rm -rf "$GITHUB_WORKSPACE/engine"
           rm -f "$RUNNER_TEMP/private-engine.log"

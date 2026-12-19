@@ -1,0 +1,13 @@
+name: LPManija Foreign
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  scan:
+    uses: ./.github/workflows/free-hunter.yml
+    with:
+      task: foreign
+      publish: true
+    secrets:
+      ENGINE_READ_TOKEN: ${{ secrets.ENGINE_READ_TOKEN }}
