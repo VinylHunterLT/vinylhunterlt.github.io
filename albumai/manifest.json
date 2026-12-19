@@ -2561,6 +2561,13 @@
     "artist_path": "/atlikejai/j-haavisto-k-vaiginis-029a9010589f/",
     "kind": "album"
   },
+  "/albumai/j-s-bachas-j-haidnas-lietuvos-tsr-valstybines-filharmonijos-kamerinis-orkestras-tradicinis-naujuju-m-7e734ac2d6df/": {
+    "active": true,
+    "album": "Tradicinis Naujųjų Metų Koncertas Paveikslų Galerijoje",
+    "artist": "J. S. Bachas / J. Haidnas, Lietuvos TSR Valstybinės Filharmonijos Kamerinis Orkestras",
+    "artist_path": "/atlikejai/j-s-bachas-j-haidnas-lietuvos-tsr-valstybines-filharmonijos-kamerinis-orkestras-7b97cb184f8c/",
+    "kind": "album"
+  },
   "/albumai/jankauskaite-inga-grozis-ir-nuodai-09d2a3465bfd/": {
     "active": true,
     "album": "GROŽIS IR NUODAI LP",
@@ -6089,6 +6096,13 @@
     "artist_path": "/atlikejai/tele-bim-bam-0505c07f92dd/",
     "kind": "album"
   },
+  "/albumai/tele-bim-bam-vaikystes-dainos-spalvotas-melynas-c66079a1a2d8/": {
+    "active": true,
+    "album": "Vaikystės dainos (Spalvotas, mėlynas vinilas)",
+    "artist": "Tele Bim-bam",
+    "artist_path": "/atlikejai/tele-bim-bam-0505c07f92dd/",
+    "kind": "album"
+  },
   "/albumai/tele-bim-bam-vaikystes-dainos-spalvotas-rozinis-f27161b62088/": {
     "active": true,
     "album": "Vaikystės dainos (Spalvotas, rožinis vinilas)",
@@ -6197,6 +6211,13 @@
   "/albumai/thundertale-i-kara-jojo-d29f2f92bf09/": {
     "active": true,
     "album": "Į Karą Jojo LP",
+    "artist": "Thundertale",
+    "artist_path": "/atlikejai/thundertale-aa9b347969d9/",
+    "kind": "album"
+  },
+  "/albumai/thundertale-karaliu-kraujas-roko-opera-37b4d1c4ec50/": {
+    "active": true,
+    "album": "Karalių kraujas – roko opera",
     "artist": "Thundertale",
     "artist_path": "/atlikejai/thundertale-aa9b347969d9/",
     "kind": "album"
@@ -8252,6 +8273,11 @@
     "artist": "J. Haavisto/ K.Vaiginis",
     "kind": "artist"
   },
+  "/atlikejai/j-s-bachas-j-haidnas-lietuvos-tsr-valstybines-filharmonijos-kamerinis-orkestras-7b97cb184f8c/": {
+    "active": true,
+    "artist": "J. S. Bachas / J. Haidnas, Lietuvos TSR Valstybinės Filharmonijos Kamerinis Orkestras",
+    "kind": "artist"
+  },
   "/atlikejai/jankauskaite-inga-a63a228d378c/": {
     "active": true,
     "artist": "JANKAUSKAITĖ INGA",
@@ -9929,7 +9955,7 @@
   },
   "/atlikejai/tele-bim-bam-0505c07f92dd/": {
     "active": true,
-    "artist": "TELE BIM-BAM",
+    "artist": "Tele Bim-bam",
     "kind": "artist"
   },
   "/atlikejai/ten-walls-2bfe5c07dd4a/": {
