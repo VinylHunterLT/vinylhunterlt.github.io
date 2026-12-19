@@ -1980,6 +1980,13 @@
     "artist_path": "/atlikejai/fume-ab9eb089b7bb/",
     "kind": "album"
   },
+  "/albumai/fume-matter-for-symphonic-orchestra-electronics-fd2b95c75ba5/": {
+    "active": true,
+    "album": "Matter (For Symphonic Orchestra & Electronics) 2LP",
+    "artist": "FUME",
+    "artist_path": "/atlikejai/fume-ab9eb089b7bb/",
+    "kind": "album"
+  },
   "/albumai/g-dapkevicius-viziju-simfonija-zaltys-c9d12633a272/": {
     "active": true,
     "album": "Vizijų Simfonija Žaltys LP",
@@ -3191,6 +3198,13 @@
     "artist_path": "/atlikejai/kandis-bad9766ecbc1/",
     "kind": "album"
   },
+  "/albumai/kardiofonas-kaledu-eglute-d84f9e2108b0/": {
+    "active": true,
+    "album": "Kalėdų Eglutė",
+    "artist": "Kardiofonas",
+    "artist_path": "/atlikejai/kardiofonas-ab1c141e87d7/",
+    "kind": "album"
+  },
   "/albumai/kardiofonas-kaledu-eglute-sokiai-parke-b0906bfdb2a5/": {
     "active": true,
     "album": "Kalėdų Eglutė / Šokiai Parke",
@@ -3322,6 +3336,13 @@
     "album": "EIK SAVO KELIU... 1LP",
     "artist": "KERNAGIO VYTAUTO ANSAMBLIS",
     "artist_path": "/atlikejai/kernagio-vytauto-ansamblis-5aeb610c4c2a/",
+    "kind": "album"
+  },
+  "/albumai/kestutis-antanelis-ir-sigitas-geda-meile-ir-mirtis-veronoje-d7563a1fe39e/": {
+    "active": true,
+    "album": "Meilė Ir Mirtis Veronoje",
+    "artist": "Kęstutis Antanėlis Ir Sigitas Geda",
+    "artist_path": "/atlikejai/kestutis-antanelis-ir-sigitas-geda-4c273c52b31d/",
     "kind": "album"
   },
   "/albumai/kestutis-jablonskis-kelias-c8df220997ef/": {
@@ -8722,6 +8743,11 @@
   "/atlikejai/kernagio-vytauto-ansamblis-5aeb610c4c2a/": {
     "active": true,
     "artist": "KERNAGIO VYTAUTO ANSAMBLIS",
+    "kind": "artist"
+  },
+  "/atlikejai/kestutis-antanelis-ir-sigitas-geda-4c273c52b31d/": {
+    "active": true,
+    "artist": "Kęstutis Antanėlis Ir Sigitas Geda",
     "kind": "artist"
   },
   "/atlikejai/kestutis-jablonskis-496be49d3b8b/": {
