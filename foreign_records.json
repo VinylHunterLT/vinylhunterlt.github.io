@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-19T08:50:54.779510+00:00",
-  "last_attempt": "2026-12-19T08:00:55.864253+00:00",
-  "total_records": 2141,
-  "new_records": 3,
+  "last_check": "2026-12-19T23:38:24.199597+00:00",
+  "last_attempt": "2026-12-19T22:48:31.569170+00:00",
+  "total_records": 2137,
+  "new_records": 0,
   "discounted_records": 0,
   "records": [
     {
@@ -4890,28 +4890,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:3296",
-      "artist": "Ozzy Osbourne",
-      "album": "No More Tears (Reissue 30th Anniversary Edition) (2LP)",
-      "price": "35.70 €",
-      "price_value": 35.7,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2021",
-      "record_label": "Epic / Legacy / Sony Music – 19439877271",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/ozzy-osbourne-no-more-tears-30th-anniversary-edition-2021-reissue-2lp-vinilines-ploksteles-vinilai/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/09/ozzy-osbourne-no-more-tears-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:3360",
       "artist": "Michael Bublé",
       "album": "Higher (Black Vinyl) [Jazz] (LP)",
@@ -5433,28 +5411,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/kasabian-the-alchemists-euphoria-lp-vinilines-ploksteles-vinilai/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2022/08/kasabian-the-alchemists-euphoria-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:4276",
-      "artist": "Tool",
-      "album": "Fear Inoculum (Reissue) (3LP)",
-      "price": "51.00 €",
-      "price_value": 51.0,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2022",
-      "record_label": "Tool Dissectional / RCA – 19439-95020-1",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/tool-fear-inoculum-reissue-3lp-vinilines-ploksteles-vinilai/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/12/tool-fear-inoculum-1-.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -43962,28 +43918,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:41380",
-      "artist": "Rush",
-      "album": "The Spirit Of Radio: Greatest Hits 1974-1987 (2LP)",
-      "price": "40.80 €",
-      "price_value": 40.8,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "Mercury / Anthem / UMG – 00881061198970",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/rush-the-spirit-of-radio-greatest-hits-1974-1987-2lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/10/rush-the-spirit-of-radio-greatest-hits-1974-1987-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:41399",
       "artist": "Jag Panzer",
       "album": "Ample Destruction (Reissue Remastered Limited Edition) (LP)",
@@ -45165,28 +45099,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/bryan-adams-hows-it-goin-obi-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2026/11/bryan-adams-hows-it-goin-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:42017",
-      "artist": "Armin Van Buuren",
-      "album": "A State Of Trance 25 Years: The Official Anthem Collection (Limited Numbered Edition Silver Vinyl) (3LP)",
-      "price": "47.60 €",
-      "price_value": 47.6,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "Music On Vinyl / Artone / Armada Music – MOVLP4175",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/armin-van-buuren-a-state-of-trance-25-years-the-official-anthem-collection-limited-numbered-edition-silver-vinyl-3lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/11/armin-van-buuren-a-state-of-trance-25-years-1.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -60174,18 +60086,18 @@
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-19T08:00:55.908153+00:00",
-      "last_success": "2026-12-19T08:46:49.506869+00:00",
-      "count": 2110,
+      "last_attempt": "2026-12-19T22:48:31.608052+00:00",
+      "last_success": "2026-12-19T23:34:20.085627+00:00",
+      "count": 2106,
       "failures": 0,
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     },
     "31": {
-      "last_attempt": "2026-12-19T08:46:49.506901+00:00",
-      "last_success": "2026-12-19T08:50:54.776308+00:00",
+      "last_attempt": "2026-12-19T23:34:20.085658+00:00",
+      "last_success": "2026-12-19T23:38:24.197056+00:00",
       "count": 31,
       "failures": 0,
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     }
   },
   "errors": []
