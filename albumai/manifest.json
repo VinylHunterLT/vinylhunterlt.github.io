@@ -132,6 +132,13 @@
     "artist_path": "/atlikejai/airija-e3d8083a096b/",
     "kind": "album"
   },
+  "/albumai/airija-yra-35b6ab4d227d/": {
+    "active": true,
+    "album": "Yra",
+    "artist": "Airija",
+    "artist_path": "/atlikejai/airija-e3d8083a096b/",
+    "kind": "album"
+  },
   "/albumai/aiste-lasyte-eye-ste-la-see-te-nemigos-c5467309db55/": {
     "active": true,
     "album": "EYE’STĖ LA’SEE’TĖ – Nemigos LP",
@@ -144,6 +151,13 @@
     "album": "NEMIGOS 1LP",
     "artist": "AISTĖ LASYTĖ",
     "artist_path": "/atlikejai/aiste-lasyte-9b5746a72aa7/",
+    "kind": "album"
+  },
+  "/albumai/akli-iii-329361e48fbe/": {
+    "active": true,
+    "album": "III",
+    "artist": "Akli",
+    "artist_path": "/atlikejai/akli-303f9dba7dcb/",
     "kind": "album"
   },
   "/albumai/akli-teatras-42fa660323c8/": {
@@ -218,15 +232,15 @@
   },
   "/albumai/alina-orlova-laukinis-suo-dingo-4cd47c5b608a/": {
     "active": true,
-    "album": "LAUKINIS ŠUO DINGO",
-    "artist": "ALINA ORLOVA",
+    "album": "Laukinis Šuo Dingo",
+    "artist": "Alina Orlova",
     "artist_path": "/atlikejai/alina-orlova-ed4bc746fae1/",
     "kind": "album"
   },
   "/albumai/alina-orlova-laumzirgiai-f2946288cb17/": {
     "active": true,
-    "album": "LAUMŽIRGIAI",
-    "artist": "ALINA ORLOVA",
+    "album": "Laumžirgiai",
+    "artist": "Alina Orlova",
     "artist_path": "/atlikejai/alina-orlova-ed4bc746fae1/",
     "kind": "album"
   },
@@ -316,8 +330,8 @@
   },
   "/albumai/andrius-mamontovas-degancios-akys-425dcd1522fc/": {
     "active": true,
-    "album": "DEGANCIOS AKYS 1LP",
-    "artist": "ANDRIUS MAMONTOVAS",
+    "album": "Degančios Akys",
+    "artist": "Andrius Mamontovas",
     "artist_path": "/atlikejai/andrius-mamontovas-8f5ef7c2fcf6/",
     "kind": "album"
   },
@@ -692,6 +706,13 @@
     "artist_path": "/atlikejai/ba-solo-ansamblis-c576cd838b55/",
     "kind": "album"
   },
+  "/albumai/ba-turtas-58bac1444284/": {
+    "active": true,
+    "album": "Turtas",
+    "artist": "Ba.",
+    "artist_path": "/atlikejai/ba-970f519c2cad/",
+    "kind": "album"
+  },
   "/albumai/ba-unplugged-coloured-8ede3f5d32df/": {
     "active": true,
     "album": "coloured",
@@ -905,6 +926,13 @@
   "/albumai/bix-akli-kariai-936f47d6ce6d/": {
     "active": true,
     "album": "Akli Kariai",
+    "artist": "Bix",
+    "artist_path": "/atlikejai/bix-69bab22e4029/",
+    "kind": "album"
+  },
+  "/albumai/bix-berlin-89-extended-a3f29f21c30a/": {
+    "active": true,
+    "album": "Berlin ’89 (Extended)",
     "artist": "Bix",
     "artist_path": "/atlikejai/bix-69bab22e4029/",
     "kind": "album"
@@ -1154,6 +1182,13 @@
     "artist_path": "/atlikejai/cultor-6ee3e9450116/",
     "kind": "album"
   },
+  "/albumai/cultor-kibirkstis-su-atlikeju-parasais-5f3c98d87129/": {
+    "active": true,
+    "album": "Kibirkštis (su atlikėjų parašais)",
+    "artist": "Cultor",
+    "artist_path": "/atlikejai/cultor-6ee3e9450116/",
+    "kind": "album"
+  },
   "/albumai/d-i-k-v-a-s-ir-martyna-gedvilaite-daugiau-niekada-a02a63b2955e/": {
     "active": true,
     "album": "Daugiau Niekada",
@@ -1252,6 +1287,13 @@
     "artist_path": "/atlikejai/de-phazz-2c875608de22/",
     "kind": "album"
   },
+  "/albumai/de-phazz-de-phazz-presents-octaves-de-phazz-piano-interpretations-a43bb8b9bd1b/": {
+    "active": true,
+    "album": "DE-PHAZZ PRESENTS OCTAVES - DE-PHAZZ PIANO INTERPRETATIONS 1LP",
+    "artist": "DE-PHAZZ",
+    "artist_path": "/atlikejai/de-phazz-2c875608de22/",
+    "kind": "album"
+  },
   "/albumai/de-phazz-in-a-rudie-mod-17055fa60d4d/": {
     "active": true,
     "album": "In A Rudie Mod",
@@ -1282,8 +1324,15 @@
   },
   "/albumai/de-phazz-luck-you-57bbbb21c9d3/": {
     "active": true,
-    "album": "Luck You",
-    "artist": "De-Phazz",
+    "album": "LUCK YOU",
+    "artist": "DE-PHAZZ",
+    "artist_path": "/atlikejai/de-phazz-2c875608de22/",
+    "kind": "album"
+  },
+  "/albumai/de-phazz-pit-sounds-bf03a0334cd2/": {
+    "active": true,
+    "album": "PIT SOUNDS",
+    "artist": "DE-PHAZZ",
     "artist_path": "/atlikejai/de-phazz-2c875608de22/",
     "kind": "album"
   },
@@ -1347,6 +1396,13 @@
     "active": true,
     "album": "GREIČIO’ LP S",
     "artist": "DESPOTIN FAM",
+    "artist_path": "/atlikejai/despotin-fam-9be943ed4aff/",
+    "kind": "album"
+  },
+  "/albumai/despotin-fam-toli-grazu-f29aaa7a2d41/": {
+    "active": true,
+    "album": "Toli-Gražu",
+    "artist": "Despotin Fam",
     "artist_path": "/atlikejai/despotin-fam-9be943ed4aff/",
     "kind": "album"
   },
@@ -1644,11 +1700,32 @@
     "artist_path": "/atlikejai/elnio-rago-miskas-4c5d64c009c4/",
     "kind": "album"
   },
+  "/albumai/elnio-rago-miskas-downbeat-dream-aa76f5469568/": {
+    "active": true,
+    "album": "DOWNBEAT DREAM LP",
+    "artist": "ELNIO RAGO MIŠKAS",
+    "artist_path": "/atlikejai/elnio-rago-miskas-4c5d64c009c4/",
+    "kind": "album"
+  },
+  "/albumai/elnio-rago-miskas-downbeat-dream-clear-ltd-edition-b8944bf899e7/": {
+    "active": true,
+    "album": "DOWNBEAT DREAM(CLEAR VINYL) LTD.EDITION LP",
+    "artist": "ELNIO RAGO MIŠKAS",
+    "artist_path": "/atlikejai/elnio-rago-miskas-4c5d64c009c4/",
+    "kind": "album"
+  },
   "/albumai/elnio-rago-miskas-po-oda-a398c0602163/": {
     "active": true,
     "album": "Po Oda LP",
     "artist": "Elnio Rago Miškas",
     "artist_path": "/atlikejai/elnio-rago-miskas-4c5d64c009c4/",
+    "kind": "album"
+  },
+  "/albumai/erdve-savigaila-ca7b2304baa8/": {
+    "active": true,
+    "album": "Savigaila",
+    "artist": "Erdve",
+    "artist_path": "/atlikejai/erdve-3b37f74de30f/",
     "kind": "album"
   },
   "/albumai/erdve-savigaila-limited-edition-black-vinilines-ploksteles-vinilai-19acaab18612/": {
@@ -1724,7 +1801,7 @@
   "/albumai/evgenya-redko-sos-83ceba637969/": {
     "active": true,
     "album": "SOS",
-    "artist": "EVGENYA REDKO",
+    "artist": "Evgenya Redko",
     "artist_path": "/atlikejai/evgenya-redko-504f7196ba0c/",
     "kind": "album"
   },
@@ -1947,7 +2024,7 @@
   },
   "/albumai/g-g-sindikatas-duona-kasdienine-skeletai-spintoje-838b16b3a09e/": {
     "active": true,
-    "album": "DUONA KASDIENINĖ / SKELETAI SPINTOJE LP",
+    "album": "Duona Kasdieninė / Skeletai Spintoje",
     "artist": "G&G Sindikatas",
     "artist_path": "/atlikejai/g-g-sindikatas-a5b30aa7231c/",
     "kind": "album"
@@ -2017,7 +2094,7 @@
   },
   "/albumai/gabrielius-vagelis-zydesiu-ce57f88e759b/": {
     "active": true,
-    "album": "ŽYDĖSIU",
+    "album": "Žydėsiu",
     "artist": "Gabrielius Vagelis",
     "artist_path": "/atlikejai/gabrielius-vagelis-bab670f47d91/",
     "kind": "album"
@@ -2075,6 +2152,13 @@
     "active": true,
     "album": "ORO PRINCAI/STYGOS DANGAUS 2LP",
     "artist": "GARBANOTAS",
+    "artist_path": "/atlikejai/garbanotas-af0a8951e279/",
+    "kind": "album"
+  },
+  "/albumai/garbanotas-paskutine-saule-d0780c39b7ba/": {
+    "active": true,
+    "album": "Paskutinė Saulė",
+    "artist": "Garbanotas*",
     "artist_path": "/atlikejai/garbanotas-af0a8951e279/",
     "kind": "album"
   },
@@ -2596,6 +2680,13 @@
     "artist_path": "/atlikejai/jaunyste-6a964299d93d/",
     "kind": "album"
   },
+  "/albumai/jauti-dziaugsmas-756544da1201/": {
+    "active": true,
+    "album": "Džiaugsmas",
+    "artist": "jautì",
+    "artist_path": "/atlikejai/jauti-9c13e2b38854/",
+    "kind": "album"
+  },
   "/albumai/jauti-dziaugsmas-melynas-be4b39d7df35/": {
     "active": true,
     "album": "Džiaugsmas (Mėlynas)",
@@ -2661,8 +2752,8 @@
   },
   "/albumai/jessica-shy-liepa-52b387e4fe8a/": {
     "active": true,
-    "album": "LIEPA 1LP",
-    "artist": "JESSICA SHY",
+    "album": "Liepa",
+    "artist": "Jessica Shy",
     "artist_path": "/atlikejai/jessica-shy-df2f15653873/",
     "kind": "album"
   },
@@ -2983,8 +3074,8 @@
   },
   "/albumai/justinas-jarutis-debesimis-braidyti-9b4d4dccbd20/": {
     "active": true,
-    "album": "DEBESIMIS BRAIDYTI 1LP",
-    "artist": "JUSTINAS JARUTIS",
+    "album": "Debesimis Braidyti",
+    "artist": "Justinas Jarutis",
     "artist_path": "/atlikejai/justinas-jarutis-c430e5d10293/",
     "kind": "album"
   },
@@ -3268,10 +3359,17 @@
     "artist_path": "/atlikejai/kim-carnes-945e55ff8b19/",
     "kind": "album"
   },
+  "/albumai/kim-carnes-st-vincent-s-court-540e5f11a762/": {
+    "active": true,
+    "album": "St Vincent’s Court",
+    "artist": "Kim Carnes",
+    "artist_path": "/atlikejai/kim-carnes-945e55ff8b19/",
+    "kind": "album"
+  },
   "/albumai/kim-carnes-voyeur-578967c3efac/": {
     "active": true,
-    "album": "Voyeur",
-    "artist": "Kim Carnes",
+    "album": "VOYEUR",
+    "artist": "KIM CARNES",
     "artist_path": "/atlikejai/kim-carnes-945e55ff8b19/",
     "kind": "album"
   },
@@ -3592,8 +3690,8 @@
   },
   "/albumai/leon-somov-jazzu-offline-039235a5155c/": {
     "active": true,
-    "album": "OFFLINE",
-    "artist": "LEON SOMOV & JAZZU",
+    "album": "Offline",
+    "artist": "Leon Somov & Jazzu",
     "artist_path": "/atlikejai/leon-somov-jazzu-87d8e9bfab85/",
     "kind": "album"
   },
@@ -3690,8 +3788,8 @@
   },
   "/albumai/lilas-ir-innomine-2009-2020-live-f08be59ce8df/": {
     "active": true,
-    "album": "2009 – 2020 LIVE (2LP)",
-    "artist": "Lilas Ir Innomine",
+    "album": "2009-2020 LIVE 2LP",
+    "artist": "LILAS IR INNOMINE",
     "artist_path": "/atlikejai/lilas-ir-innomine-ef35f339f07a/",
     "kind": "album"
   },
@@ -4258,7 +4356,7 @@
   "/albumai/ministry-of-echology-horizon-f3ef52350472/": {
     "active": true,
     "album": "Horizon",
-    "artist": "Ministry Of Echology",
+    "artist": "Ministry of Echology",
     "artist_path": "/atlikejai/ministry-of-echology-f56ce62b2ec5/",
     "kind": "album"
   },
@@ -4892,6 +4990,13 @@
     "artist_path": "/atlikejai/plasma-0c4ac837abc0/",
     "kind": "album"
   },
+  "/albumai/plasma-microworld-be-paraso-3871b285a169/": {
+    "active": true,
+    "album": "Microworld (be parašo)",
+    "artist": "Plasma",
+    "artist_path": "/atlikejai/plasma-0c4ac837abc0/",
+    "kind": "album"
+  },
   "/albumai/plasma-microworld-limited-edition-reissue-remastered-vinilines-ploksteles-vinilai-e4e433f2c074/": {
     "active": true,
     "album": "Microworld (Limited Edition Reissue Remastered) (LP) vinilinės plokštelės – vinilai",
@@ -4950,8 +5055,8 @@
   },
   "/albumai/pompa-mallonu-deluxe-a392cf83ec75/": {
     "active": true,
-    "album": "MALLONU DELUXE",
-    "artist": "POMPA",
+    "album": "Mallonu Deluxe",
+    "artist": "Pompa",
     "artist_path": "/atlikejai/pompa-50d7106a6931/",
     "kind": "album"
   },
@@ -5690,6 +5795,13 @@
     "artist_path": "/atlikejai/siela-1e819c810a5b/",
     "kind": "album"
   },
+  "/albumai/siela-sielos-stygos-215e64395aa3/": {
+    "active": true,
+    "album": "SIELOS STYGOS LP",
+    "artist": "SIELA",
+    "artist_path": "/atlikejai/siela-1e819c810a5b/",
+    "kind": "album"
+  },
   "/albumai/siela-tamsos-pauksciai-987dc86df210/": {
     "active": true,
     "album": "Tamsos Paukščiai LP",
@@ -5800,6 +5912,13 @@
     "album": "Adata per Ugnį LP",
     "artist": "So1o & SLJ",
     "artist_path": "/atlikejai/so1o-slj-a1636b64053f/",
+    "kind": "album"
+  },
+  "/albumai/solo-ansamblis-dansingas-is-kolekcijos-7in-e046e150db94/": {
+    "active": true,
+    "album": "DANSINGAS (IŠ KOLEKCIJOS) 7in",
+    "artist": "SOLO ANSAMBLIS",
+    "artist_path": "/atlikejai/solo-ansamblis-d8b2ec1c9c08/",
     "kind": "album"
   },
   "/albumai/solo-ansamblis-olos-8d2f02799688/": {
@@ -6049,7 +6168,7 @@
   },
   "/albumai/taruta-saint-javelin-69425183db75/": {
     "active": true,
-    "album": "SAINT JAVELIN 2LP",
+    "album": "SAINT JAVELIN",
     "artist": "TARUTA",
     "artist_path": "/atlikejai/taruta-af975650b120/",
     "kind": "album"
@@ -6178,6 +6297,13 @@
     "album": "The Seven Last Words / Quartet In D Major, KV 499 2lp",
     "artist": "The Čiurlionis Quartet, J. Haydn / W. A. Mozart",
     "artist_path": "/atlikejai/the-ciurlionis-quartet-j-haydn-w-a-mozart-4caea02a7159/",
+    "kind": "album"
+  },
+  "/albumai/the-ditties-estrada-6e64380897f6/": {
+    "active": true,
+    "album": "Estrada",
+    "artist": "The Ditties",
+    "artist_path": "/atlikejai/the-ditties-9ce012d407fc/",
     "kind": "album"
   },
   "/albumai/the-ditties-gera-gyventi-9679d6ae4040/": {
@@ -6504,7 +6630,7 @@
   },
   "/albumai/vairas-visu-laiku-auksine-kolekcija-1-dalis-dc30f89d8e00/": {
     "active": true,
-    "album": "Visų laikų auksinė kolekcija (1 dalis) (LP)",
+    "album": "Visų Laikų Auksinė Kolekcija (1 Dalis)",
     "artist": "Vairas",
     "artist_path": "/atlikejai/vairas-d4c4811f7e94/",
     "kind": "album"
@@ -7350,7 +7476,7 @@
   },
   "/atlikejai/andrius-mamontovas-8f5ef7c2fcf6/": {
     "active": true,
-    "artist": "ANDRIUS MAMONTOVAS",
+    "artist": "Andrius Mamontovas",
     "kind": "artist"
   },
   "/atlikejai/andy-abro-band-647863941c1d/": {
@@ -7950,7 +8076,7 @@
   },
   "/atlikejai/evgenya-redko-504f7196ba0c/": {
     "active": true,
-    "artist": "EVGENYA REDKO",
+    "artist": "Evgenya Redko",
     "kind": "artist"
   },
   "/atlikejai/fanarai-ef8dd32a896a/": {
@@ -8315,7 +8441,7 @@
   },
   "/atlikejai/jessica-shy-df2f15653873/": {
     "active": true,
-    "artist": "JESSICA SHY",
+    "artist": "Jessica Shy",
     "kind": "artist"
   },
   "/atlikejai/john-s-shower-band-ee31c4f279cd/": {
@@ -9080,7 +9206,7 @@
   },
   "/atlikejai/ministry-of-echology-f56ce62b2ec5/": {
     "active": true,
-    "artist": "Ministry Of Echology",
+    "artist": "Ministry of Echology",
     "kind": "artist"
   },
   "/atlikejai/mino-9e15831bb40f/": {
