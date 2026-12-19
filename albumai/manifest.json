@@ -1994,6 +1994,13 @@
     "artist_path": "/atlikejai/fume-ab9eb089b7bb/",
     "kind": "album"
   },
+  "/albumai/fume-matter-live-for-symphonic-orchestra-electronics-c019c0b74613/": {
+    "active": true,
+    "album": "Matter Live: For Symphonic Orchestra & Electronics 2LP",
+    "artist": "Fume",
+    "artist_path": "/atlikejai/fume-ab9eb089b7bb/",
+    "kind": "album"
+  },
   "/albumai/g-dapkevicius-viziju-simfonija-zaltys-c9d12633a272/": {
     "active": true,
     "album": "Vizijų Simfonija Žaltys LP",
@@ -6178,6 +6185,13 @@
     "album": "Prano Tamošaičio Harmonizuotos Lietuvių Liaudies Dainos",
     "artist": "Sutartinė",
     "artist_path": "/atlikejai/sutartine-c4be441133da/",
+    "kind": "album"
+  },
+  "/albumai/sventinis-bankuchenas-nykstanciu-liaudies-dainu-rinkinys-10-88489a430df9/": {
+    "active": true,
+    "album": "Nykstančių Liaudies Dainų Rinkinys 10″",
+    "artist": "Šventinis Bankuchenas",
+    "artist_path": "/atlikejai/sventinis-bankuchenas-4196d31a8b7e/",
     "kind": "album"
   },
   "/albumai/sventinis-bankuchenas-paprastas-zmogaus-gyvenimas-290b91555e29/": {
