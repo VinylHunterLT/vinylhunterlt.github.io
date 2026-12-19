@@ -39,10 +39,6 @@ on:
     secrets:
       ENGINE_READ_TOKEN:
         required: true
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/free-hunter.yml'
 
 permissions:
   contents: write
