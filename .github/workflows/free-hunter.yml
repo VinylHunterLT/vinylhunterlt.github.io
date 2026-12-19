@@ -101,6 +101,24 @@ jobs:
           # A delayed quick-refresh trigger doubles as a catalogue backstop.
           if event == "schedule" and task in ("greenlp", "retry", "foreign") and (night and not night_done or task != "foreign" and not night and age(status.get("last_check")) >= 35*60):
               task = "catalogue"
+          # Prioritize genuinely overdue full catalogues even when a regular LT
+          # scan is still fresh. The private engine applies the same backoff.
+          successes = status.get("full_success", {})
+          failures = status.get("full_retries", {})
+          expected = set(status.get("daily_full_expected") or successes) | set(failures)
+          attempts = status.get("source_attempts", {})
+          def full_ready(name):
+              if today(successes.get(name)):
+                  return False
+              failure = failures.get(name, {})
+              if failure:
+                  delay = 86400 if "robots" in str(failure.get("error", "")).lower() else min(6, 2 * max(1, int(failure.get("count", 1)))) * 3600
+                  return age(failure.get("at")) >= delay
+              last = attempts.get(name + ":full")
+              return not today(last) or age(last) >= 7200
+          if not force and any(full_ready(name) for name in expected):
+              if task == "catalogue" and not main_due or event == "schedule" and task == "greenlp":
+                  task = "retry"
           primary = task != "foreign" and (task != "catalogue" or force or main_due or event == "push")
           foreign_data = load("foreign_records.json")
           foreign_needed = bool(foreign_data.get("errors")) or not today(foreign_data.get("last_check"))
@@ -110,9 +128,7 @@ jobs:
                   return False
               if not state.get("error"):
                   return True
-              if state.get("day") == local.date().isoformat() and state.get("failures", 0) >= 3:
-                  return False
-              delay = 86400 if "robots" in str(state["error"]).lower() else 7200
+              delay = 86400 if "robots" in str(state["error"]).lower() else min(6, 2 * max(1, int(state.get("failures", 1)))) * 3600
               return age(state.get("last_attempt")) >= delay
           foreign_due = age(foreign_data.get("last_attempt")) >= 7200 and any(category_ready(categories.get(cat, {})) for cat in ("33", "31"))
           # Prefer the night. If the night was missed or a category failed,
