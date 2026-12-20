@@ -2899,7 +2899,7 @@
   },
   "/albumai/jovani-noriu-sokt-cf03b25e71b1/": {
     "active": true,
-    "album": "Noriu Šokt LP",
+    "album": "Noriu Šokt",
     "artist": "Jovani",
     "artist_path": "/atlikejai/jovani-87919d53006d/",
     "kind": "album"
@@ -3117,6 +3117,13 @@
   "/albumai/justinas-jarutis-justinas-jarutis-f4f7a0b8fba4/": {
     "active": true,
     "album": "Justinas Jarutis",
+    "artist": "Justinas Jarutis",
+    "artist_path": "/atlikejai/justinas-jarutis-c430e5d10293/",
+    "kind": "album"
+  },
+  "/albumai/justinas-jarutis-po-manes-tik-gyvenimas-3c5af4002f2f/": {
+    "active": true,
+    "album": "Po manęs tik gyvenimas",
     "artist": "Justinas Jarutis",
     "artist_path": "/atlikejai/justinas-jarutis-c430e5d10293/",
     "kind": "album"
@@ -5076,8 +5083,8 @@
   },
   "/albumai/poliarizuoti-stiklai-gyvai-4e8d281438b0/": {
     "active": true,
-    "album": "GYVAI",
-    "artist": "POLIARIZUOTI STIKLAI",
+    "album": "Gyvai",
+    "artist": "Poliarizuoti Stiklai",
     "artist_path": "/atlikejai/poliarizuoti-stiklai-371968e3455b/",
     "kind": "album"
   },
@@ -5405,8 +5412,8 @@
   },
   "/albumai/roko-laboratorija-pauksciai-virs-miesto-b3a887bf1467/": {
     "active": true,
-    "album": "PAUKŠČIAI VIRŠ MIESTO",
-    "artist": "ROKO LABORATORIJA",
+    "album": "Paukščiai Virš Miesto",
+    "artist": "Roko Laboratorija",
     "artist_path": "/atlikejai/roko-laboratorija-2e211af5f42c/",
     "kind": "album"
   },
@@ -6671,7 +6678,7 @@
     "kind": "album"
   },
   "/albumai/vairas-auksine-kolekcija-ac9547d977d2/": {
-    "active": true,
+    "active": false,
     "album": "Auksinė Kolekcija",
     "artist": "Vairas",
     "artist_path": "/atlikejai/vairas-d4c4811f7e94/",
@@ -9587,7 +9594,7 @@
   },
   "/atlikejai/poliarizuoti-stiklai-371968e3455b/": {
     "active": true,
-    "artist": "POLIARIZUOTI STIKLAI",
+    "artist": "Poliarizuoti Stiklai",
     "kind": "artist"
   },
   "/atlikejai/polifonija-ad3516f06923/": {
@@ -9757,7 +9764,7 @@
   },
   "/atlikejai/roko-laboratorija-2e211af5f42c/": {
     "active": true,
-    "artist": "ROKO LABORATORIJA",
+    "artist": "Roko Laboratorija",
     "kind": "artist"
   },
   "/atlikejai/roko-opera-41164c7b5aee/": {
