@@ -2892,8 +2892,8 @@
   },
   "/albumai/jovani-dazniai-bec6217806af/": {
     "active": true,
-    "album": "DAŽNIAI",
-    "artist": "JOVANI",
+    "album": "Dažniai",
+    "artist": "Jovani",
     "artist_path": "/atlikejai/jovani-87919d53006d/",
     "kind": "album"
   },
@@ -4404,7 +4404,7 @@
   },
   "/albumai/mindaugas-urbaitis-procesas-the-trial-18d3347913bd/": {
     "active": true,
-    "album": "Procesas = The Trial 2LP",
+    "album": "Procesas = The Trial",
     "artist": "Mindaugas Urbaitis",
     "artist_path": "/atlikejai/mindaugas-urbaitis-74a346b4309b/",
     "kind": "album"
@@ -8584,7 +8584,7 @@
   },
   "/atlikejai/jovani-87919d53006d/": {
     "active": true,
-    "artist": "JOVANI",
+    "artist": "Jovani",
     "kind": "artist"
   },
   "/atlikejai/julia-rajauskas-ed93373e8a02/": {
