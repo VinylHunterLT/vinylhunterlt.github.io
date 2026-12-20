@@ -5565,7 +5565,7 @@
     "kind": "album"
   },
   "/albumai/salciai-astra-andy-nauja-diena-269960219b84/": {
-    "active": true,
+    "active": false,
     "album": "NAUJA DIENA 1LP",
     "artist": "ŠALČIAI ASTRA & ANDY",
     "artist_path": "/atlikejai/salciai-astra-andy-52978996492e/",
@@ -9838,7 +9838,7 @@
     "kind": "artist"
   },
   "/atlikejai/salciai-astra-andy-52978996492e/": {
-    "active": true,
+    "active": false,
     "artist": "ŠALČIAI ASTRA & ANDY",
     "kind": "artist"
   },
