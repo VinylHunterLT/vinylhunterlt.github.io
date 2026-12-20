@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-19T23:38:24.199597+00:00",
-  "last_attempt": "2026-12-19T22:48:31.569170+00:00",
-  "total_records": 2137,
-  "new_records": 0,
+  "last_check": "2026-12-20T23:42:32.406523+00:00",
+  "last_attempt": "2026-12-20T22:52:34.480058+00:00",
+  "total_records": 2134,
+  "new_records": 1,
   "discounted_records": 0,
   "records": [
     {
@@ -263,28 +263,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/kenny-g-miracles-the-holiday-album-xmas-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2021/11/kenny-g-miracles-the-holiday-album-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:402",
-      "artist": "AC/DC",
-      "album": "Back In Black (Reissue Remastered) (LP)",
-      "price": "29.75 €",
-      "price_value": 29.75,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "",
-      "record_label": "Columbia / Albert Productions / Sony Music – 5107651",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/ac-dc-back-in-black-2009-reissue-remastered-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2023/01/ac-dc-back-in-black-1-viniline-plokstele.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -1084,28 +1062,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:879",
-      "artist": "Electric Light Orchestra",
-      "album": "All Over The World: The Very Best Of (Reissue) (2LP)",
-      "price": "34.00 €",
-      "price_value": 34.0,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2016",
-      "record_label": "Epic / Legacy / Sony Music – 88985312351",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/electric-light-orchestra-all-over-the-world-the-very-best-of-2lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/09/elo-all-over-the-world-the-very-best-of-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:885",
       "artist": "Queen",
       "album": "A Night At The Opera (Remastered) (LP)",
@@ -1253,28 +1209,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/the-sisters-of-mercy-greatest-hits-volume-one-a-slight-case-of-overbombing-2018-reissue-2lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2022/06/the-sisters-of-mercy-greatest-hits-volume-one-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:959",
-      "artist": "AC/DC",
-      "album": "Fly On The Wall (Reissue Remastered) (LP)",
-      "price": "28.90 €",
-      "price_value": 28.9,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2020",
-      "record_label": "Columbia / Albert Productions / Sony Music – E 80210",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/ac-dc-fly-on-the-wall-2020-reissue-remastered-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/01/acdc-fly-on-the-wall-1.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -25702,28 +25636,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:31381",
-      "artist": "Def Leppard",
-      "album": "Pyromania (Reissue Remastered 40th Anniversary Edition) (2LP)",
-      "price": "40.80 €",
-      "price_value": 40.8,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2024",
-      "record_label": "Mercury / Universal – 5839725, 0602458397253",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/def-leppard-pyromania-reissue-remastered-40th-anniversary-edition-2lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/05/def-leppard-pyromania-40th-2lp-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:31386",
       "artist": "The Amazing Rhythm Aces",
       "album": "Alive In America (Denver) March 30, 1979 (Green Vinyl) (2LP)",
@@ -47018,6 +46930,28 @@
       ],
       "first_seen": "2026-12-19T08:00:55.864253+00:00",
       "previous_price": null
+    },
+    {
+      "id": "LPManija:42746",
+      "artist": "Real Life",
+      "album": "Send Me An Angel (Reissue Limited Edition Silver / Purple Splatter Vinyl) (LP)",
+      "price": "37.40 €",
+      "price_value": 37.4,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2023",
+      "record_label": "Cleopatra – CLO2674",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/real-life-send-me-an-angel-reissue-limited-edition-silver-purple-splatter-vinyl-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/real-life-send-me-an-angel-silver-purple-splatter-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-20T22:52:34.480058+00:00",
+      "previous_price": null
     }
   ],
   "history": {
@@ -60082,22 +60016,28 @@
       "price": "47.60 €",
       "previous_price": null,
       "price_changes": []
+    },
+    "LPManija:42746": {
+      "first_seen": "2026-12-20T22:52:34.480058+00:00",
+      "price": "37.40 €",
+      "previous_price": null,
+      "price_changes": []
     }
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-19T22:48:31.608052+00:00",
-      "last_success": "2026-12-19T23:34:20.085627+00:00",
-      "count": 2106,
+      "last_attempt": "2026-12-20T22:52:34.512442+00:00",
+      "last_success": "2026-12-20T23:38:28.280663+00:00",
+      "count": 2103,
       "failures": 0,
-      "day": "2026-12-20"
+      "day": "2026-12-21"
     },
     "31": {
-      "last_attempt": "2026-12-19T23:34:20.085658+00:00",
-      "last_success": "2026-12-19T23:38:24.197056+00:00",
+      "last_attempt": "2026-12-20T23:38:28.280691+00:00",
+      "last_success": "2026-12-20T23:42:32.404597+00:00",
       "count": 31,
       "failures": 0,
-      "day": "2026-12-20"
+      "day": "2026-12-21"
     }
   },
   "errors": []
