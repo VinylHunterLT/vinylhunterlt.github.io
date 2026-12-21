@@ -1,0 +1,76 @@
+name: Vinil.lt - IndexNow
+on:
+  schedule:
+    - cron: '27,57 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/indexnow.yml'
+      - '.github/scripts/indexnow.py'
+
+permissions:
+  contents: read
+  deployments: read
+
+concurrency:
+  group: vinyl-indexnow
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/indexnow-state.json
+          key: indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: indexnow-v1-
+
+      - name: Locate successful public Pages deployment
+        id: deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5 6; do
+            deployment=$(gh api "repos/$GITHUB_REPOSITORY/deployments?environment=github-pages&per_page=1" --jq '.[0] | [.id,.sha] | @tsv')
+            read -r id sha <<< "$deployment"
+            if [[ "$id" =~ ^[0-9]+$ && "$sha" =~ ^[a-f0-9]{40}$ ]]; then
+              status=$(gh api "repos/$GITHUB_REPOSITORY/deployments/$id/statuses?per_page=1" --jq '.[0].state')
+              if [[ "$status" == success ]]; then
+                git fetch --no-tags --depth=1 origin "$sha"
+                if git cat-file -e "$sha:c906e38629a04a979373d72245b39d30.txt" 2>/dev/null; then
+                  echo "Published commit: $sha"
+                  echo "sha=$sha" >> "$GITHUB_OUTPUT"
+                  exit 0
+                fi
+              fi
+            fi
+            sleep 25
+          done
+          echo "::error::Waiting for a successful Pages deployment containing the IndexNow key."
+          exit 1
+
+      - name: Notify IndexNow about changes since last accepted submission
+        env:
+          DEPLOYED_SHA: ${{ steps.deployment.outputs.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/indexnow-site"
+          git archive "$DEPLOYED_SHA" sitemap.xml index.html albumai atlikejai | tar -x -C "$RUNNER_TEMP/indexnow-site"
+          python3 .github/scripts/indexnow.py "$RUNNER_TEMP/indexnow-site" "$RUNNER_TEMP/indexnow-state.json"
+
+      - uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/indexnow-state.json
+          key: indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
