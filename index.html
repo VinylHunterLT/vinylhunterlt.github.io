@@ -663,7 +663,7 @@ for(const k of ["","various","variousartists","va","unknown","nezinomas","ivairu
 for(const r of nextRecords)if(r.country_group==="foreign"&&ltArtists.has(artistCountryKey(r.artist)))r.country_group="lt";
 
 const w=ranking.value;
-const nextRanking=Array.isArray(w?.albums)&&w.albums.length&&w.albums.every(a=>Array.isArray(a)&&a.length===2&&a.every(v=>typeof v==="string"))&&Date.now()-Date.parse(w.updated_at)<48*3600000?w.albums:null;
+const nextRanking=Array.isArray(w?.albums)&&w.albums.length&&w.albums.every(a=>Array.isArray(a)&&a.length===2&&a.every(v=>typeof v==="string"))&&Number.isFinite(Date.parse(w.updated_at))?w.albums:null;
 const prepared=await prepareCatalog(nextRecords,nextRanking);
 records=nextRecords;
 offerCounts=prepared.counts;
