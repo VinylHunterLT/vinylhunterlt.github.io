@@ -60,6 +60,8 @@ jobs:
           for page in "$output/albumai/index.html" "$output/atlikejai/index.html"; do
             grep -q 'class="brand" href="/"' "$page"
             grep -q 'href="/favicon.png"' "$page"
+            grep -Fq 'href="/">Albumai</a>' "$page"
+            grep -Fq 'href="/#search">Atlikėjai</a>' "$page"
           done
           if find "$output" -type f ! -name '*.html' ! -name 'katalogas.css' ! -name 'manifest.json' ! -name 'sitemap.xml' | grep -q .; then
             echo "::error::Unexpected output; refusing publication."
