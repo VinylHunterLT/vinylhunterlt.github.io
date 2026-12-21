@@ -245,7 +245,7 @@
     "kind": "album"
   },
   "/albumai/alina-orlova-laumzirgiai-spalvotas-2f0a92b76c40/": {
-    "active": true,
+    "active": false,
     "album": "Laumžirgiai (Spalvotas)",
     "artist": "Alina Orlova",
     "artist_path": "/atlikejai/alina-orlova-ed4bc746fae1/",
@@ -2078,6 +2078,13 @@
     "artist_path": "/atlikejai/g-g-sindikatas-a5b30aa7231c/",
     "kind": "album"
   },
+  "/albumai/g-g-sindikatas-unplugged-box-9685693a07e2/": {
+    "active": true,
+    "album": "Unplugged 3LP Box",
+    "artist": "G & G Sindikatas",
+    "artist_path": "/atlikejai/g-g-sindikatas-a5b30aa7231c/",
+    "kind": "album"
+  },
   "/albumai/g-k-g-bliuzo-katinai-lp-g-k-g-bliuzo-katinai-ff8b6c54c966/": {
     "active": true,
     "album": "G.K.G. Bliuzo Katinai LP",
@@ -2101,8 +2108,8 @@
   },
   "/albumai/gabriele-vilkickyte-vilko-svelnumas-2ebdab53e54e/": {
     "active": true,
-    "album": "VILKO ŠVELNUMAS",
-    "artist": "GABRIELĖ VILKICKYTĖ",
+    "album": "Vilko Švelnumas",
+    "artist": "Gabrielė Vilkickytė",
     "artist_path": "/atlikejai/gabriele-vilkickyte-cdb1f538b2bf/",
     "kind": "album"
   },
@@ -5438,6 +5445,13 @@
     "artist_path": "/atlikejai/rolandas-janavicius-e28c90a56590/",
     "kind": "album"
   },
+  "/albumai/rolandas-janavicius-atminimui-geriausios-dainos-f348b006227d/": {
+    "active": true,
+    "album": "Atminimui (Geriausios Dainos)",
+    "artist": "Rolandas Janavičius",
+    "artist_path": "/atlikejai/rolandas-janavicius-e28c90a56590/",
+    "kind": "album"
+  },
   "/albumai/romas-lileikis-audrius-balsys-kiaules-sakme-3a5e3a673a3a/": {
     "active": true,
     "album": "Kiaulės Sakmė 2LP",
@@ -6265,7 +6279,7 @@
     "kind": "album"
   },
   "/albumai/teisutis-makacinas-sakmes-ir-pasakos-a4655873fff1/": {
-    "active": true,
+    "active": false,
     "album": "Sakmės Ir Pasakos",
     "artist": "Teisutis Makačinas",
     "artist_path": "/atlikejai/teisutis-makacinas-c3536bcabe93/",
@@ -6685,7 +6699,7 @@
     "kind": "album"
   },
   "/albumai/vairas-auksine-kolekcija-ac9547d977d2/": {
-    "active": false,
+    "active": true,
     "album": "Auksinė Kolekcija",
     "artist": "Vairas",
     "artist_path": "/atlikejai/vairas-d4c4811f7e94/",
