@@ -71,7 +71,7 @@
   },
   "/albumai/adas-gecevicius-aiste-ciurlionyte-ritmo-piesinys-8bbb1f614a8e/": {
     "active": true,
-    "album": "Ritmo Piešinys LP",
+    "album": "Ritmo Piešinys",
     "artist": "Adas Gecevičius, Aistė Čiurlionytė",
     "artist_path": "/atlikejai/adas-gecevicius-aiste-ciurlionyte-e565fb3b4555/",
     "kind": "album"
@@ -4354,7 +4354,7 @@
     "kind": "album"
   },
   "/albumai/mikalojus-konstantinas-ciurlionis-simfonines-poemos-miske-jura-60df209741bd/": {
-    "active": true,
+    "active": false,
     "album": "Simfoninės Poemos „Miške“ | „Jūra“",
     "artist": "Mikalojus Konstantinas Čiurlionis",
     "artist_path": "/atlikejai/mikalojus-konstantinas-ciurlionis-2ca8699c1332/",
@@ -6131,6 +6131,13 @@
     "artist_path": "/atlikejai/stasys-vainiunas-166c6b05bce1/",
     "kind": "album"
   },
+  "/albumai/state-philharmonic-chamber-orchestra-of-the-lithuanian-s-s-r-conductor-saulius-sondeckis-untitled-dcc7f09296c3/": {
+    "active": true,
+    "album": "Untitled",
+    "artist": "State Philharmonic Chamber Orchestra Of The Lithuanian S.S.R. , Conductor Saulius Sondeckis",
+    "artist_path": "/atlikejai/state-philharmonic-chamber-orchestra-of-the-lithuanian-s-s-r-conductor-saulius-sondeckis-b03d8ea52fc5/",
+    "kind": "album"
+  },
   "/albumai/stavaris-geriausios-dainos-pavok-si-albuma-694cdcd950f6/": {
     "active": true,
     "album": "Geriausios Dainos. Pavok Šį Albumą 2LP",
@@ -6768,6 +6775,13 @@
     "artist_path": "/atlikejai/varveklis-atsuktuvas-wc-uz-tevyne-lp-c9f9df4c95ef/",
     "kind": "album"
   },
+  "/albumai/veronika-januleviciute-lietuviu-liaudies-dainos-824ab309ba11/": {
+    "active": true,
+    "album": "Lietuvių Liaudies Dainos",
+    "artist": "Veronika Janulevičiūtė",
+    "artist_path": "/atlikejai/veronika-januleviciute-64c787b81b41/",
+    "kind": "album"
+  },
   "/albumai/veronika-povilioniene-akompanuoja-orkestrai-dainos-uz-lietuvos-laisve-70b6ef2db137/": {
     "active": true,
     "album": "Akompanuoja Orkestrai/Dainos Už Lietuvos Laisvę LP",
@@ -7190,7 +7204,7 @@
   },
   "/albumai/vytautas-landsbergis-horile-termontas-9e37c0cd09e0/": {
     "active": true,
-    "album": "Horilė Termontas LP",
+    "album": "Horilė Termontas",
     "artist": "Vytautas Landsbergis",
     "artist_path": "/atlikejai/vytautas-landsbergis-ad3ea8d849c5/",
     "kind": "album"
@@ -9243,7 +9257,7 @@
     "kind": "artist"
   },
   "/atlikejai/mikalojus-konstantinas-ciurlionis-2ca8699c1332/": {
-    "active": true,
+    "active": false,
     "artist": "Mikalojus Konstantinas Čiurlionis",
     "kind": "artist"
   },
@@ -10087,6 +10101,11 @@
     "artist": "Stasys Vainiūnas",
     "kind": "artist"
   },
+  "/atlikejai/state-philharmonic-chamber-orchestra-of-the-lithuanian-s-s-r-conductor-saulius-sondeckis-b03d8ea52fc5/": {
+    "active": true,
+    "artist": "State Philharmonic Chamber Orchestra Of The Lithuanian S.S.R. , Conductor Saulius Sondeckis",
+    "kind": "artist"
+  },
   "/atlikejai/stavaris-fcf8ce78015d/": {
     "active": true,
     "artist": "Stavaris",
@@ -10380,6 +10399,11 @@
   "/atlikejai/varveklis-atsuktuvas-wc-uz-tevyne-lp-c9f9df4c95ef/": {
     "active": true,
     "artist": "Varveklis, Atsuktuvas, WC, Už Tėvynę LP",
+    "kind": "artist"
+  },
+  "/atlikejai/veronika-januleviciute-64c787b81b41/": {
+    "active": true,
+    "artist": "Veronika Janulevičiūtė",
     "kind": "artist"
   },
   "/atlikejai/veronika-povilioniene-31503fa6b959/": {
