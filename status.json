@@ -1,24 +1,13 @@
 {
   "last_check": "2026-12-20T22:01:07.363873+00:00",
-  "last_retry_check": "2026-12-20T01:28:52.701614+00:00",
+  "last_retry_check": "2026-12-21T01:36:44.435632+00:00",
+  "greenlp_quick_retry": {},
   "greenlp_quick_last_success": "2026-12-21T00:46:56.196406+00:00",
-  "total_records": 26330,
-  "new_records": 12,
-  "lithuanian_records": 1726,
+  "total_records": 26353,
+  "new_records": 38,
+  "lithuanian_records": 1727,
   "checked_sources": [
-    "Vinilo namai",
-    "Vinilo zona",
-    "iMuzika",
-    "LPManija",
-    "GreenLP",
-    "Vinyloteka",
-    "Muzikumas",
-    "Vinilai.eu",
-    "Vinylomania",
-    "CDholikas",
-    "Pasidaryk Pats Records",
-    "Suru Records",
-    "Vinilo paštas"
+    "Muzika1.lt"
   ],
   "source_attempts": {
     "Vinilo namai": "2026-12-14T10:31:02.280939+00:00",
@@ -54,20 +43,13 @@
     "Atlikėjų parduotuvės:https://www.muzikosherojai.lt/shwr/": "2026-12-20T21:44:35.647921+00:00",
     "Pasidaryk Pats Records:lt": "2026-12-20T21:44:35.647921+00:00",
     "Pasidaryk Pats Records:full": "2026-12-20T22:01:07.363873+00:00",
-    "Muzika1.lt:full": "2026-12-20T22:01:07.363873+00:00",
+    "Muzika1.lt:full": "2026-12-21T01:36:44.435632+00:00",
     "Muzika1.lt:lt": "2026-12-20T21:44:35.647921+00:00",
     "Suru Records:lt": "2026-12-20T22:01:07.363873+00:00",
     "Vinilo paštas:full": "2026-12-20T22:01:07.363873+00:00",
     "Vinilo paštas:lt": "2026-12-20T21:44:35.647921+00:00"
   },
-  "full_retries": {
-    "Muzika1.lt": {
-      "at": "2026-12-20T22:50:29.905779+00:00",
-      "day": "2026-12-21",
-      "count": 1,
-      "error": "Duplicate catalogue page or product"
-    }
-  },
+  "full_retries": {},
   "full_success": {
     "Vinyloteka": "2026-12-20T22:50:29.885173+00:00",
     "Vinilai.eu": "2026-12-20T22:50:29.893604+00:00",
@@ -77,7 +59,7 @@
     "Muzikumas": "2026-12-20T22:50:29.889971+00:00",
     "CDholikas": "2026-12-20T22:50:29.901490+00:00",
     "Pasidaryk Pats Records": "2026-12-20T22:50:29.905748+00:00",
-    "Muzika1.lt": "2026-12-20T02:01:10.773454+00:00",
+    "Muzika1.lt": "2026-12-21T02:09:35.354089+00:00",
     "Vinilo paštas": "2026-12-20T22:50:29.912511+00:00"
   },
   "daily_full_date": "2026-12-21",
@@ -93,16 +75,8 @@
     "Vinyloteka",
     "iMuzika"
   ],
-  "daily_full_pending": [
-    "Muzika1.lt"
-  ],
-  "short_retries": {
-    "Muzika1.lt": {
-      "at": "2026-12-20T21:52:18.415257+00:00",
-      "count": 1,
-      "error": "Duplicate catalogue page or product"
-    }
-  },
+  "daily_full_pending": [],
+  "short_retries": {},
   "source_success": {
     "Vinilo namai": "2026-12-20T22:50:29.841534+00:00",
     "Vinilo zona": "2026-12-20T22:50:29.848894+00:00",
@@ -116,7 +90,7 @@
     "Vinylomania": "2026-12-20T22:50:29.897539+00:00",
     "CDholikas": "2026-12-20T22:50:29.901500+00:00",
     "Pasidaryk Pats Records": "2026-12-20T22:50:29.905758+00:00",
-    "Muzika1.lt": "2026-12-20T19:39:22.768718+00:00",
+    "Muzika1.lt": "2026-12-21T02:09:35.354107+00:00",
     "Suru Records": "2026-12-20T22:50:29.908912+00:00",
     "Atlikėjų parduotuvės – Kastetas": "2026-12-20T21:52:18.418916+00:00",
     "Atlikėjų parduotuvės – Giedrė": "2026-12-20T21:52:18.419827+00:00",
@@ -131,19 +105,22 @@
     "Atlikėjų parduotuvės – Giedrė",
     "Atlikėjų parduotuvės – Baltic Balkan",
     "Atlikėjų parduotuvės – Happyendless",
-    "Atlikėjų parduotuvės – SHWR"
+    "Atlikėjų parduotuvės – SHWR",
+    "Vinilo namai",
+    "Vinilo zona",
+    "iMuzika",
+    "LPManija",
+    "GreenLP",
+    "Vinyloteka",
+    "Muzikumas",
+    "Vinilai.eu",
+    "Vinylomania",
+    "CDholikas",
+    "Pasidaryk Pats Records",
+    "Suru Records",
+    "Vinilo paštas"
   ],
-  "recent_errors": [
-    {
-      "source": "Muzika1.lt",
-      "error": "Duplicate catalogue page or product"
-    }
-  ],
-  "errors": [
-    {
-      "source": "Muzika1.lt",
-      "error": "Duplicate catalogue page or product"
-    }
-  ],
+  "recent_errors": [],
+  "errors": [],
   "mode": "live"
 }
