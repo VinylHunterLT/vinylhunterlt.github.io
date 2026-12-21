@@ -120083,7 +120083,7 @@
   },
   "Muzika1.lt:4499": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "29.99 €",
+    "price": "38.49 €",
     "country_group": "lt"
   },
   "Muzika1.lt:3875": {
@@ -120198,7 +120198,7 @@
   },
   "Muzika1.lt:3808": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "37.99 €",
+    "price": "37.49 €",
     "country_group": "lt"
   },
   "Muzika1.lt:3312": {
@@ -134874,6 +134874,21 @@
   "Vinilo zona:6346": {
     "first_seen": "2026-12-21T06:30:30.052591+00:00",
     "price": "6.00 €",
+    "country_group": "lt"
+  },
+  "GreenLP:19354": {
+    "first_seen": "2026-12-21T16:19:58.579023+00:00",
+    "price": "90.00 €",
+    "country_group": "lt"
+  },
+  "Vinylomania:119566": {
+    "first_seen": "2026-12-21T16:19:58.579023+00:00",
+    "price": "110.00 €",
+    "country_group": "lt"
+  },
+  "Muzika1.lt:9371": {
+    "first_seen": "2026-12-21T16:19:58.579023+00:00",
+    "price": "34.49 €",
     "country_group": "lt"
   }
 }
