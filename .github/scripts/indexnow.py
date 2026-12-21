@@ -4,6 +4,7 @@ import json
 import re
 import sys
 import urllib.request
+import urllib.error
 import urllib.parse
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -12,7 +13,7 @@ HOST = "vinil.lt"
 KEY = "c906e38629a04a979373d72245b39d30"
 BASE = "https://" + HOST
 KEY_URL = f"{BASE}/{KEY}.txt"
-ENDPOINT = "https://api.indexnow.org/indexnow"
+ENDPOINT = "https://www.bing.com/indexnow"
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 # A check timestamp alone is not a new offer, price or inventory change.
 CHECKED = re.compile(rb"\(tikrinta \d{4}-\d{2}-\d{2} \d{2}:\d{2}(?::\d{2})?\)")
@@ -64,10 +65,14 @@ def notify(batch):
     request = urllib.request.Request(ENDPOINT, data=payload,
                                      headers={"Content-Type": "application/json; charset=utf-8",
                                               "User-Agent": "Vinil.lt IndexNow/1.0"})
-    with urllib.request.urlopen(request, timeout=60) as response:
-        if response.status not in (200, 202):
-            raise RuntimeError(f"Unexpected IndexNow HTTP {response.status}")
-        print(f"IndexNow HTTP {response.status}: {len(batch)} URLs accepted for processing", flush=True)
+    try:
+        with urllib.request.urlopen(request, timeout=60) as response:
+            if response.status not in (200, 202):
+                raise RuntimeError(f"Unexpected IndexNow HTTP {response.status}")
+            print(f"IndexNow HTTP {response.status}: {len(batch)} URLs accepted for processing", flush=True)
+    except urllib.error.HTTPError as error:
+        detail = error.read(400).decode("utf-8", errors="replace")
+        raise RuntimeError(f"IndexNow HTTP {error.code}: {detail}") from None
 
 
 def main():
