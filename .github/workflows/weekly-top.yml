@@ -46,6 +46,7 @@ jobs:
           set -euo pipefail
           cd engine
           cp ../public-site/{records,foreign_records}.json .
+          if [ -f ../public-site/weekly_top_history.json ]; then cp ../public-site/weekly_top_history.json .; fi
           if ! python3 weekly_top.py > "$RUNNER_TEMP/weekly-top.log" 2>&1; then
             echo "::error::Private ranking update failed; previous ranking retained."
             exit 1
@@ -59,6 +60,9 @@ jobs:
           assert isinstance(albums, list) and len(albums) <= 30
           assert all(isinstance(a, list) and len(a) == 2 and all(isinstance(v, str) for v in a) for a in albums)
           assert abs((datetime.now(timezone.utc)-datetime.fromisoformat(result["updated_at"])).total_seconds()) < 600
+          assert len(result["views"]) == len(albums)
+          assert all(isinstance(n, int) and n > 0 for n in result["views"])
+          assert isinstance(json.loads(Path("weekly_top_history.json").read_text()), dict)
           print("Ranking validated:", len(albums))
           PY
       - name: Publish ranking only
@@ -67,15 +71,15 @@ jobs:
           set -euo pipefail
           cd public-site
           base=$(git rev-parse HEAD)
-          cp ../engine/weekly_top.json .
+          cp ../engine/{weekly_top,weekly_top_history}.json .
           git config user.name "Vinyl Hunter LT"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add weekly_top.json
+          git add weekly_top.json weekly_top_history.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update weekly album popularity from private engine"
           for attempt in 1 2 3; do
             git fetch --no-tags origin main
-            if ! git diff --quiet "$base" origin/main -- weekly_top.json; then
+            if ! git diff --quiet "$base" origin/main -- weekly_top.json weekly_top_history.json; then
               echo "::error::Ranking changed concurrently; refusing stale publication."
               exit 1
             fi
