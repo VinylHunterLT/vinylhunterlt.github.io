@@ -1,7 +1,7 @@
 {
-  "last_check": "2026-12-20T23:42:32.406523+00:00",
-  "last_attempt": "2026-12-20T22:52:34.480058+00:00",
-  "total_records": 2134,
+  "last_check": "2026-12-21T23:46:16.513104+00:00",
+  "last_attempt": "2026-12-21T22:56:19.069388+00:00",
+  "total_records": 2133,
   "new_records": 1,
   "discounted_records": 0,
   "records": [
@@ -33468,28 +33468,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:35589",
-      "artist": "Depeche Mode",
-      "album": "Memento Mori: Mexico City (Limited Indie Exclusive Edition Silver Vinyl) (4LP)",
-      "price": "85.00 €",
-      "price_value": 85.0,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2025",
-      "record_label": "Columbia / Sony Music – 19802990851",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/depeche-mode-memento-mori-mexico-city-limited-indie-exclusive-edition-silver-vinyl-4lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/12/depeche-mode-memento-mori-mexico-city-silver-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:35608",
       "artist": "VA",
       "album": "I Love Retro Dance 90’s Vol.3 (Limited Edition) (LP)",
@@ -38301,28 +38279,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/bts-arirang-group-red-vinyl-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2026/05/bts-arirang-red-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:38408",
-      "artist": "Jennifer Lopez",
-      "album": "J.Lo (Reissue 25th Anniversary Edition) (2LP)",
-      "price": "37.40 €",
-      "price_value": 37.4,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "Epic / Legacy / Sony Music – 19802971071",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/jennifer-lopez-j-lo-reissue-25th-anniversary-edition-2lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/05/jennifer-lopez-j-lo-1.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -46951,6 +46907,28 @@
         "33"
       ],
       "first_seen": "2026-12-20T22:52:34.480058+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42419",
+      "artist": "Nickelback",
+      "album": "The Best Of, Volume 1 (Reissue) (2LP)",
+      "price": "38.25 €",
+      "price_value": 38.25,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Roadrunner Records / Rhino – RI-729740 / 603497801718",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/nickelback-the-best-of-volume-1-reissue-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/nickelback-the-best-of-vol-1-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-21T22:56:19.069388+00:00",
       "previous_price": null
     }
   ],
@@ -60022,22 +60000,28 @@
       "price": "37.40 €",
       "previous_price": null,
       "price_changes": []
+    },
+    "LPManija:42419": {
+      "first_seen": "2026-12-21T22:56:19.069388+00:00",
+      "price": "38.25 €",
+      "previous_price": null,
+      "price_changes": []
     }
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-20T22:52:34.512442+00:00",
-      "last_success": "2026-12-20T23:38:28.280663+00:00",
-      "count": 2103,
+      "last_attempt": "2026-12-21T22:56:19.101726+00:00",
+      "last_success": "2026-12-21T23:42:12.010825+00:00",
+      "count": 2102,
       "failures": 0,
-      "day": "2026-12-21"
+      "day": "2026-12-22"
     },
     "31": {
-      "last_attempt": "2026-12-20T23:38:28.280691+00:00",
-      "last_success": "2026-12-20T23:42:32.404597+00:00",
+      "last_attempt": "2026-12-21T23:42:12.010865+00:00",
+      "last_success": "2026-12-21T23:46:16.510856+00:00",
       "count": 31,
       "failures": 0,
-      "day": "2026-12-21"
+      "day": "2026-12-22"
     }
   },
   "errors": []
