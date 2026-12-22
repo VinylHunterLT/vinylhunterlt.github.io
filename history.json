@@ -116327,7 +116327,7 @@
   "iMuzika:102020": {
     "first_seen": "2026-12-15T22:16:12.523250+00:00",
     "price": "49.00 €",
-    "country_group": "foreign"
+    "country_group": "lt"
   },
   "Vinyloteka:138106": {
     "first_seen": "2026-12-15T22:16:12.523250+00:00",
@@ -157695,6 +157695,26 @@
   "Vinilo studija:39311": {
     "first_seen": "",
     "price": "45.00 €",
+    "country_group": "lt"
+  },
+  "Vinylomania:67026": {
+    "first_seen": "2026-12-22T11:44:59.257390+00:00",
+    "price": "40.00 €",
+    "country_group": "lt"
+  },
+  "Vinilo paštas:32093532": {
+    "first_seen": "2026-12-22T11:44:59.257390+00:00",
+    "price": "50.00 €",
+    "country_group": "lt"
+  },
+  "Vinilo paštas:32093533": {
+    "first_seen": "2026-12-22T11:44:59.257390+00:00",
+    "price": "50.00 €",
+    "country_group": "lt"
+  },
+  "Vinilo paštas:32093534": {
+    "first_seen": "2026-12-22T11:44:59.257390+00:00",
+    "price": "50.00 €",
     "country_group": "lt"
   }
 }
