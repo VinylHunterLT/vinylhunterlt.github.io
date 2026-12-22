@@ -21175,7 +21175,7 @@
   },
   "Vinyloteka:137841": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
-    "price": "43.00 €",
+    "price": "40.00 €",
     "country_group": "lt"
   },
   "Vinyloteka:137840": {
@@ -60384,7 +60384,8 @@
   },
   "Vinyloteka:77780": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "foreign"
   },
   "Vinyloteka:77779": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
@@ -80801,7 +80802,7 @@
   },
   "Vinyloteka:47637": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
-    "price": "29.00 €",
+    "price": "32.00 €",
     "country_group": "foreign"
   },
   "Vinyloteka:47641": {
@@ -83090,7 +83091,7 @@
   },
   "Vinyloteka:44663": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
-    "price": "37.00 €",
+    "price": "39.00 €",
     "country_group": "foreign"
   },
   "Vinyloteka:44607": {
@@ -135044,6 +135045,86 @@
   "Muzika1.lt:12096": {
     "first_seen": "2026-12-21T22:01:19.793724+00:00",
     "price": "35.49 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:135139": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "40.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:111651": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "34.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:109713": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "47.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:109711": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "46.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:105094": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "34.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:100759": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "41.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:99666": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "37.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:93388": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "32.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:74019": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "34.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:73780": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "32.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:70615": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "34.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:64469": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "32.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:60635": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "38.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:59475": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "33.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:54506": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "32.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:44001": {
+    "first_seen": "2026-12-22T01:02:41.402344+00:00",
+    "price": "32.00 €",
     "country_group": "foreign"
   }
 }
