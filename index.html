@@ -171,6 +171,7 @@ main.catalog-loading #count:empty{display:none}
 .discogs-search:hover,.discogs-search:focus-visible{background:#dfb875;color:#141414}
 .catalog-empty{grid-column:1/-1;text-align:center;padding:26px 8px;color:#ddd}
 @media(max-width:600px){.discogs-search{width:100%}}
+.searchbar .sort-filter{min-width:0}.sort-filter summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sort-filter label{position:relative;cursor:pointer}.sort-filter label input[type=radio]{position:absolute;width:14px;height:14px;opacity:0;margin:0;padding:0}.sort-filter .sort-check{width:14px;height:14px;border:1px solid #999;border-radius:2px;box-sizing:border-box;flex:none;background:#222;display:grid;place-items:center;color:#222;font-size:12px;line-height:1;font-weight:bold}.sort-filter input:checked+.sort-check{background:#dfb875;border-color:#dfb875}.sort-filter input:checked+.sort-check:after{content:"✓"}.sort-filter input:focus-visible+.sort-check{outline:2px solid #dfb875;outline-offset:3px}
 </style>
 <script>
 (function(){
@@ -253,15 +254,17 @@ document.addEventListener("DOMContentLoaded",init);
 
 <div class="filters">
 <input id="maxprice" aria-label="Kaina iki €" data-aria-label="Kaina iki €" type="number" min="0" data-placeholder="Kaina iki €" placeholder="Kaina iki €" oninput="render()">
-<select id="sort" aria-label="Rikiuoti albumus" data-aria-label="Rikiuoti albumus" onchange="render()">
-<option value="recent" data-i18n="Naujausi radiniai">Naujausi radiniai</option>
-<option value="cheap" data-i18n="Pigiausios">Pigiausios</option>
-<option value="expensive" data-i18n="Brangiausios">Brangiausios</option>
-<option value="artist" data-i18n="Pagal atlikėją">Pagal atlikėją</option>
-</select>
+<details class="shops sort-filter" id="sortFilter">
+<summary id="sortSummary" data-i18n="Naujausi radiniai">Naujausi radiniai</summary>
+<div class="shop-popup" role="radiogroup" aria-label="Rikiuoti albumus" data-aria-label="Rikiuoti albumus">
+<label><input type="radio" name="catalogSort" value="recent" checked onchange="changeSort(this)"> <span class="sort-check" aria-hidden="true"></span><span data-i18n="Naujausi radiniai">Naujausi radiniai</span></label>
+<label><input type="radio" name="catalogSort" value="cheap" onchange="changeSort(this)"> <span class="sort-check" aria-hidden="true"></span><span data-i18n="Pigiausios">Pigiausios</span></label>
+<label><input type="radio" name="catalogSort" value="expensive" onchange="changeSort(this)"> <span class="sort-check" aria-hidden="true"></span><span data-i18n="Brangiausios">Brangiausios</span></label>
+<label><input type="radio" name="catalogSort" value="artist" onchange="changeSort(this)"> <span class="sort-check" aria-hidden="true"></span><span data-i18n="Pagal atlikėją">Pagal atlikėją</span></label>
+</div></details>
 </div>
 
-<details class="shops"><summary id="shopSummary" data-i18n="Parduotuvės: visos">Parduotuvės: visos</summary>
+<details class="shops" id="shopFilter"><summary id="shopSummary" data-i18n="Parduotuvės: visos">Parduotuvės: visos</summary>
 <div class="shop-popup"><label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span id="allShopsLabel" data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
 <div id="shopOptions"></div></div></details></div>
 <div class="viewbar"><p id="count"></p><p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p></div>
@@ -331,7 +334,7 @@ try{localStorage.setItem("vhExcludedShops",JSON.stringify([...excludedShops]));l
 function updateShops(){
 const publishers=publisherMode();
 const excluded=publishers?excludedPublishers:excludedShops;
-if(shopFilterIsPublisher!==null&&shopFilterIsPublisher!==publishers)document.querySelector("details.shops").open=false;
+if(shopFilterIsPublisher!==null&&shopFilterIsPublisher!==publishers)document.getElementById("shopFilter").open=false;
 shopFilterIsPublisher=publishers;
 const labelText=publishers?"Visi leidėjai":"Visos parduotuvės";
 const allLabel=document.getElementById("allShopsLabel");allLabel.dataset.i18n=labelText;allLabel.textContent=t(labelText);
@@ -351,11 +354,18 @@ const selected=names.filter(n=>!excluded.has(n)).length;
 const all=document.getElementById("allShops");all.checked=selected===names.length;all.indeterminate=selected>0&&selected<names.length;
 const summary=document.getElementById("shopSummary");const prefix=publishers?"Leidėjai: ":"Parduotuvės: ";summary.textContent=t(prefix)+(selected===names.length?t(publishers?"visi":"visos"):selected+t(" iš ")+names.length);
 }
-// Dismiss the shop filter on outside clicks without changing selections.
+// Dismiss either filter on outside clicks without changing selections.
 document.addEventListener("click", e => {
-  const shops = document.querySelector("details.shops[open]");
-  if (shops && !shops.contains(e.target)) shops.open = false;
+  for(const filter of document.querySelectorAll("details.shops[open]"))if(!filter.contains(e.target))filter.open=false;
 }, true);
+function changeSort(input){
+  const summary=document.getElementById("sortSummary");
+  const label=input.parentElement.querySelector("[data-i18n]").dataset.i18n;
+  summary.dataset.i18n=label;summary.textContent=t(label);
+  document.getElementById("sortFilter").open=false;
+  document.getElementById("sortSummary").focus();
+  render();
+}
 function toggleAllShops(checked){
 if(publisherMode())excludedPublishers=new Set(checked?[]:publisherSources);else excludedShops=new Set(checked?[]:records.map(r=>r.source||"Nežinoma"));saveShops();updateShops();render();
 }
@@ -532,7 +542,7 @@ document.getElementById("stockPanel").hidden=true;document.getElementById("resul
 const q=normalizeSearch(document.getElementById("search").value);
 
 const max=document.getElementById("maxprice").value;
-const sort=document.getElementById("sort").value;
+const sort=document.querySelector('input[name="catalogSort"]:checked').value;
 
 const announcements=category==="anonsai"&&!favoritesOnly;
 const today=catalogueToday();
