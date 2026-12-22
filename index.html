@@ -171,7 +171,6 @@ main.catalog-loading #count:empty{display:none}
 .discogs-search:hover,.discogs-search:focus-visible{background:#dfb875;color:#141414}
 .catalog-empty{grid-column:1/-1;text-align:center;padding:26px 8px;color:#ddd}
 @media(max-width:600px){.discogs-search{width:100%}}
-.publisher-note{margin:8px 0;color:#ddd;font-size:13px;line-height:1.55}.publisher-note a{color:#dfb875;text-decoration:underline}#publisherSelect{min-width:0;text-overflow:ellipsis}
 </style>
 <script>
 (function(){
@@ -263,9 +262,8 @@ document.addEventListener("DOMContentLoaded",init);
 </div>
 
 <details class="shops"><summary id="shopSummary" data-i18n="Parduotuvės: visos">Parduotuvės: visos</summary>
-<div class="shop-popup"><label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
-<div id="shopOptions"></div></div></details><select id="publisherSelect" hidden aria-label="Pasirinkti leidėją" data-aria-label="Pasirinkti leidėją" onchange="render()"><option value="all" data-i18n="Visi leidėjai">Visi leidėjai</option><option value="Suru Records">Suru Records</option><option value="Pasidaryk Pats Records">Pasidaryk Pats Records</option><option value="Vinilo studija">Vinilo studija</option></select></div>
-<div id="publisherNote" hidden class="publisher-note"><span data-i18n="Leidėjų parduotuvių pasiūlymai. Ne visos plokštelės yra jų pačių leidiniai.">Leidėjų parduotuvių pasiūlymai. Ne visos plokštelės yra jų pačių leidiniai.</span> <a href="https://mamontovas.lt/parduotuve/?tipas=vinyl" target="_blank" rel="noopener noreferrer">Mono Stereo Įrašai</a> <span data-i18n="(katalogas dar nesusietas)">(katalogas dar nesusietas)</span></div>
+<div class="shop-popup"><label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span id="allShopsLabel" data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
+<div id="shopOptions"></div></div></details></div>
 <div class="viewbar"><p id="count"></p><p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p></div>
 <section id="stockPanel" class="stock-panel" hidden></section><div class="catalog-layout" id="catalogLayout" aria-busy="true"><div class="catalog-content"><div id="results"></div>
 <button id="more" style="width:100%;margin:12px 0" hidden data-i18n="Rodyti daugiau">Rodyti daugiau</button></div><aside class="weekly-top" id="weeklyTop" hidden><h2 data-i18n="Savaitės TOP 3">Savaitės TOP 3</h2><p class="weekly-top-note" data-i18n="Redakcijos atranka">Redakcijos atranka</p><div class="top-items" id="topItems"></div></aside></div>
@@ -316,32 +314,42 @@ Object.assign(translations,{"Išankstinis užsakymas":"Pre-order","Planuojamas i
 let country="lt";
 let category="all";
 const publisherSources=new Set(["Suru Records","Pasidaryk Pats Records","Vinilo studija"]);
-function publisherOffer(r,selected){return r.type==="nauji"&&publisherSources.has(r.source)&&(selected==="all"||r.source===selected);}
-Object.assign(translations,{"Leidėjai":"Labels","Visi leidėjai":"All labels","Pasirinkti leidėją":"Choose a label","Leidėjų parduotuvių pasiūlymai. Ne visos plokštelės yra jų pačių leidiniai.":"Offers from label shops. Not every record is their own release.","(katalogas dar nesusietas)":"(catalogue not yet connected)"});
+function publisherOffer(r){return r.type==="nauji"&&publisherSources.has(r.source);}
+function publisherMode(){return category==="publishers"&&!favoritesOnly&&!stockMode;}
+let excludedPublishers=new Set();
+let shopFilterIsPublisher=null;
+Object.assign(translations,{"Leidėjai":"Labels","Visi leidėjai":"All labels","Leidėjai: ":"Labels: ","visi":"all"});
 let excludedShops=new Set();
 try{const saved=JSON.parse(localStorage.getItem("vhExcludedShops")||"[]");if(Array.isArray(saved))excludedShops=new Set(saved);}catch{}
+try{const saved=JSON.parse(localStorage.getItem("vhExcludedPublishers")||"[]");if(Array.isArray(saved))excludedPublishers=new Set(saved);}catch{}
 function normalizeSearch(value){
 return String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
 }
 function saveShops(){
-try{localStorage.setItem("vhExcludedShops",JSON.stringify([...excludedShops]));}catch{}
+try{localStorage.setItem("vhExcludedShops",JSON.stringify([...excludedShops]));localStorage.setItem("vhExcludedPublishers",JSON.stringify([...excludedPublishers]));}catch{}
 }
 function updateShops(){
+const publishers=publisherMode();
+const excluded=publishers?excludedPublishers:excludedShops;
+if(shopFilterIsPublisher!==null&&shopFilterIsPublisher!==publishers)document.querySelector("details.shops").open=false;
+shopFilterIsPublisher=publishers;
+const labelText=publishers?"Visi leidėjai":"Visos parduotuvės";
+const allLabel=document.getElementById("allShopsLabel");allLabel.dataset.i18n=labelText;allLabel.textContent=t(labelText);
 const counts=new Map();
-for(const r of records){const name=r.source||"Nežinoma";counts.set(name,(counts.get(name)||0)+1);}
+for(const r of records){if(publishers&&!publisherOffer(r))continue;const name=r.source||"Nežinoma";counts.set(name,(counts.get(name)||0)+1);}
 const names=[...counts.keys()].sort((a,b)=>a.localeCompare(b,"lt"));
 const container=document.getElementById("shopOptions");
 container.replaceChildren();
 for(const name of names){
 const label=document.createElement("label");
-const cb=document.createElement("input");cb.type="checkbox";cb.checked=!excludedShops.has(name);
-cb.onchange=()=>{if(cb.checked)excludedShops.delete(name);else excludedShops.add(name);saveShops();updateShops();render();};
+const cb=document.createElement("input");cb.type="checkbox";cb.checked=!excluded.has(name);
+cb.onchange=()=>{if(cb.checked)excluded.delete(name);else excluded.add(name);saveShops();updateShops();render();};
 const count=document.createElement("small");count.textContent=counts.get(name);
 label.append(cb,document.createTextNode(t(name)),count);container.append(label);
 }
-const selected=names.filter(n=>!excludedShops.has(n)).length;
+const selected=names.filter(n=>!excluded.has(n)).length;
 const all=document.getElementById("allShops");all.checked=selected===names.length;all.indeterminate=selected>0&&selected<names.length;
-document.getElementById("shopSummary").textContent=t("Parduotuvės: ")+(selected===names.length?t("visos"):selected+t(" iš ")+names.length);
+const summary=document.getElementById("shopSummary");const prefix=publishers?"Leidėjai: ":"Parduotuvės: ";summary.textContent=t(prefix)+(selected===names.length?t(publishers?"visi":"visos"):selected+t(" iš ")+names.length);
 }
 // Dismiss the shop filter on outside clicks without changing selections.
 document.addEventListener("click", e => {
@@ -349,7 +357,7 @@ document.addEventListener("click", e => {
   if (shops && !shops.contains(e.target)) shops.open = false;
 }, true);
 function toggleAllShops(checked){
-excludedShops=new Set(checked?[]:records.map(r=>r.source||"Nežinoma"));saveShops();updateShops();render();
+if(publisherMode())excludedPublishers=new Set(checked?[]:publisherSources);else excludedShops=new Set(checked?[]:records.map(r=>r.source||"Nežinoma"));saveShops();updateShops();render();
 }
 
 function safe(value){
@@ -393,8 +401,8 @@ render();
 
 function setType(value,button){
 stockMode=false;
-if((value==="anonsai"||value==="publishers")&&category!==value){favoritesOnly=false;updateFavorites();clearSearch();country="all";activate(document.querySelector("button[onclick=\"setCountry('all',this)\"]"));}
-if(value==="publishers"&&category!==value){document.getElementById("publisherSelect").value="all";document.getElementById("maxprice").value="";document.getElementById("sort").value="recent";}
+if(value==="anonsai"&&category!==value){favoritesOnly=false;updateFavorites();clearSearch();country="all";activate(document.querySelector("button[onclick=\"setCountry('all',this)\"]"));}
+if(value==="publishers"&&category!==value){favoritesOnly=false;updateFavorites();}
 category=value;
 activate(button);
 render();
@@ -510,19 +518,15 @@ layout.hidden=stockMode;
 const live=weeklyRanking!==null;
 const picks=weeklyAlbums;
 const note=panel.querySelector(".weekly-top-note");note.dataset.i18n=live?"Pagal 7 dienų peržiūras":"Redakcijos atranka";note.textContent=t(note.dataset.i18n);
-panel.hidden=stockMode||favoritesOnly||category==="publishers"||!picks.length;
+panel.hidden=stockMode||favoritesOnly||!picks.length;
 layout.style.gridTemplateColumns=panel.hidden?"minmax(0,1fr)":"";
 document.getElementById("topItems").innerHTML=picks.map(r=>'<button type="button" class="top-card" data-top-id="'+safe(r.id)+'">'+albumCover(r)+'<strong>'+safe(r.artist)+'</strong><small>'+safe(r.album)+'</small><span class="top-price">'+safe(r.price)+'</span></button>').join("");
 }
 document.getElementById("topItems").addEventListener("click",e=>{const b=e.target.closest("[data-top-id]");if(!b)return;const r=records.find(x=>String(x.id)===b.dataset.topId);if(r){vhAlbumEvent("weekly_top_click",r);openAlbum(String(r.id));}});
 function render(){
 renderWeeklyTop();
-const publishers=category==="publishers"&&!favoritesOnly&&!stockMode;
-const publisherSelect=document.getElementById("publisherSelect");
-publisherSelect.hidden=!publishers;
-document.getElementById("publisherNote").hidden=!publishers;
-document.querySelector("details.shops").hidden=publishers;
-const selectedPublisher=publisherSelect.value;
+const publishers=publisherMode();
+if(shopFilterIsPublisher!==publishers)updateShops();
 if(stockMode){renderStock();return;}
 document.getElementById("stockPanel").hidden=true;document.getElementById("results").hidden=false;document.getElementById("stockButton").classList.remove("active");
 const q=normalizeSearch(document.getElementById("search").value);
@@ -535,7 +539,7 @@ const today=catalogueToday();
 let items=(announcements?announcementRecords:records).filter(r=>{
 if(announcements&&r.release_date<=today)return false;
 if(favoritesOnly)return favorites.has(String(r.id)) && (!q || normalizeSearch((r.artist||"")+" "+(r.album||"")).includes(q));
-if(publishers?!publisherOffer(r,selectedPublisher):excludedShops.has(r.source||"Nežinoma"))return false;
+if(publishers?(!publisherOffer(r)||excludedPublishers.has(r.source)):excludedShops.has(r.source||"Nežinoma"))return false;
 if(country!=="all" &&
 r.country_group!==country)return false;
 
@@ -554,7 +558,7 @@ const offerTotal=items.length;
 if(!favoritesOnly&&!announcements){
 const eligible=new Map();
 for(const r of records){
-if(!r.offerKey||(publishers?!publisherOffer(r,selectedPublisher):excludedShops.has(r.source||"Nežinoma")))continue;
+if(!r.offerKey||(publishers?(!publisherOffer(r)||excludedPublishers.has(r.source)):excludedShops.has(r.source||"Nežinoma")))continue;
 if(country!=="all"&&r.country_group!==country)continue;
 if(!["all","recent","discount","publishers"].includes(category)&&r.type!==category)continue;
 const k=r.offerKey;
