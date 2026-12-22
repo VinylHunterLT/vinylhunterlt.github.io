@@ -329,6 +329,14 @@
     "kind": "album"
   },
   "/albumai/andrius-kulikauskas-bun-tep-box-set-b29d5478401c/": {
+    "active": false,
+    "album": "Būn Tep 2LP Box Set",
+    "artist": "Andrius Kulikauskas",
+    "artist_path": "/atlikejai/andrius-kulikauskas-708e235df1e6/",
+    "kind": "album",
+    "redirect_to": "/albumai/andrius-kulikauskas-bun-tep-e0499d8c83d5/"
+  },
+  "/albumai/andrius-kulikauskas-bun-tep-e0499d8c83d5/": {
     "active": true,
     "album": "Būn Tep 2LP Box Set",
     "artist": "Andrius Kulikauskas",
@@ -384,9 +392,16 @@
     "artist_path": "/atlikejai/andy-abro-band-647863941c1d/",
     "kind": "album"
   },
+  "/albumai/angelou-all-in-good-time-7-ep-e32e4519faee/": {
+    "active": true,
+    "album": "All In Good Time 7″ EP",
+    "artist": "Angelou",
+    "artist_path": "/atlikejai/angelou-c9e7ce826062/",
+    "kind": "album"
+  },
   "/albumai/angelou-rodeo-13ae8236ab0f/": {
     "active": true,
-    "album": "Rodeo 1LP",
+    "album": "Rodeo LP",
     "artist": "Angelou",
     "artist_path": "/atlikejai/angelou-c9e7ce826062/",
     "kind": "album"
@@ -783,12 +798,20 @@
     "artist_path": "/atlikejai/balys-dvarionas-9aa710eaa8ff/",
     "kind": "album"
   },
-  "/albumai/banaitis-jurate-ir-kastytis-box-3186c9195a77/": {
+  "/albumai/banaitis-jurate-ir-kastytis-886ac346c98e/": {
     "active": true,
     "album": "Jūratė Ir Kastytis 3LP Box",
     "artist": "Banaitis",
     "artist_path": "/atlikejai/banaitis-5040337b679a/",
     "kind": "album"
+  },
+  "/albumai/banaitis-jurate-ir-kastytis-box-3186c9195a77/": {
+    "active": false,
+    "album": "Jūratė Ir Kastytis 3LP Box",
+    "artist": "Banaitis",
+    "artist_path": "/atlikejai/banaitis-5040337b679a/",
+    "kind": "album",
+    "redirect_to": "/albumai/banaitis-jurate-ir-kastytis-886ac346c98e/"
   },
   "/albumai/baras-contemporary-lt-composers-scores-to-a-barysas-9e0a4cd86239/": {
     "active": true,
@@ -1651,6 +1674,13 @@
     "artist_path": "/atlikejai/eduardas-miezelaitis-9b914e4efa45/",
     "kind": "album"
   },
+  "/albumai/egidijus-buozis-labyrinth-9d0fd62040c9/": {
+    "active": true,
+    "album": "LABYRINTH",
+    "artist": "Egidijus Buožis",
+    "artist_path": "/atlikejai/egidijus-buozis-faea53ec927c/",
+    "kind": "album"
+  },
   "/albumai/egidijus-sipavicius-pedsakai-roberto-stanionio-dainos-35790fcd3d4b/": {
     "active": true,
     "album": "Pėdsakai, Roberto Stanionio Dainos LP",
@@ -2086,11 +2116,12 @@
     "kind": "album"
   },
   "/albumai/g-g-sindikatas-unplugged-box-9685693a07e2/": {
-    "active": true,
+    "active": false,
     "album": "Unplugged 3LP Box",
     "artist": "G & G Sindikatas",
     "artist_path": "/atlikejai/g-g-sindikatas-a5b30aa7231c/",
-    "kind": "album"
+    "kind": "album",
+    "redirect_to": "/albumai/g-g-sindikatas-unplugged-689f191d57b6/"
   },
   "/albumai/g-k-g-bliuzo-katinai-lp-g-k-g-bliuzo-katinai-ff8b6c54c966/": {
     "active": true,
@@ -2232,12 +2263,20 @@
     "artist_path": "/atlikejai/giacomo-puccini-b3a0a34ffcb6/",
     "kind": "album"
   },
-  "/albumai/giacomo-puccini-boema-opera-in-4-acte-box-0ff7fc927565/": {
+  "/albumai/giacomo-puccini-boema-opera-in-4-acte-a5b464fbdc30/": {
     "active": true,
     "album": "Boema (Operă În 4 Acte) 3LP Box",
     "artist": "Giacomo Puccini",
     "artist_path": "/atlikejai/giacomo-puccini-b3a0a34ffcb6/",
     "kind": "album"
+  },
+  "/albumai/giacomo-puccini-boema-opera-in-4-acte-box-0ff7fc927565/": {
+    "active": false,
+    "album": "Boema (Operă În 4 Acte) 3LP Box",
+    "artist": "Giacomo Puccini",
+    "artist_path": "/atlikejai/giacomo-puccini-b3a0a34ffcb6/",
+    "kind": "album",
+    "redirect_to": "/albumai/giacomo-puccini-boema-opera-in-4-acte-a5b464fbdc30/"
   },
   "/albumai/giacomo-puccini-irena-milkeviciute-the-orchestra-of-the-state-academic-theatre-of-opera-and-ballet-o-6d145f4eb85e/": {
     "active": true,
@@ -2792,6 +2831,13 @@
     "artist_path": "/atlikejai/jessica-shy-df2f15653873/",
     "kind": "album"
   },
+  "/albumai/jessica-shy-liepa-blue-43407f09fa05/": {
+    "active": true,
+    "album": "Liepa LP (Blue Vinyl)",
+    "artist": "Jessica Shy",
+    "artist_path": "/atlikejai/jessica-shy-df2f15653873/",
+    "kind": "album"
+  },
   "/albumai/jessica-shy-zveris-3537d82102ab/": {
     "active": true,
     "album": "„Žvėris“",
@@ -3009,12 +3055,20 @@
     "artist_path": "/atlikejai/jurga-33443237d271/",
     "kind": "album"
   },
-  "/albumai/jurga-aukso-pieva-deluxe-2xlp-2020-ae01216c6aa5/": {
+  "/albumai/jurga-aukso-pieva-deluxe-2020-007ecce2747c/": {
     "active": true,
     "album": "„Aukso pieva (Deluxe)“ 2xLP, 2020",
     "artist": "Jurga",
     "artist_path": "/atlikejai/jurga-33443237d271/",
     "kind": "album"
+  },
+  "/albumai/jurga-aukso-pieva-deluxe-2xlp-2020-ae01216c6aa5/": {
+    "active": false,
+    "album": "„Aukso pieva (Deluxe)“ 2xLP, 2020",
+    "artist": "Jurga",
+    "artist_path": "/atlikejai/jurga-33443237d271/",
+    "kind": "album",
+    "redirect_to": "/albumai/jurga-aukso-pieva-deluxe-2020-007ecce2747c/"
   },
   "/albumai/jurga-aukso-pieva-reissue-remastered-deluxe-38c2166d0ea8/": {
     "active": true,
@@ -3737,6 +3791,13 @@
     "artist_path": "/atlikejai/leon-somov-03eb91bf4824/",
     "kind": "album"
   },
+  "/albumai/leon-somov-dileta-find-you-af3cfdb82c06/": {
+    "active": true,
+    "album": "Find You LP",
+    "artist": "Leon Somov & Dileta",
+    "artist_path": "/atlikejai/leon-somov-dileta-8fef9cee88af/",
+    "kind": "album"
+  },
   "/albumai/leon-somov-feat-dileta-find-you-b7d450af6a19/": {
     "active": true,
     "album": "Find You",
@@ -3882,6 +3943,20 @@
     "album": "Vasaros Naktys",
     "artist": "Lina Štalytė",
     "artist_path": "/atlikejai/lina-stalyte-6d98204c702a/",
+    "kind": "album"
+  },
+  "/albumai/linas-adomaitis-stebuklas-c5fb39bee778/": {
+    "active": true,
+    "album": "Stebuklas",
+    "artist": "Linas Adomaitis",
+    "artist_path": "/atlikejai/linas-adomaitis-1ee231152dc7/",
+    "kind": "album"
+  },
+  "/albumai/linas-adomaitis-window-of-my-soul-de76278c0eca/": {
+    "active": true,
+    "album": "Window of my soul",
+    "artist": "Linas Adomaitis",
+    "artist_path": "/atlikejai/linas-adomaitis-1ee231152dc7/",
     "kind": "album"
   },
   "/albumai/linkyte-monika-healing-3816554a78d6/": {
@@ -4514,6 +4589,13 @@
     "artist_path": "/atlikejai/monika-linkyte-789f3825908f/",
     "kind": "album"
   },
+  "/albumai/monika-linkyte-healing-ep-white-coloured-beaffe0e74a6/": {
+    "active": true,
+    "album": "Healing EP (White Coloured)",
+    "artist": "Monika Linkytė",
+    "artist_path": "/atlikejai/monika-linkyte-789f3825908f/",
+    "kind": "album"
+  },
   "/albumai/monika-liu-kodel-tu-cia-8e95dc074648/": {
     "active": true,
     "album": "Kodėl Tu Čia?",
@@ -4531,6 +4613,13 @@
   "/albumai/monika-liu-melodija-3507015f595e/": {
     "active": true,
     "album": "Melodija",
+    "artist": "Monika Liu",
+    "artist_path": "/atlikejai/monika-liu-b072e26a4d1d/",
+    "kind": "album"
+  },
+  "/albumai/monika-liu-melodija-ep-8e178b16232f/": {
+    "active": true,
+    "album": "Melodija EP",
     "artist": "Monika Liu",
     "artist_path": "/atlikejai/monika-liu-b072e26a4d1d/",
     "kind": "album"
@@ -4764,6 +4853,13 @@
     "album": "AUKA SENIEMS DIEVAMS LP",
     "artist": "OBTEST",
     "artist_path": "/atlikejai/obtest-40d3bd299223/",
+    "kind": "album"
+  },
+  "/albumai/og-version-bilietas-i-roju-grey-e86dd65a27f6/": {
+    "active": true,
+    "album": "Bilietas Į Rojų (Grey Vinyl) LP",
+    "artist": "OG Version",
+    "artist_path": "/atlikejai/og-version-db0bcee3171f/",
     "kind": "album"
   },
   "/albumai/oktava-mindaugas-tamosiunas-mindaugo-tamosiuno-kuriniai-6610b6a04af0/": {
@@ -6810,12 +6906,20 @@
     "artist_path": "/atlikejai/veronika-povilioniene-31503fa6b959/",
     "kind": "album"
   },
-  "/albumai/veronika-povilioniene-antologija-box-set-cb36bff4ccc3/": {
+  "/albumai/veronika-povilioniene-antologija-95e46e51668c/": {
     "active": true,
     "album": "Antologija 3LP Box Set",
     "artist": "Veronika Povilionienė",
     "artist_path": "/atlikejai/veronika-povilioniene-31503fa6b959/",
     "kind": "album"
+  },
+  "/albumai/veronika-povilioniene-antologija-box-set-cb36bff4ccc3/": {
+    "active": false,
+    "album": "Antologija 3LP Box Set",
+    "artist": "Veronika Povilionienė",
+    "artist_path": "/atlikejai/veronika-povilioniene-31503fa6b959/",
+    "kind": "album",
+    "redirect_to": "/albumai/veronika-povilioniene-antologija-95e46e51668c/"
   },
   "/albumai/veronika-povilioniene-antologija-graziausios-giesmes-261e17cef160/": {
     "active": true,
@@ -7188,6 +7292,13 @@
     "artist_path": "/atlikejai/vytautas-jurgutis-9d84404b1284/",
     "kind": "album"
   },
+  "/albumai/vytautas-kernagis-dainos-teatras-39a0c85564b5/": {
+    "active": true,
+    "album": "Dainos teatras (4 LP) BOX",
+    "artist": "Vytautas Kernagis",
+    "artist_path": "/atlikejai/vytautas-kernagis-8335e61d7250/",
+    "kind": "album"
+  },
   "/albumai/vytautas-kernagis-dainos-teatras-baltas-paukstis-11943e7aa769/": {
     "active": true,
     "album": "Baltas Paukštis 2LP",
@@ -7196,25 +7307,35 @@
     "kind": "album"
   },
   "/albumai/vytautas-kernagis-dainos-teatras-box-5d444d3a3fe9/": {
-    "active": true,
+    "active": false,
     "album": "Dainos teatras (4 LP) BOX",
     "artist": "Vytautas Kernagis",
     "artist_path": "/atlikejai/vytautas-kernagis-8335e61d7250/",
-    "kind": "album"
+    "kind": "album",
+    "redirect_to": "/albumai/vytautas-kernagis-dainos-teatras-39a0c85564b5/"
   },
   "/albumai/vytautas-kernagis-dainos-teatras-box-set-2fa15be2e28a/": {
-    "active": true,
+    "active": false,
     "album": "Dainos Teatras 4LP Box Set",
     "artist": "Vytautas Kernagis",
     "artist_path": "/atlikejai/vytautas-kernagis-8335e61d7250/",
-    "kind": "album"
+    "kind": "album",
+    "redirect_to": "/albumai/vytautas-kernagis-dainos-teatras-39a0c85564b5/"
   },
-  "/albumai/vytautas-kernagis-jubiliejinis-rinkinys-dainos-teatras-fotoalbumas-box-2119898e995a/": {
+  "/albumai/vytautas-kernagis-jubiliejinis-rinkinys-dainos-teatras-fotoalbumas-019613e0bb86/": {
     "active": true,
     "album": "JUBILIEJINIS RINKINYS „DAINOS TEATRAS” + FOTOALBUMAS 4 LP BOX",
     "artist": "VYTAUTAS KERNAGIS",
     "artist_path": "/atlikejai/vytautas-kernagis-8335e61d7250/",
     "kind": "album"
+  },
+  "/albumai/vytautas-kernagis-jubiliejinis-rinkinys-dainos-teatras-fotoalbumas-box-2119898e995a/": {
+    "active": false,
+    "album": "JUBILIEJINIS RINKINYS „DAINOS TEATRAS” + FOTOALBUMAS 4 LP BOX",
+    "artist": "VYTAUTAS KERNAGIS",
+    "artist_path": "/atlikejai/vytautas-kernagis-8335e61d7250/",
+    "kind": "album",
+    "redirect_to": "/albumai/vytautas-kernagis-jubiliejinis-rinkinys-dainos-teatras-fotoalbumas-019613e0bb86/"
   },
   "/albumai/vytautas-kernagis-kabaretas-tarp-girnu-396f0ba4451c/": {
     "active": true,
@@ -8117,6 +8238,11 @@
     "artist": "Eduardas Mieželaitis",
     "kind": "artist"
   },
+  "/atlikejai/egidijus-buozis-faea53ec927c/": {
+    "active": true,
+    "artist": "Egidijus Buožis",
+    "kind": "artist"
+  },
   "/atlikejai/egidijus-sipavicius-12d91a7a8e16/": {
     "active": true,
     "artist": "Egidijus Sipavičius",
@@ -8987,6 +9113,11 @@
     "artist": "LEON SOMOV AND DILETA",
     "kind": "artist"
   },
+  "/atlikejai/leon-somov-dileta-8fef9cee88af/": {
+    "active": true,
+    "artist": "Leon Somov & Dileta",
+    "kind": "artist"
+  },
   "/atlikejai/leon-somov-feat-dileta-231fc92663fc/": {
     "active": true,
     "artist": "Leon Somov Feat. Dileta",
@@ -9060,6 +9191,11 @@
   "/atlikejai/lina-stalyte-6d98204c702a/": {
     "active": true,
     "artist": "Lina Štalytė",
+    "kind": "artist"
+  },
+  "/atlikejai/linas-adomaitis-1ee231152dc7/": {
+    "active": true,
+    "artist": "Linas Adomaitis",
     "kind": "artist"
   },
   "/atlikejai/linkyte-monika-89356a270358/": {
@@ -9470,6 +9606,11 @@
   "/atlikejai/obtest-40d3bd299223/": {
     "active": true,
     "artist": "OBTEST",
+    "kind": "artist"
+  },
+  "/atlikejai/og-version-db0bcee3171f/": {
+    "active": true,
+    "artist": "OG Version",
     "kind": "artist"
   },
   "/atlikejai/oktava-c88dfb84f948/": {
@@ -10609,7 +10750,7 @@
   },
   "/atlikejai/vytautas-kernagis-8335e61d7250/": {
     "active": true,
-    "artist": "Vytautas Kernagis",
+    "artist": "VYTAUTAS KERNAGIS",
     "kind": "artist"
   },
   "/atlikejai/vytautas-kernagis-dainos-teatras-0c6e69a7a2a7/": {
