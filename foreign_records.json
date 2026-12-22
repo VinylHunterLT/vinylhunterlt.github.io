@@ -1,7 +1,7 @@
 {
-  "last_check": "2026-12-21T23:46:16.513104+00:00",
-  "last_attempt": "2026-12-21T22:56:19.069388+00:00",
-  "total_records": 2133,
+  "last_check": "2026-12-22T23:37:44.370827+00:00",
+  "last_attempt": "2026-12-22T22:47:43.124749+00:00",
+  "total_records": 2132,
   "new_records": 1,
   "discounted_records": 0,
   "records": [
@@ -19652,28 +19652,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:27717",
-      "artist": "Bad Boys Blue",
-      "album": "House Of Silence (Reissue Limited Edition) (LP)",
-      "price": "39.10 €",
-      "price_value": 39.1,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2024",
-      "record_label": "Maschina – LPMSCN329",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/bad-boys-blue-house-of-silence-limited-edition-reissue-black-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2024/12/bad-boys-blue-house-of-silence-masch-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:27730",
       "artist": "Eminem",
       "album": "Curtain Call 2 (2LP)",
@@ -38264,28 +38242,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:38400",
-      "artist": "BTS",
-      "album": "Arirang (Group Red Vinyl) (LP)",
-      "price": "36.55 €",
-      "price_value": 36.55,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "Bighit Music / HYBE – BHE0756",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/bts-arirang-group-red-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/05/bts-arirang-red-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:38421",
       "artist": "Estus",
       "album": "Estus (Reissue Unofficial Green Vinyl) (LP)",
@@ -46929,6 +46885,28 @@
         "33"
       ],
       "first_seen": "2026-12-21T22:56:19.069388+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42783",
+      "artist": "Foreigner",
+      "album": "I Want To Know What Love Is: The Ballads (Limited Edition Red Vinyl) (LP)",
+      "price": "35.70 €",
+      "price_value": 35.7,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Ear Music / Edel – 0222209EMU",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/foreigner-i-want-to-know-what-love-is-the-ballads-limited-edition-red-vinyl-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/foreigner-i-want-to-know-what-love-is-the-ballads-red-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-22T22:47:43.124749+00:00",
       "previous_price": null
     }
   ],
@@ -60006,22 +59984,28 @@
       "price": "38.25 €",
       "previous_price": null,
       "price_changes": []
+    },
+    "LPManija:42783": {
+      "first_seen": "2026-12-22T22:47:43.124749+00:00",
+      "price": "35.70 €",
+      "previous_price": null,
+      "price_changes": []
     }
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-21T22:56:19.101726+00:00",
-      "last_success": "2026-12-21T23:42:12.010825+00:00",
-      "count": 2102,
+      "last_attempt": "2026-12-22T22:47:43.153051+00:00",
+      "last_success": "2026-12-22T23:33:39.673038+00:00",
+      "count": 2101,
       "failures": 0,
-      "day": "2026-12-22"
+      "day": "2026-12-23"
     },
     "31": {
-      "last_attempt": "2026-12-21T23:42:12.010865+00:00",
-      "last_success": "2026-12-21T23:46:16.510856+00:00",
+      "last_attempt": "2026-12-22T23:33:39.673063+00:00",
+      "last_success": "2026-12-22T23:37:44.368929+00:00",
       "count": 31,
       "failures": 0,
-      "day": "2026-12-22"
+      "day": "2026-12-23"
     }
   },
   "errors": []
