@@ -146,6 +146,13 @@
     "artist_path": "/atlikejai/aiste-lasyte-9b5746a72aa7/",
     "kind": "album"
   },
+  "/albumai/aiste-lasyte-eye-ste-la-see-te-pirmoji-visa-980a6b065458/": {
+    "active": true,
+    "album": "EYE’STĖ LA’SEE’TĖ – Pirmoji visa -LP",
+    "artist": "Aistė Lasytė",
+    "artist_path": "/atlikejai/aiste-lasyte-9b5746a72aa7/",
+    "kind": "album"
+  },
   "/albumai/aiste-lasyte-nemigos-a7d8bd60443c/": {
     "active": true,
     "album": "NEMIGOS 1LP",
@@ -165,6 +172,13 @@
     "album": "Teatras LP",
     "artist": "Akli",
     "artist_path": "/atlikejai/akli-303f9dba7dcb/",
+    "kind": "album"
+  },
+  "/albumai/albinas-zukauskas-vytautas-kybartas-atabradai-poezija-60b49bb8ba34/": {
+    "active": true,
+    "album": "Vytautas Kybartas – Atabradai LP (Poezija)",
+    "artist": "Albinas Žukauskas",
+    "artist_path": "/atlikejai/albinas-zukauskas-ab2798709ca0/",
     "kind": "album"
   },
   "/albumai/aleksandra-staskeviciute-operu-arijos-f3080a97eb04/": {
@@ -338,9 +352,16 @@
   },
   "/albumai/andrius-kulikauskas-bun-tep-e0499d8c83d5/": {
     "active": true,
-    "album": "Būn Tep 2LP Box Set",
-    "artist": "Andrius Kulikauskas",
+    "album": "Būn tep – 2LP Box",
+    "artist": "Andrius KULIKAUSKAS",
     "artist_path": "/atlikejai/andrius-kulikauskas-708e235df1e6/",
+    "kind": "album"
+  },
+  "/albumai/andrius-kuprevicius-performs-piano-works-of-lithuanian-composers-9f749c92df2c/": {
+    "active": true,
+    "album": "Performs Piano Works Of Lithuanian Composers LP",
+    "artist": "Andrius Kuprevicius",
+    "artist_path": "/atlikejai/andrius-kuprevicius-b318f2b2ca42/",
     "kind": "album"
   },
   "/albumai/andrius-mamontovas-degancios-akys-425dcd1522fc/": {
@@ -588,9 +609,23 @@
     "artist_path": "/atlikejai/armatura-efc3f8a87dca/",
     "kind": "album"
   },
+  "/albumai/armonika-kas-tevynei-nusilenks-bf3e494df894/": {
+    "active": true,
+    "album": "Kas Tėvynei Nusilenks LP",
+    "artist": "Armonika",
+    "artist_path": "/atlikejai/armonika-087d748c4eeb/",
+    "kind": "album"
+  },
   "/albumai/armonika-lietuvos-televizijos-ir-radijo-ansamblis-armonika-82d0c2234f24/": {
     "active": true,
     "album": "Lietuvos Televizijos Ir Radijo Ansamblis „Armonika“",
+    "artist": "Armonika",
+    "artist_path": "/atlikejai/armonika-087d748c4eeb/",
+    "kind": "album"
+  },
+  "/albumai/armonika-lietuvos-televizijos-ir-radijo-ansamblis-armonika-per-silali-jojau-2bdf47187542/": {
+    "active": true,
+    "album": "Lietuvos Televizijos Ir Radijo Ansamblis Armonika – Per Šilalį Jojau… LP",
     "artist": "Armonika",
     "artist_path": "/atlikejai/armonika-087d748c4eeb/",
     "kind": "album"
@@ -616,6 +651,76 @@
     "artist_path": "/atlikejai/artisans-de6090739b95/",
     "kind": "album"
   },
+  "/albumai/arvo-part-cleobury-kaljuste-jarvi-capucon-pax-34cca91dd1af/": {
+    "active": true,
+    "album": "Cleobury / Kaljuste / Järvi / Capucon Pax",
+    "artist": "Arvo Part",
+    "artist_path": "/atlikejai/arvo-part-890bd816a020/",
+    "kind": "album"
+  },
+  "/albumai/arvo-part-fur-alina-64bed83d7757/": {
+    "active": true,
+    "album": "Fur Alina",
+    "artist": "Arvo Part",
+    "artist_path": "/atlikejai/arvo-part-890bd816a020/",
+    "kind": "album"
+  },
+  "/albumai/arvo-part-i-heard-a-voice-vox-clamantis-1565468ea1e1/": {
+    "active": true,
+    "album": "I Heard A Voice – Vox Clamantis",
+    "artist": "Arvo Part",
+    "artist_path": "/atlikejai/arvo-part-890bd816a020/",
+    "kind": "album"
+  },
+  "/albumai/arvo-part-jeroen-van-veen-fur-anna-maria-piano-music-255501c4a36a/": {
+    "active": true,
+    "album": "Jeroen van Veen – Für Anna Maria (Piano Music) 2LP",
+    "artist": "Arvo Pärt",
+    "artist_path": "/atlikejai/arvo-part-890bd816a020/",
+    "kind": "album"
+  },
+  "/albumai/arvo-part-lamentate-6a0222b5a6c1/": {
+    "active": true,
+    "album": "Lamentate LP",
+    "artist": "Arvo Pärt",
+    "artist_path": "/atlikejai/arvo-part-890bd816a020/",
+    "kind": "album"
+  },
+  "/albumai/arvo-part-pedro-piquero-orquesta-de-extremadura-alvaro-albiach-lamentate-08da4b3bf44b/": {
+    "active": true,
+    "album": "Pedro Piquero, Orquesta de Extremadura, Álvaro Albiach – Lamentate",
+    "artist": "Arvo Part",
+    "artist_path": "/atlikejai/arvo-part-890bd816a020/",
+    "kind": "album"
+  },
+  "/albumai/arvo-part-silentium-b7f0321b5ee1/": {
+    "active": true,
+    "album": "Silentium",
+    "artist": "Arvo Part",
+    "artist_path": "/atlikejai/arvo-part-890bd816a020/",
+    "kind": "album"
+  },
+  "/albumai/arvo-part-spiegel-im-spiegel-a33d309c6ff2/": {
+    "active": true,
+    "album": "Spiegel Im Spiegel",
+    "artist": "Arvo Part",
+    "artist_path": "/atlikejai/arvo-part-890bd816a020/",
+    "kind": "album"
+  },
+  "/albumai/arvo-part-tabula-rasa-f042b44bdde1/": {
+    "active": true,
+    "album": "Tabula Rasa",
+    "artist": "Arvo Part",
+    "artist_path": "/atlikejai/arvo-part-890bd816a020/",
+    "kind": "album"
+  },
+  "/albumai/arvo-part-the-sound-of-arvo-part-f9d818208b00/": {
+    "active": true,
+    "album": "The Sound Of Arvo Part",
+    "artist": "Arvo Part",
+    "artist_path": "/atlikejai/arvo-part-890bd816a020/",
+    "kind": "album"
+  },
   "/albumai/astra-ir-alfredas-salciai-su-dievu-as-tau-sakau-af48f194604e/": {
     "active": true,
     "album": "SU DIEVU AŠ TAU SAKAU",
@@ -637,9 +742,387 @@
     "artist_path": "/atlikejai/atlanta-d3ecc5b7fe38/",
     "kind": "album"
   },
+  "/albumai/atlikejas-nepatikslintas-ac-dc-the-razors-edge-7d126ebd1dbd/": {
+    "active": true,
+    "album": "AC DC ‘The razors Edge” LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-argo-discophonia-20c6397cb118/": {
+    "active": true,
+    "album": "ARGO : DISCOPHONIA LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-authentic-belly-dance-music-749f5af81a97/": {
+    "active": true,
+    "album": "Authentic Belly Dance Music",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-baras-contemporary-lithuanian-componers-scores-to-arturas-barysas-short-fil-a7312ae737e9/": {
+    "active": true,
+    "album": "Baras. Contemporary Lithuanian Componers Scores To Artūras Barysas Short Films 1972-1982 2LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-beethoven-symphony-no-9-choral-otto-klemperer-philharmonia-orchestra-6f2f5e688c40/": {
+    "active": true,
+    "album": "Beethoven: Symphony No. 9 ‘Choral’ Otto Klemperer, Philharmonia Orchestra 2LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-ben-webster-meets-oscar-peterson-audiophile-reissues-c6f06c695288/": {
+    "active": true,
+    "album": "Ben Webster Meets Oscar Peterson LP (Audiophile vinyl reissues)",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-big-brother-the-holding-company-0569c1d26d6f/": {
+    "active": true,
+    "album": "Big Brother & The Holding Company LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-bob-marley-and-the-wailers-featuring-peter-tosh-bbde82328cda/": {
+    "active": true,
+    "album": "Bob Marley and The Wailers Featuring Peter Tosh LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-buddha-bar-by-rich-vom-dorf-ravin-db4bde8a4419/": {
+    "active": true,
+    "album": "Buddha Bar by Rich Vom Dorf & Ravin 2LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-carl-clarks-future-rave-united-vol-fc222dd95c49/": {
+    "active": true,
+    "album": "Carl Clarks Future Rave United Vol. 1 LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-coleman-hawkins-encounters-ben-webster-audiophile-reissues-d029b86985ec/": {
+    "active": true,
+    "album": "Coleman Hawkins Encounters Ben Webster LP (Audiophile vinyl reissues)",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-collaborative-jazz-septet-10693ebbccb9/": {
+    "active": true,
+    "album": "Collaborative jazz septet LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-cultor-kibirkstis-6cb4fdc2e634/": {
+    "active": true,
+    "album": "CULTOR: KIBIRKŠTIS LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-divas-discovered-a159a0918340/": {
+    "active": true,
+    "album": "Divas Discovered 3LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-domantas-razauskas-saulius-petreikis-ir-styginiu-kvartetas-427542a1d19d/": {
+    "active": true,
+    "album": "Domantas Razauskas, Saulius Petreikis Ir Styginių Kvartetas LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-duke-ellington-and-his-orchestra-5ae9f5ceb9e2/": {
+    "active": true,
+    "album": "Duke Ellington And His Orchestra LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-duke-ellington-meets-coleman-hawkins-audiophile-reissues-2751e3577020/": {
+    "active": true,
+    "album": "Duke Ellington Meets Coleman Hawkins LP (Audiophile vinyl reissues)",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-electric-light-orchestra-time-800568ca4cdc/": {
+    "active": true,
+    "album": "Electric Light Orchestra -Time LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-electric-light-orchestra-time-naujo-leidimo-a6a6166f27b3/": {
+    "active": true,
+    "album": "Electric Light Orchestra -Time LP (Naujo leidimo)",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-elvis-motion-picture-soundtrack-849231beeae7/": {
+    "active": true,
+    "album": "Elvis (Motion Picture Soundtrack) LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-frankie-crocker-the-heart-and-soul-orchestra-438ee678d7dd/": {
+    "active": true,
+    "album": "Frankie Crocker & The Heart And Soul Orchestra LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-grandmaster-melle-mel-the-furious-five-61cc3bfe9155/": {
+    "active": true,
+    "album": "Grandmaster Melle Mel & The Furious Five LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-hound-dog-taylor-the-house-rockers-9dbc218e949a/": {
+    "active": true,
+    "album": "Hound Dog Taylor & The House Rockers LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-jazz-and-beatles-red-yellow-a86acc8c458e/": {
+    "active": true,
+    "album": "Jazz And Beatles (Red & Yellow Vinyl) 2LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-jazz-for-special-moments-82fd9ff555e6/": {
+    "active": true,
+    "album": "Jazz For Special Moments LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-juozo-tiskaus-vadovaujamas-ansamblis-58b704a9d3b1/": {
+    "active": true,
+    "album": "Juozo Tiškaus Vadovaujamas Ansamblis LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-karolis-odiseja-afbbf313b6b0/": {
+    "active": true,
+    "album": "Karolis -Odiseja",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-liutauras-janusaitis-two-different-sides-1e71eee13b03/": {
+    "active": true,
+    "album": "LIUTAURAS JANUŠAITIS : TWO DIFFERENT SIDES 2LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-marilyn-manson-the-spooky-kids-0345e4529193/": {
+    "active": true,
+    "album": "Marilyn Manson & The Spooky Kids LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-mendelssohn-yehudi-menuhin-philharmonia-orchester-london-e7ac8b3582c0/": {
+    "active": true,
+    "album": "Mendelssohn- Yehudi Menuhin, Philharmonia Orchester London, LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-mganga-the-primitive-sounds-of-tak-shindo-f690991f5e01/": {
+    "active": true,
+    "album": "Mganga!: The Primitive Sounds Of Tak Shindo LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-milt-jackson-with-john-lewis-percy-heath-kenny-clarke-lou-donaldson-and-the-e1f2f74b2f9c/": {
+    "active": true,
+    "album": "Milt Jackson With John Lewis, Percy Heath, Kenny Clarke, Lou Donaldson And The Thelonious Monk Quintet LP (Audiophile vinyl reissues)",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-norah-jones-fa8b04e9d406/": {
+    "active": true,
+    "album": "Norah Jones LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-philip-oakey-giorgio-moroder-95681b9c8e03/": {
+    "active": true,
+    "album": "Philip Oakey & Giorgio Moroder LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-robin-hood-prince-of-thieves-original-motion-picture-soundtrack-70cdd10ed3a0/": {
+    "active": true,
+    "album": "Robin Hood: Prince Of Thieves (Original Motion Picture Soundtrack) LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-rock-n-roll-christmas-cf90331eb045/": {
+    "active": true,
+    "album": "Rock ‘n’ Roll Christmas LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-senas-kuinas-e8e456eb1b11/": {
+    "active": true,
+    "album": "SENAS KUINAS LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-shekit-9995254573fa/": {
+    "active": true,
+    "album": "Shekit LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-solo-ansamblis-olos-2943d7074cc7/": {
+    "active": true,
+    "album": "SOLO ANSAMBLIS: OLOS LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-techno-pop-12-inches-x-12-songs-1904f394834c/": {
+    "active": true,
+    "album": "Techno Pop 12 Inches X 12 Songs 2LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-teisutis-makacinas-muzika-kino-filmui-mazasis-princas-dcab4f72b15d/": {
+    "active": true,
+    "album": "TEISUTIS MAKAČINAS muzika kino filmui MAŽASIS PRINCAS LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-the-eminent-jay-jay-johnson-volume-1-audiophile-reissues-7e75eb4d8c12/": {
+    "active": true,
+    "album": "– The Eminent Jay Jay Johnson Volume 1 – LP (Audiophile vinyl reissues)",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-the-future-sound-of-london-fsol-music-from-calendars-2017-5dc0c25751e1/": {
+    "active": true,
+    "album": "The Future Sound Of London -FSOL- Music From Calendars 2017-2020 LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-the-greatest-bossa-nova-collection-9a2466405ca2/": {
+    "active": true,
+    "album": "The Greatest Bossa Nova Collection LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-traditional-music-of-uganda-a920a20f8ecc/": {
+    "active": true,
+    "album": "Traditional Music Of Uganda LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-trance-life-vol-25dea863d99e/": {
+    "active": true,
+    "album": "Trance Life Vol.1 LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-various-100-women-jazz-03d222850273/": {
+    "active": true,
+    "album": "Various -100% WOMEN JAZZ 2LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-varveklis-atsuktuvas-wc-uz-tevyne-dac17500772e/": {
+    "active": true,
+    "album": "Varveklis, Atsuktuvas, WC, Už Tėvynę LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-vive-la-france-une-celebration-de-la-france-a711eecca0a8/": {
+    "active": true,
+    "album": "Vive La France (Une Célébration De La France) LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-vygando-telksnio-estradines-dainos-8977501417af/": {
+    "active": true,
+    "album": "Vygando Telksnio Estradinės Dainos LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-vytautas-kernagis-teisingos-dainos-2a2b7e4386f4/": {
+    "active": true,
+    "album": "VYTAUTAS KERNAGIS : TEISINGOS DAINOS 2LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-yellow-magic-orchestra-technodelic-74e2bb0b3700/": {
+    "active": true,
+    "album": "Yellow Magic Orchestra -Technodelic LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-yellow-magic-orchestra-technodelic-naujo-leidimo-afe86b74dca8/": {
+    "active": true,
+    "album": "Yellow Magic Orchestra Technodelic- LP (naujo leidimo)",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
+  "/albumai/atlikejas-nepatikslintas-zenklas-x-x-zenklas-cd5d78131e70/": {
+    "active": true,
+    "album": "ŽENKLAS X : X ŽENKLAS LP",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
   "/albumai/audrius-balsys-ir-romas-lileikis-kiaules-sakme-26fa35268607/": {
     "active": true,
-    "album": "Kiaulės Sakmė 2LP",
+    "album": "Kiaulės Sakmė LP",
     "artist": "Audrius Balsys Ir Romas Lileikis",
     "artist_path": "/atlikejai/audrius-balsys-ir-romas-lileikis-e7cc31616ef8/",
     "kind": "album"
@@ -756,6 +1239,13 @@
     "artist_path": "/atlikejai/baltasis-kiras-kauno-big-band-4782cadd719d/",
     "kind": "album"
   },
+  "/albumai/baltasis-kiras-su-gimtadieniu-vilniau-700-02d463e4a1f2/": {
+    "active": true,
+    "album": "Su Gimtadieniu, Vilniau! 700 – LP",
+    "artist": "Baltasis Kiras",
+    "artist_path": "/atlikejai/baltasis-kiras-ce06bbeb8b06/",
+    "kind": "album"
+  },
   "/albumai/baltic-balkan-bazaar-1860808b10e6/": {
     "active": true,
     "album": "BAZAAR 1LP",
@@ -862,6 +1352,13 @@
     "artist_path": "/atlikejai/bela-bartok-hugo-wolf-0a5319ca1f66/",
     "kind": "album"
   },
+  "/albumai/benjaminas-gorbulskis-estradines-dainos-b8d5f235fdaf/": {
+    "active": true,
+    "album": "Estradinės Dainos LP",
+    "artist": "Benjaminas Gorbulskis",
+    "artist_path": "/atlikejai/benjaminas-gorbulskis-d6a41f8038e5/",
+    "kind": "album"
+  },
   "/albumai/benjaminas-gorbulskis-gimtines-aidai-8a1941c2304a/": {
     "active": true,
     "album": "Gimtinės Aidai 2LP",
@@ -872,6 +1369,13 @@
   "/albumai/benjaminas-gorbulskis-liepaites-azuoliukas-zeme-gimta-72b3d9b242dc/": {
     "active": true,
     "album": "Liepaitės, Ąžuoliukas – Žemė Gimta",
+    "artist": "Benjaminas Gorbulskis",
+    "artist_path": "/atlikejai/benjaminas-gorbulskis-d6a41f8038e5/",
+    "kind": "album"
+  },
+  "/albumai/benjaminas-gorbulskis-tau-gimtine-musu-daina-9c3932968c0b/": {
+    "active": true,
+    "album": "Tau, Gimtine, Mūsų Daina!",
     "artist": "Benjaminas Gorbulskis",
     "artist_path": "/atlikejai/benjaminas-gorbulskis-d6a41f8038e5/",
     "kind": "album"
@@ -956,6 +1460,13 @@
   "/albumai/bix-akli-kariai-936f47d6ce6d/": {
     "active": true,
     "album": "Akli Kariai",
+    "artist": "Bix",
+    "artist_path": "/atlikejai/bix-69bab22e4029/",
+    "kind": "album"
+  },
+  "/albumai/bix-akli-kariai-blind-soldiers-77e3f505901c/": {
+    "active": true,
+    "album": "Akli Kariai – Blind Soldiers LP",
     "artist": "Bix",
     "artist_path": "/atlikejai/bix-69bab22e4029/",
     "kind": "album"
@@ -1051,6 +1562,13 @@
     "artist_path": "/atlikejai/bronius-kutavicius-b26284dcf69c/",
     "kind": "album"
   },
+  "/albumai/bronius-kutavicius-paskutines-pagoniu-apeigos-du-pauksciai-giriu-e499d31fb49d/": {
+    "active": true,
+    "album": "Paskutinės Pagonių Apeigos / Du Paukščiai Girių LP",
+    "artist": "Bronius Kutavičius",
+    "artist_path": "/atlikejai/bronius-kutavicius-b26284dcf69c/",
+    "kind": "album"
+  },
   "/albumai/bronius-kutavicius-sigitas-geda-kaulo-senis-ant-gelezinio-kalno-0a78e83c5a0b/": {
     "active": true,
     "album": "Kaulo Senis Ant Geležinio Kalno",
@@ -1070,6 +1588,13 @@
     "album": "DŽORDANA LP",
     "artist": "BUTKUTĖ DŽORDANA",
     "artist_path": "/atlikejai/butkute-dzordana-b2448bdbadac/",
+    "kind": "album"
+  },
+  "/albumai/caline-with-c-new-stone-219a32b9382b/": {
+    "active": true,
+    "album": "New Stone LP",
+    "artist": "Caline with C",
+    "artist_path": "/atlikejai/caline-with-c-fd4da865dfbf/",
     "kind": "album"
   },
   "/albumai/candee-train-collective-threads-a-fantasmagoria-about-distance-the-record-cd1c9a8d7feb/": {
@@ -1110,6 +1635,13 @@
   "/albumai/christmas-heritage-reissue-0697e883b9bc/": {
     "active": true,
     "album": "Heritage (Reissue) (LP)",
+    "artist": "Christmas",
+    "artist_path": "/atlikejai/christmas-e718b2dd3e0a/",
+    "kind": "album"
+  },
+  "/albumai/christmas-the-complete-songbook-8b8f4ef6939f/": {
+    "active": true,
+    "album": "The Complete Songbook 2LP",
     "artist": "Christmas",
     "artist_path": "/atlikejai/christmas-e718b2dd3e0a/",
     "kind": "album"
@@ -1233,6 +1765,13 @@
     "artist_path": "/atlikejai/dadcap-88ab3cc3f944/",
     "kind": "album"
   },
+  "/albumai/dainius-pulauskas-viltis-dainiaus-pulausko-kuriniai-35e10800f39b/": {
+    "active": true,
+    "album": "Viltis (Dainiaus Pulausko Kūriniai) LP",
+    "artist": "Dainius Pulauskas",
+    "artist_path": "/atlikejai/dainius-pulauskas-263494bdcd36/",
+    "kind": "album"
+  },
   "/albumai/dainos-lithuanian-songs-37bf11a667d8/": {
     "active": true,
     "album": "Lithuanian Songs",
@@ -1244,6 +1783,13 @@
     "active": true,
     "album": "Jubilienis rinkinys – 4 LP + fotoalbumas",
     "artist": "Dainos teatras",
+    "artist_path": "/atlikejai/dainos-teatras-dea7f6805ce7/",
+    "kind": "album"
+  },
+  "/albumai/dainos-teatras-povo-link-vytautas-kernagis-e5a36e641226/": {
+    "active": true,
+    "album": "Povo Link (Vytautas Kernagis) LP",
+    "artist": "Dainos Teatras",
     "artist_path": "/atlikejai/dainos-teatras-dea7f6805ce7/",
     "kind": "album"
   },
@@ -1273,6 +1819,20 @@
     "album": "ŽVILGSNIS NUO KALNO",
     "artist": "DAINOS TEATRAS ( VYTAUTAS KERNAGIS )",
     "artist_path": "/atlikejai/dainos-teatras-vytautas-kernagis-238597994093/",
+    "kind": "album"
+  },
+  "/albumai/dana-stankaitis-operu-arijos-6f04927d8906/": {
+    "active": true,
+    "album": "Operų Arijos LP",
+    "artist": "Dana Stankaitis",
+    "artist_path": "/atlikejai/dana-stankaitis-95f869e1ad69/",
+    "kind": "album"
+  },
+  "/albumai/danielius-dolskis-danielius-dolskis-8452ae9e532d/": {
+    "active": true,
+    "album": "Danielius Dolskis LP",
+    "artist": "Danielius Dolskis",
+    "artist_path": "/atlikejai/danielius-dolskis-df3210a8c083/",
     "kind": "album"
   },
   "/albumai/dans-turbulans-sokiu-turbulencija-c969c98fb6e8/": {
@@ -1310,6 +1870,13 @@
     "artist_path": "/atlikejai/de-phazz-2c875608de22/",
     "kind": "album"
   },
+  "/albumai/de-phazz-black-white-mono-ed0ff587dbc6/": {
+    "active": true,
+    "album": "Black White Mono 2LP",
+    "artist": "De-Phazz",
+    "artist_path": "/atlikejai/de-phazz-2c875608de22/",
+    "kind": "album"
+  },
   "/albumai/de-phazz-de-phazz-presents-octaves-d6d32c66fc6e/": {
     "active": true,
     "album": "De-Phazz Presents Octaves",
@@ -1321,6 +1888,13 @@
     "active": true,
     "album": "DE-PHAZZ PRESENTS OCTAVES - DE-PHAZZ PIANO INTERPRETATIONS 1LP",
     "artist": "DE-PHAZZ",
+    "artist_path": "/atlikejai/de-phazz-2c875608de22/",
+    "kind": "album"
+  },
+  "/albumai/de-phazz-death-by-chocolate-86e4a035f916/": {
+    "active": true,
+    "album": "Death By Chocolate 2LP",
+    "artist": "De-Phazz",
     "artist_path": "/atlikejai/de-phazz-2c875608de22/",
     "kind": "album"
   },
@@ -1378,6 +1952,13 @@
     "album": "Svajonės (Blue Marbled Vinyl) (LP)",
     "artist": "Delfinai",
     "artist_path": "/atlikejai/delfinai-cfed26b5ae48/",
+    "kind": "album"
+  },
+  "/albumai/deserted-island-chunga-chunga-00426f8eb669/": {
+    "active": true,
+    "album": "Chunga Chunga LP",
+    "artist": "Deserted Island",
+    "artist_path": "/atlikejai/deserted-island-7a385388aa26/",
     "kind": "album"
   },
   "/albumai/despotin-fam-drugeliai-fb3371579533/": {
@@ -1793,6 +2374,13 @@
     "artist_path": "/atlikejai/erdve-3b37f74de30f/",
     "kind": "album"
   },
+  "/albumai/erica-jennings-new-standards-69e47ad79538/": {
+    "active": true,
+    "album": "New Standards LP",
+    "artist": "Erica Jennings",
+    "artist_path": "/atlikejai/erica-jennings-6782b18ed59a/",
+    "kind": "album"
+  },
   "/albumai/erzvilko-bandoniju-ansamblis-visi-folklorinis-ansamblis-zemaiciu-sokiai-c785d0668725/": {
     "active": true,
     "album": "Žemaičių Šokiai",
@@ -1819,6 +2407,13 @@
     "album": "Vokalinis-Instrumentinis Ansamblis „Estradinės Melodijos“",
     "artist": "Estradinės Melodijos",
     "artist_path": "/atlikejai/estradines-melodijos-d325f3526f73/",
+    "kind": "album"
+  },
+  "/albumai/estradinis-orkestras-oktava-oktava-774d552de458/": {
+    "active": true,
+    "album": "Oktava LP",
+    "artist": "Estradinis Orkestras „Oktava”",
+    "artist_path": "/atlikejai/estradinis-orkestras-oktava-5c6d8a88e965/",
     "kind": "album"
   },
   "/albumai/eugenijus-svarcas-raudonkepuraite-273f2f5a4304/": {
@@ -2200,10 +2795,24 @@
     "artist_path": "/atlikejai/ganelin-chekasin-tarasov-2d488bed2ae2/",
     "kind": "album"
   },
+  "/albumai/ganelin-tarasov-chekasin-con-anima-dziazo-kontrastai-9e4d1a9d70af/": {
+    "active": true,
+    "album": "Con Anima -Džiazo kontrastai LP",
+    "artist": "Ganelin, Tarasov, Chekasin",
+    "artist_path": "/atlikejai/ganelin-tarasov-chekasin-2fef79c4b349/",
+    "kind": "album"
+  },
   "/albumai/ganelin-tarasov-opus-a2-a35b3b74d4a3/": {
     "active": true,
     "album": "Opus A2",
     "artist": "Ganelin-Tarasov",
+    "artist_path": "/atlikejai/ganelin-tarasov-0cbacce8ae37/",
+    "kind": "album"
+  },
+  "/albumai/ganelin-tarasov-plus-a2-b54f2d960e80/": {
+    "active": true,
+    "album": "Plus a2 LP",
+    "artist": "Ganelin, Tarasov",
     "artist_path": "/atlikejai/ganelin-tarasov-0cbacce8ae37/",
     "kind": "album"
   },
@@ -2474,6 +3083,13 @@
     "artist_path": "/atlikejai/gintautas-abarius-jazz-quartet-e950b7c73b51/",
     "kind": "album"
   },
+  "/albumai/gintautas-abarius-monografijos-ce1104d7d3a9/": {
+    "active": true,
+    "album": "Monografijos LP",
+    "artist": "Gintautas Abarius",
+    "artist_path": "/atlikejai/gintautas-abarius-f2936e814b15/",
+    "kind": "album"
+  },
   "/albumai/gintauto-abariaus-dziazo-kvartetas-gintautas-abarius-jazz-quartet-prisiminimu-bliuzas-reminiscence-b-6808947f15dc/": {
     "active": true,
     "album": "Prisiminimų Bliuzas = Reminiscence Blues",
@@ -2507,6 +3123,13 @@
     "album": "Kaip Muzika Lietus… (Gracijaus Paugos Estradinės Dainos)",
     "artist": "Gracijus Pauga",
     "artist_path": "/atlikejai/gracijus-pauga-3374659c6309/",
+    "kind": "album"
+  },
+  "/albumai/grazina-apanaviciute-lietuvos-nacionalines-filharmonijos-simfoninis-orkestras-dirigentas-j-domarkas-05e033b6cd7e/": {
+    "active": true,
+    "album": "Lietuvių Kompozitorių Operų Arijos LP",
+    "artist": "Gražina Apanavičiūtė, Lietuvos Nacionalinės Filharmonijos Simfoninis Orkestras , Dirigentas J. Domarkas*",
+    "artist_path": "/atlikejai/grazina-apanaviciute-lietuvos-nacionalines-filharmonijos-simfoninis-orkestras-dirigentas-j-domarkas-4d4733bd5d3f/",
     "kind": "album"
   },
   "/albumai/grazina-apanaviciute-operu-arijos-55b672a73df7/": {
@@ -2579,6 +3202,13 @@
     "artist_path": "/atlikejai/harmans-630fe500221f/",
     "kind": "album"
   },
+  "/albumai/haruspic-arturas-slipavicius-vytautas-labutis-balti-sparnai-ea2d38dc644c/": {
+    "active": true,
+    "album": "Balti Sparnai LP",
+    "artist": "Haruspic ( Artūras Šlipavičius, Vytautas Labutis)",
+    "artist_path": "/atlikejai/haruspic-arturas-slipavicius-vytautas-labutis-20e80e5bfedd/",
+    "kind": "album"
+  },
   "/albumai/haruspic-balti-sparnai-0461ddd8d478/": {
     "active": true,
     "album": "BALTI SPARNAI",
@@ -2642,6 +3272,13 @@
     "artist_path": "/atlikejai/ignas-soliunas-410162b3d7b3/",
     "kind": "album"
   },
+  "/albumai/ijo-mano-211ed9cba927/": {
+    "active": true,
+    "album": "Mano LP",
+    "artist": "IJO",
+    "artist_path": "/atlikejai/ijo-d9d1f65b877d/",
+    "kind": "album"
+  },
   "/albumai/ijo-mano-limited-edition-picture-cd-8b550106ca4b/": {
     "active": true,
     "album": "Mano LP (Limited Edition) (Picture LP+CD)",
@@ -2677,6 +3314,13 @@
     "artist_path": "/atlikejai/instrumentine-grupe-vad-p-poskaus-ansamblis-vad-j-pulkausko-84f59e1dc030/",
     "kind": "album"
   },
+  "/albumai/ir-visa-tai-kas-yra-grazu-yra-grazu-i-v-t-k-y-g-y-g-a3a85a2c2564/": {
+    "active": true,
+    "album": "I.V.T.K.Y.G.Y.G. LP",
+    "artist": "Ir Visa Tai Kas Yra Gražu Yra Gražu",
+    "artist_path": "/atlikejai/ir-visa-tai-kas-yra-grazu-yra-grazu-d960c65114f3/",
+    "kind": "album"
+  },
   "/albumai/ir-visa-tai-kas-yra-grazu-yra-grazu-paradas-6d606d3ee345/": {
     "active": true,
     "album": "Paradas",
@@ -2708,6 +3352,13 @@
   "/albumai/j-gruodis-kuriniai-chorui-02f6d51b50a9/": {
     "active": true,
     "album": "Kūriniai Chorui",
+    "artist": "J. Gruodis",
+    "artist_path": "/atlikejai/j-gruodis-5db8592b9d38/",
+    "kind": "album"
+  },
+  "/albumai/j-gruodis-simfoniniai-ir-kameriniai-kuriniai-941c9104f670/": {
+    "active": true,
+    "album": "Simfoniniai Ir Kameriniai Kūriniai 4LP",
     "artist": "J. Gruodis",
     "artist_path": "/atlikejai/j-gruodis-5db8592b9d38/",
     "kind": "album"
@@ -3041,6 +3692,13 @@
     "artist_path": "/atlikejai/jurate-miliauskaite-250522eb6b90/",
     "kind": "album"
   },
+  "/albumai/jurga-37-goal-of-science-ae0bc8b2589c/": {
+    "active": true,
+    "album": "+37° (Goal Of Science)",
+    "artist": "Jurga",
+    "artist_path": "/atlikejai/jurga-33443237d271/",
+    "kind": "album"
+  },
   "/albumai/jurga-37-goal-of-science-picture-disc-cb5cfef40840/": {
     "active": true,
     "album": "„+37° (Goal of Science)“ (picture disc) LP",
@@ -3336,6 +3994,13 @@
     "artist_path": "/atlikejai/kastetas-ed2fa97b77c2/",
     "kind": "album"
   },
+  "/albumai/katarsis-ziedlapis-tau-88834b2f1ab0/": {
+    "active": true,
+    "album": "ŽIEDLAPIS TAU 1LP",
+    "artist": "KATARSIS",
+    "artist_path": "/atlikejai/katarsis-54fc6c153e58/",
+    "kind": "album"
+  },
   "/albumai/katedra-natus-in-articulo-mortis-fc81423b30b4/": {
     "active": true,
     "album": "Natus In Articulo Mortis",
@@ -3411,6 +4076,13 @@
     "album": "Nux Lux 2LP",
     "artist": "Kedrostubùras",
     "artist_path": "/atlikejai/kedrostuburas-41c12984e52a/",
+    "kind": "album"
+  },
+  "/albumai/keistuoliu-teatras-geltonu-plytu-kelias-d36a6df0f912/": {
+    "active": true,
+    "album": "Geltonų plytų kelias 2LP",
+    "artist": "Keistuolių teatras",
+    "artist_path": "/atlikejai/keistuoliu-teatras-e53b4f116901/",
     "kind": "album"
   },
   "/albumai/keistuoliu-teatras-geltonu-plytu-kelias-dvigubas-limituotas-geltonu-vinilu-leidinys-su-zaidimu-6b346026c41a/": {
@@ -3525,6 +4197,13 @@
     "artist_path": "/atlikejai/kipras-petrauskas-e3b29fcec81e/",
     "kind": "album"
   },
+  "/albumai/kiti-kambariai-tureti-ir-atiduoti-8d7d501de73e/": {
+    "active": true,
+    "album": "Turėti Ir Atiduoti LP",
+    "artist": "Kiti Kambariai",
+    "artist_path": "/atlikejai/kiti-kambariai-95d8f629258a/",
+    "kind": "album"
+  },
   "/albumai/kiti-kambariai-tureti-ir-atiduoti-red-with-splatters-8db7b7403129/": {
     "active": true,
     "album": "Turėti ir atiduoti (Red With Splatters Vinyl) (LP)",
@@ -3616,6 +4295,13 @@
     "artist_path": "/atlikejai/kostas-kubilinskas-fb1329a7225a/",
     "kind": "album"
   },
+  "/albumai/kristijonas-donelaitis-metai-rudenio-gerybes-9e5919d495c8/": {
+    "active": true,
+    "album": "Metai. Rudenio Gėrybės LP",
+    "artist": "Kristijonas Donelaitis",
+    "artist_path": "/atlikejai/kristijonas-donelaitis-75a6dd4edf32/",
+    "kind": "album"
+  },
   "/albumai/kristijonas-donelaitis-metai-ziemos-rupesciai-3337be65ed7a/": {
     "active": true,
     "album": "Metai. Žiemos Rūpesčiai",
@@ -3656,6 +4342,13 @@
     "album": "FIND YOU LP",
     "artist": "L.SOMOV &DILETA",
     "artist_path": "/atlikejai/l-somov-dileta-290ece3e25df/",
+    "kind": "album"
+  },
+  "/albumai/laimio-vilkonciaus-dainos-pozemines-upes-772ec1f0bbc4/": {
+    "active": true,
+    "album": "„Požeminės upės” LP",
+    "artist": "Laimio Vilkončiaus dainos",
+    "artist_path": "/atlikejai/laimio-vilkonciaus-dainos-d11fd69c58df/",
     "kind": "album"
   },
   "/albumai/laimis-vilkoncius-pozemines-upes-abd2d925b4aa/": {
@@ -3833,6 +4526,13 @@
     "artist_path": "/atlikejai/leonidas-niauronis-86df6c538f68/",
     "kind": "album"
   },
+  "/albumai/leopoldas-digrys-koncertas-paveikslu-galerijoje-72a47dedb05e/": {
+    "active": true,
+    "album": "Koncertas Paveikslų Galerijoje LP",
+    "artist": "Leopoldas Digrys",
+    "artist_path": "/atlikejai/leopoldas-digrys-cd3d05e4b3a6/",
+    "kind": "album"
+  },
   "/albumai/leopoldas-digrys-p-ebenas-j-s-bachas-laudes-fantazija-ir-fuga-pasakalija-ac397747315d/": {
     "active": true,
     "album": "P. Ebenas, J. S. Bachas ‎– Laudes / Fantazija Ir Fuga / Pasakalija",
@@ -3845,6 +4545,48 @@
     "album": "TRADICINIS NAUJŲJŲ METŲ KONCERTAS PAVEIKSLŲ GALERIJOJE",
     "artist": "LEOPOLDAS DIGRYS ( VARGONAI ) IR ORKESTRAS",
     "artist_path": "/atlikejai/leopoldas-digrys-vargonai-ir-orkestras-9147df04a6f3/",
+    "kind": "album"
+  },
+  "/albumai/liam-gallagher-acoustic-sessions-coloured-record-store-day-2025-98c86ba07759/": {
+    "active": true,
+    "album": "Acoustic Sessions – Coloured – Record Store Day 2025",
+    "artist": "Liam Gallagher",
+    "artist_path": "/atlikejai/liam-gallagher-9aa61c232507/",
+    "kind": "album"
+  },
+  "/albumai/liam-gallagher-as-you-were-213a5e33e347/": {
+    "active": true,
+    "album": "As You Were LP",
+    "artist": "Liam Gallagher",
+    "artist_path": "/atlikejai/liam-gallagher-9aa61c232507/",
+    "kind": "album"
+  },
+  "/albumai/liam-gallagher-as-you-were-picture-221813955d5f/": {
+    "active": true,
+    "album": "AS YOU WERE PICTURE 1LP",
+    "artist": "LIAM GALLAGHER",
+    "artist_path": "/atlikejai/liam-gallagher-9aa61c232507/",
+    "kind": "album"
+  },
+  "/albumai/liam-gallagher-c-mon-you-know-cf83968f4637/": {
+    "active": true,
+    "album": "C’mon You Know LP",
+    "artist": "Liam Gallagher",
+    "artist_path": "/atlikejai/liam-gallagher-9aa61c232507/",
+    "kind": "album"
+  },
+  "/albumai/liam-gallagher-knebworth-22-b2ea5ac596d6/": {
+    "active": true,
+    "album": "Knebworth 22 2LP",
+    "artist": "Liam Gallagher",
+    "artist_path": "/atlikejai/liam-gallagher-9aa61c232507/",
+    "kind": "album"
+  },
+  "/albumai/liam-gallagher-why-me-why-not-f88fe1412fd2/": {
+    "active": true,
+    "album": "Why Me? Why Not. LP",
+    "artist": "Liam Gallagher",
+    "artist_path": "/atlikejai/liam-gallagher-9aa61c232507/",
     "kind": "album"
   },
   "/albumai/liaudies-muzikos-teatro-trupe-baudziavos-laiku-pasakojimai-dainos-36ce02a19820/": {
@@ -3861,11 +4603,25 @@
     "artist_path": "/atlikejai/liaudies-muzikos-teatro-trupe-povilas-mataitis-9768541c885f/",
     "kind": "album"
   },
+  "/albumai/liaudies-muzikos-teatro-trupe-vai-zydek-zydek-2c82f543ff35/": {
+    "active": true,
+    "album": "Vai Žydėk, Žydėk LP",
+    "artist": "Liaudies Muzikos Teatro Trupė",
+    "artist_path": "/atlikejai/liaudies-muzikos-teatro-trupe-e50c60b027db/",
+    "kind": "album"
+  },
   "/albumai/liepa-pradzia-da7e6ab9d7bd/": {
     "active": true,
     "album": "Pradžia LP",
     "artist": "Liepa",
     "artist_path": "/atlikejai/liepa-a45de0924fbf/",
+    "kind": "album"
+  },
+  "/albumai/lietuva-valstybinis-dainu-ir-sokiu-ansamblis-lietuva-5b8322159a0e/": {
+    "active": true,
+    "album": "Valstybinis Dainų Ir Šokių Ansamblis Lietuva LP",
+    "artist": "Lietuva",
+    "artist_path": "/atlikejai/lietuva-f51f6afefb26/",
     "kind": "album"
   },
   "/albumai/lietuvos-radijo-ir-televizijos-moteru-oktetas-lietuvos-radijo-ir-televizijos-moteru-oktetas-10-67cbfbdbbf8e/": {
@@ -3889,6 +4645,13 @@
     "artist_path": "/atlikejai/lietuvos-tsr-akluju-draugijos-puciamuju-instrumentu-orkestras-05fb01bf0c5e/",
     "kind": "album"
   },
+  "/albumai/lietuvos-tsr-liaudies-muzika-folk-music-of-the-lithuanian-ssr-430e4ec5b557/": {
+    "active": true,
+    "album": "Folk Music Of The Lithuanian SSR – 2LP",
+    "artist": "Lietuvos TSR liaudies muzika",
+    "artist_path": "/atlikejai/lietuvos-tsr-liaudies-muzika-64ecf99f4d0c/",
+    "kind": "album"
+  },
   "/albumai/lift91-tape-1-12-62a40c1a0bfe/": {
     "active": true,
     "album": "Tape 1 12“",
@@ -3899,6 +4662,13 @@
   "/albumai/ligitas-kernagis-pirmyn-i-1990-4d87d8cc66ca/": {
     "active": true,
     "album": "Pirmyn į 1990 (LP)",
+    "artist": "Ligitas Kernagis",
+    "artist_path": "/atlikejai/ligitas-kernagis-481fb6ba01a9/",
+    "kind": "album"
+  },
+  "/albumai/ligitas-kernagis-pirmyn-i-5bdfa55f7819/": {
+    "active": true,
+    "album": "Pirmyn Į 1990 LP",
     "artist": "Ligitas Kernagis",
     "artist_path": "/atlikejai/ligitas-kernagis-481fb6ba01a9/",
     "kind": "album"
@@ -3959,6 +4729,13 @@
     "artist_path": "/atlikejai/linas-adomaitis-1ee231152dc7/",
     "kind": "album"
   },
+  "/albumai/linas-baltas-beehive-e4fcbea48b5a/": {
+    "active": true,
+    "album": "Beehive LP",
+    "artist": "Linas Baltas",
+    "artist_path": "/atlikejai/linas-baltas-c0f63f52c220/",
+    "kind": "album"
+  },
   "/albumai/linkyte-monika-healing-3816554a78d6/": {
     "active": true,
     "album": "HEALING LP",
@@ -3978,6 +4755,13 @@
     "album": "Mozart, Rossini, Mendel, – Symphony In A Major / Sonata For Strings In C Major / Symphony For String Orchestra In H Major",
     "artist": "Lithuanian Chamber Orchestra, Saulius Sondeckis",
     "artist_path": "/atlikejai/lithuanian-chamber-orchestra-saulius-sondeckis-edd7b3ff5f4f/",
+    "kind": "album"
+  },
+  "/albumai/lithuanian-hip-hop-3b06aa82d75c/": {
+    "active": true,
+    "album": "HOP LP",
+    "artist": "LITHUANIAN HIP",
+    "artist_path": "/atlikejai/lithuanian-hip-afa5b589fc6e/",
     "kind": "album"
   },
   "/albumai/liuce-sviesi-naktis-db28343df2bd/": {
@@ -4407,6 +5191,13 @@
     "artist_path": "/atlikejai/mellow-yellow-daffodil-700a4f6aaec0/",
     "kind": "album"
   },
+  "/albumai/mellow-yellow-daffodil-zydintys-atspindziai-0eef8725cd7b/": {
+    "active": true,
+    "album": "Žydintys Atspindžiai LP",
+    "artist": "Mellow Yellow Daffodil",
+    "artist_path": "/atlikejai/mellow-yellow-daffodil-700a4f6aaec0/",
+    "kind": "album"
+  },
   "/albumai/mergaiciu-choras-liepaites-dainuoja-mergaiciu-choras-liepaites-780b65e07b72/": {
     "active": true,
     "album": "Dainuoja Mergaičių Choras „Liepaitės“",
@@ -4461,6 +5252,13 @@
     "album": "Po Du!",
     "artist": "Mikalojus Novikas ‎– Dainuokim",
     "artist_path": "/atlikejai/mikalojus-novikas-dainuokim-0b681978d0e2/",
+    "kind": "album"
+  },
+  "/albumai/mikalojus-novikas-estradines-dainos-0f93683fa8e8/": {
+    "active": true,
+    "album": "Estradinės Dainos LP",
+    "artist": "Mikalojus Novikas",
+    "artist_path": "/atlikejai/mikalojus-novikas-46cf199e110f/",
     "kind": "album"
   },
   "/albumai/mikas-vaitkevicius-m-vaitkeviciaus-dainos-55a1d79242fe/": {
@@ -4694,9 +5492,23 @@
     "artist_path": "/atlikejai/mur-ruta-526717bb9c15/",
     "kind": "album"
   },
+  "/albumai/musica-humana-ensemble-of-ancient-music-439382229a57/": {
+    "active": true,
+    "album": "Ensemble Of Ancient Music LP",
+    "artist": "Musica Humana",
+    "artist_path": "/atlikejai/musica-humana-21c90e6efdf4/",
+    "kind": "album"
+  },
   "/albumai/musica-humana-telemann-vivaldi-musica-humana-senosios-muzikos-ansamblis-e4da9039a4de/": {
     "active": true,
     "album": "Telemann, Vivaldi – Musica Humana, Senosios Muzikos Ansamblis",
+    "artist": "Musica Humana",
+    "artist_path": "/atlikejai/musica-humana-21c90e6efdf4/",
+    "kind": "album"
+  },
+  "/albumai/musica-humana-the-17-18-th-century-german-music-031529b6d7f9/": {
+    "active": true,
+    "album": "The 17-18 th Century German Music LP",
     "artist": "Musica Humana",
     "artist_path": "/atlikejai/musica-humana-21c90e6efdf4/",
     "kind": "album"
@@ -4706,6 +5518,13 @@
     "album": "Liszt, Bartók – Mūza Rubackytė, Fortepijonas",
     "artist": "Mūza Rubackytė",
     "artist_path": "/atlikejai/muza-rubackyte-e7ccdfead0dd/",
+    "kind": "album"
+  },
+  "/albumai/muza-rubackyte-valentinas-gelgotas-kuriniai-fleitai-ir-fortepionui-e5a11111810d/": {
+    "active": true,
+    "album": "Kūriniai fleitai ir fortepionui – LP",
+    "artist": "Mūza Rubackytė, Valentinas Gelgotas",
+    "artist_path": "/atlikejai/muza-rubackyte-valentinas-gelgotas-dd9a1e06b7d2/",
     "kind": "album"
   },
   "/albumai/muzikos-ir-sokio-performansas-orfejas-euridike-smuikui-violoncelei-ir-elektronikai-7872fa80f030/": {
@@ -4757,10 +5576,45 @@
     "artist_path": "/atlikejai/nele-paltiniene-ir-eugenijus-ivanauskas-68ea13869fc8/",
     "kind": "album"
   },
+  "/albumai/nelly-nele-paltiniene-dainuoja-nele-paltiniene-ir-eugenijus-ivanauskas-82fdd99d61e2/": {
+    "active": true,
+    "album": "Dainuoja Nelė Paltinienė Ir Eugenijus Ivanauskas LP",
+    "artist": "Nelly / Nelė Paltinienė",
+    "artist_path": "/atlikejai/nelly-nele-paltiniene-05557afba517/",
+    "kind": "album"
+  },
+  "/albumai/nelly-nele-paltiniene-ir-eugenijus-ivanauskas-neringai-3c61c8514797/": {
+    "active": true,
+    "album": "Neringai LP",
+    "artist": "Nelly / Nelė Paltinienė Ir Eugenijus Ivanauskas",
+    "artist_path": "/atlikejai/nelly-nele-paltiniene-ir-eugenijus-ivanauskas-f7de18d7c934/",
+    "kind": "album"
+  },
+  "/albumai/nelly-nele-paltiniene-kopu-balsai-dainuokit-vyturiai-f1b8b052f543/": {
+    "active": true,
+    "album": "Dainuokit, Vyturiai…LP",
+    "artist": "Nelly / Nelė Paltinienė Kopų Balsai",
+    "artist_path": "/atlikejai/nelly-nele-paltiniene-kopu-balsai-c1f5dd495b6e/",
+    "kind": "album"
+  },
+  "/albumai/nelly-nele-paltiniene-kopu-balsai-kopu-balsai-842cda800e6f/": {
+    "active": true,
+    "album": "Kopų Balsai – Kopų Balsai LP",
+    "artist": "Nelly / Nelė Paltinienė",
+    "artist_path": "/atlikejai/nelly-nele-paltiniene-05557afba517/",
+    "kind": "album"
+  },
   "/albumai/nelly-paltiniene-daina-tau-atidaviau-viska-847ec83dbac2/": {
     "active": true,
     "album": "DAINA, TAU ATIDAVIAU VISKĄ…",
     "artist": "NELLY PALTINIENĖ",
+    "artist_path": "/atlikejai/nelly-paltiniene-967032a1d215/",
+    "kind": "album"
+  },
+  "/albumai/nelly-paltiniene-nelly-paltiniene-c911f0ecf64d/": {
+    "active": true,
+    "album": "Nelly Paltinienė LP",
+    "artist": "Nelly Paltinienė",
     "artist_path": "/atlikejai/nelly-paltiniene-967032a1d215/",
     "kind": "album"
   },
@@ -4807,10 +5661,24 @@
     "kind": "album"
   },
   "/albumai/nerius-peciura-varveklis-atsuktuvas-wc-uz-tevyne-d6a7142b92bc/": {
-    "active": true,
+    "active": false,
     "album": "Varveklis / Atsuktuvas / WC / Už Tėvynę",
     "artist": "Nėrius Pečiūra",
     "artist_path": "/atlikejai/nerius-peciura-b269a7940410/",
+    "kind": "album"
+  },
+  "/albumai/nijole-ambrazaityte-nijole-ambrazaityte-c9996dc24ff2/": {
+    "active": true,
+    "album": "Nijolė Ambrazaitytė",
+    "artist": "Nijolė Ambrazaitytė",
+    "artist_path": "/atlikejai/nijole-ambrazaityte-ec063162d014/",
+    "kind": "album"
+  },
+  "/albumai/nijole-sciukaite-dainuoja-nijole-sciukaite-10-coliu-3608721c3f24/": {
+    "active": true,
+    "album": "Dainuoja Nijolė Ščiukaitė LP 10 coliu vinilas",
+    "artist": "Nijolė Ščiukaitė",
+    "artist_path": "/atlikejai/nijole-sciukaite-126c2c261242/",
     "kind": "album"
   },
   "/albumai/nijole-sciukaite-dainuoja-nijole-sciukaite-f1851196252c/": {
@@ -4948,7 +5816,7 @@
   },
   "/albumai/osvaldas-balakauskas-antroji-simfonija-orgija-katarsis-koncertas-obojui-klavesinui-ir-styginiams-4262515bb649/": {
     "active": true,
-    "album": "Antroji Simfonija / Orgija / Katarsis / Koncertas Obojui, Klavesinui Ir Styginiams",
+    "album": "Antroji Simfonija. Orgija. Katarsis. Koncertas Obojui, Klavesinui Ir Styginiams LP",
     "artist": "Osvaldas Balakauskas",
     "artist_path": "/atlikejai/osvaldas-balakauskas-7389e819036b/",
     "kind": "album"
@@ -4993,6 +5861,13 @@
     "album": "Pasaka Pūkuotuko pasaulis (Reissue Yellow Vinyl) (LP)",
     "artist": "Pasaka Pūkuotuko pasaulis (Reissue Yellow Vinyl) (LP)",
     "artist_path": "/atlikejai/pasaka-pukuotuko-pasaulis-reissue-yellow-vinyl-lp-2030084a8e5c/",
+    "kind": "album"
+  },
+  "/albumai/paulius-kilbauskas-elements-cb58980ca5ad/": {
+    "active": true,
+    "album": "Elements LP",
+    "artist": "Paulius Kilbauskas",
+    "artist_path": "/atlikejai/paulius-kilbauskas-c7d46de6f8ff/",
     "kind": "album"
   },
   "/albumai/paulius-kilbauskas-elements-reissue-crystal-clear-165b714f0ba7/": {
@@ -5263,8 +6138,8 @@
   },
   "/albumai/punkto-qq-c13c1413d06c/": {
     "active": true,
-    "album": "QQ LP",
-    "artist": "punkto",
+    "album": "QQ",
+    "artist": "Punktò",
     "artist_path": "/atlikejai/punkto-f8808a0489fe/",
     "kind": "album"
   },
@@ -5296,6 +6171,13 @@
     "artist_path": "/atlikejai/r-katilius-l-lobkova-27353801808e/",
     "kind": "album"
   },
+  "/albumai/radviliskio-rajono-liaudies-dainininkai-ir-muzikantai-gaidziosi-kelio-d5bbcfb093ac/": {
+    "active": true,
+    "album": "Gaidžiosi Kėlio… LP",
+    "artist": "Radviliškio Rajono Liaudies Dainininkai Ir Muzikantai",
+    "artist_path": "/atlikejai/radviliskio-rajono-liaudies-dainininkai-ir-muzikantai-1ceb251c7566/",
+    "kind": "album"
+  },
   "/albumai/rafael-cerato-ikarius-feat-liu-bei-distant-planets-499777746bed/": {
     "active": true,
     "album": "Distant Planets",
@@ -5308,6 +6190,13 @@
     "album": "Соната № 6 Для Скрипки Соло / Из Испанской Народной Сюиты / Ноктюрн И Тарантелла / Соната Для Скрипки И Фортепиано",
     "artist": "Raimondas Katilius",
     "artist_path": "/atlikejai/raimondas-katilius-6aab058b71f4/",
+    "kind": "album"
+  },
+  "/albumai/raimondas-katilius-larisa-lobkova-beethoven-sonatas-for-violin-and-piano-no-4-no-6091ba7f8aad/": {
+    "active": true,
+    "album": "Beethoven – Sonatas For Violin And Piano No. 4, No. 9 LP",
+    "artist": "Raimondas Katilius, Larisa Lobkova",
+    "artist_path": "/atlikejai/raimondas-katilius-larisa-lobkova-0574951a7501/",
     "kind": "album"
   },
   "/albumai/raimondas-katilius-larisa-lobkova-vitali-paganini-castelnuovo-tedesco-dvorak-wieniawski-cakona-kampa-31567472d6d5/": {
@@ -5478,6 +6367,13 @@
     "artist_path": "/atlikejai/roe-deers-and-midsummer-vilnius-festival-orchestra-lp-f4ddbbefcdfd/",
     "kind": "album"
   },
+  "/albumai/rokas-jurkus-melyno-smelio-piramides-0992a0377a97/": {
+    "active": true,
+    "album": "Mėlyno Smėlio Piramidės LP",
+    "artist": "Rokas Jurkus",
+    "artist_path": "/atlikejai/rokas-jurkus-b414b45f8c9a/",
+    "kind": "album"
+  },
   "/albumai/rokas-pralgauskas-quintet-white-cat-d885a1aea4f9/": {
     "active": true,
     "album": "White Cat",
@@ -5576,6 +6472,13 @@
     "artist_path": "/atlikejai/romuald-chaloin-galiauskas-algoritmija-lp-3f2a06cb0bd1/",
     "kind": "album"
   },
+  "/albumai/rondo-for-you-1-tau-1-56d54ee6d1c9/": {
+    "active": true,
+    "album": "For You – 1 (Tau – 1) LP",
+    "artist": "Rondo",
+    "artist_path": "/atlikejai/rondo-8512dc04f04c/",
+    "kind": "album"
+  },
   "/albumai/rondo-lietuvai-23a2227d8a09/": {
     "active": true,
     "album": "Lietuvai",
@@ -5667,6 +6570,13 @@
     "artist_path": "/atlikejai/s-gytis-725aad4b6d64/",
     "kind": "album"
   },
+  "/albumai/s-gytis-takeliu-ep-4eeb4ec44ba2/": {
+    "active": true,
+    "album": "Takeliu EP",
+    "artist": "S Gytis",
+    "artist_path": "/atlikejai/s-gytis-725aad4b6d64/",
+    "kind": "album"
+  },
   "/albumai/sala-pasaloje-39d80e48ece4/": {
     "active": true,
     "album": "„paSaloje”",
@@ -5693,6 +6603,13 @@
     "album": "XRAM VINYL 1LP",
     "artist": "SANTAKA",
     "artist_path": "/atlikejai/santaka-fc3a8e8f5268/",
+    "kind": "album"
+  },
+  "/albumai/sarunas-maciulis-ir-poliarizuoti-stiklai-poliarizuoti-stiklai-9a402997311d/": {
+    "active": true,
+    "album": "Poliarizuoti Stiklai LP",
+    "artist": "Šarūnas Mačiulis Ir Poliarizuoti Stiklai",
+    "artist_path": "/atlikejai/sarunas-maciulis-ir-poliarizuoti-stiklai-baf78a24f1b2/",
     "kind": "album"
   },
   "/albumai/saule-ir-jura-sun-sea-rugile-barzdziukaite-vaiva-grainyte-lina-lapelyte-3cc97c0b32f6/": {
@@ -5798,6 +6715,13 @@
     "album": "Spicy Bits Of Scandal",
     "artist": "SBS",
     "artist_path": "/atlikejai/sbs-3cf2fb332fb3/",
+    "kind": "album"
+  },
+  "/albumai/sbsonic-amnesia-9bb2c1a0b28a/": {
+    "active": true,
+    "album": "Amnesia LP",
+    "artist": "Sbsonic",
+    "artist_path": "/atlikejai/sbsonic-718ce09eb816/",
     "kind": "album"
   },
   "/albumai/sel-tarp-taves-ir-manes-75e8095dba4c/": {
@@ -5989,6 +6913,13 @@
     "artist_path": "/atlikejai/siela-1e819c810a5b/",
     "kind": "album"
   },
+  "/albumai/siela-visa-matanti-akis-9c9d1ae908ba/": {
+    "active": true,
+    "album": "Visa Matanti Akis LP",
+    "artist": "Siela",
+    "artist_path": "/atlikejai/siela-1e819c810a5b/",
+    "kind": "album"
+  },
   "/albumai/sigitas-geda-t-makacinas-kaip-kiskis-vilko-namus-sergejo-eebea7d0cefb/": {
     "active": true,
     "album": "T. Makačinas – Kaip Kiškis Vilko Namus Sergėjo",
@@ -6131,8 +7062,8 @@
   },
   "/albumai/solo-ansamblis-scenos-9da86c99d9b3/": {
     "active": true,
-    "album": "SCENOS 2LP",
-    "artist": "SOLO ANSAMBLIS",
+    "album": "Scenos 2LP",
+    "artist": "Solo Ansamblis",
     "artist_path": "/atlikejai/solo-ansamblis-d8b2ec1c9c08/",
     "kind": "album"
   },
@@ -6227,6 +7158,20 @@
     "artist_path": "/atlikejai/stasys-povilaitis-c9787c64225f/",
     "kind": "album"
   },
+  "/albumai/stasys-povilaitis-dainuoja-stasys-povilaitis-naujo-leidimo-f6d490824d2a/": {
+    "active": true,
+    "album": "Dainuoja Stasys Povilaitis LP (naujo leidimo)",
+    "artist": "Stasys Povilaitis",
+    "artist_path": "/atlikejai/stasys-povilaitis-c9787c64225f/",
+    "kind": "album"
+  },
+  "/albumai/stasys-simkus-kauno-valstybinis-choras-chorai-65a2008a3cc5/": {
+    "active": true,
+    "album": "Kauno Valstybinis Choras – Chorai",
+    "artist": "Stasys Šimkus",
+    "artist_path": "/atlikejai/stasys-simkus-250f5d153260/",
+    "kind": "album"
+  },
   "/albumai/stasys-simkus-kauno-valstybinis-choras-harmonizuotos-lietuviu-liaudies-dainos-acdb15aa3413/": {
     "active": true,
     "album": "Harmonizuotos Lietuvių Liaudies Dainos",
@@ -6283,6 +7228,13 @@
     "artist_path": "/atlikejai/stranguliatorius-a43acfe636ad/",
     "kind": "album"
   },
+  "/albumai/studija-vaivorykste-b-calzono-ir-a-armono-dainos-89b3111a2a44/": {
+    "active": true,
+    "album": "B. Calzono Ir A. Armono Dainos LP",
+    "artist": "Studija / Vaivorykštė",
+    "artist_path": "/atlikejai/studija-vaivorykste-71c4b2e1976f/",
+    "kind": "album"
+  },
   "/albumai/studija-vaivorykste-b-calzono-ir-a-armono-dainos-k-kerbedis-ecbbed3054cf/": {
     "active": true,
     "album": "K.Kerbedis",
@@ -6330,6 +7282,13 @@
     "album": "Paprastas žmogaus gyvenimas LP",
     "artist": "Šventinis Bankuchenas",
     "artist_path": "/atlikejai/sventinis-bankuchenas-4196d31a8b7e/",
+    "kind": "album"
+  },
+  "/albumai/t-makacinas-disko-muzika-4955e91a58c7/": {
+    "active": true,
+    "album": "Disko muzika LP",
+    "artist": "T. Makačinas",
+    "artist_path": "/atlikejai/t-makacinas-8e6fe133f311/",
     "kind": "album"
   },
   "/albumai/tai-ka-nabadango-a38821083f88/": {
@@ -6498,6 +7457,13 @@
     "album": "Gera Gyventi",
     "artist": "The Ditties",
     "artist_path": "/atlikejai/the-ditties-9ce012d407fc/",
+    "kind": "album"
+  },
+  "/albumai/the-roop-concrete-flower-232deab39c14/": {
+    "active": true,
+    "album": "Concrete Flower LP",
+    "artist": "The Roop",
+    "artist_path": "/atlikejai/the-roop-dfe577374b65/",
     "kind": "album"
   },
   "/albumai/the-roop-concrete-flower-coloured-63c2874bdc92/": {
@@ -6717,6 +7683,20 @@
     "artist_path": "/atlikejai/v-ganelinas-v-tarasovas-v-cekasinas-763ca475e12c/",
     "kind": "album"
   },
+  "/albumai/v-ganelinas-v-tarasovas-v-cekasinas-ganelin-tarasov-chekasin-con-anima-dziazo-kontrastai-8cc405b6c51b/": {
+    "active": true,
+    "album": "Ganelin / Tarasov / Chekasin – Con Anima -Džiazo kontrastai LP",
+    "artist": "V. Ganelinas, V. Tarasovas, V. Čekasinas",
+    "artist_path": "/atlikejai/v-ganelinas-v-tarasovas-v-cekasinas-763ca475e12c/",
+    "kind": "album"
+  },
+  "/albumai/v-ganelinas-v-tarasovas-v-cekasinas-ganelin-tarasov-chekasin-concerto-grosso-759d8fc9fde7/": {
+    "active": true,
+    "album": "Ganelin / Tarasov / Chekasin -Concerto Grosso LP",
+    "artist": "V. Ganelinas, V. Tarasovas, V. Čekasinas",
+    "artist_path": "/atlikejai/v-ganelinas-v-tarasovas-v-cekasinas-763ca475e12c/",
+    "kind": "album"
+  },
   "/albumai/v-ganelinas-velnio-nuotaka-ae3b04892f63/": {
     "active": true,
     "album": "Velnio Nuotaka 2LP",
@@ -6745,6 +7725,13 @@
     "artist_path": "/atlikejai/v-pietaris-5d806b0c97f2/",
     "kind": "album"
   },
+  "/albumai/v-tarasovas-atto-iii-drumtheatre-d7e2822a03ee/": {
+    "active": true,
+    "album": "– Atto III „Drumtheatre”",
+    "artist": "V. Tarasovas",
+    "artist_path": "/atlikejai/v-tarasovas-532ebb7ee65b/",
+    "kind": "album"
+  },
   "/albumai/v-tarasovas-ir-v-landsbergis-post-fluxiniai-zaidimai-ec18db4266ab/": {
     "active": true,
     "album": "Post Fluxiniai Žaidimai LP",
@@ -6760,7 +7747,7 @@
     "kind": "album"
   },
   "/albumai/v-vidis-ceci-n-est-pas-une-3b21ec0faa0e/": {
-    "active": true,
+    "active": false,
     "album": "Ceci N’est Pas Une 2LP",
     "artist": "V (Vidis)",
     "artist_path": "/atlikejai/v-vidis-74cadc42425d/",
@@ -6850,6 +7837,13 @@
     "artist_path": "/atlikejai/vaivorykste-roko-grupe-vad-e-grazio-fc98b0b0a94c/",
     "kind": "album"
   },
+  "/albumai/valentinas-bagdonas-sesios-liaudies-dainos-vargonams-solo-trys-liaudies-dainos-sopranui-ir-vargonams-28401ae2af35/": {
+    "active": true,
+    "album": "Šešios Liaudies Dainos Vargonams Solo / Trys Liaudies Dainos Sopranui Ir Vargonams / Taikos Simfonija LP",
+    "artist": "Valentinas Bagdonas",
+    "artist_path": "/atlikejai/valentinas-bagdonas-e0f3e2c8854c/",
+    "kind": "album"
+  },
   "/albumai/valstybinis-m-k-ciurlionio-kvartetas-bela-bartok-giedrius-kuprevicius-6-f935ede9e94b/": {
     "active": true,
     "album": "Béla Bartók, Giedrius Kuprevičius – Квартет № 6 / Шесть Пьес На Темы Литовских Народных Песен",
@@ -6890,6 +7884,13 @@
     "album": "Varveklis, Atsuktuvas, WC, Už Tėvynę LP",
     "artist": "Varveklis, Atsuktuvas, WC, Už Tėvynę LP",
     "artist_path": "/atlikejai/varveklis-atsuktuvas-wc-uz-tevyne-lp-c9f9df4c95ef/",
+    "kind": "album"
+  },
+  "/albumai/veronika-chi-chi-quintet-namai-35af1c01d645/": {
+    "active": true,
+    "album": "Namai LP",
+    "artist": "Veronika Chi Chi Quintet",
+    "artist_path": "/atlikejai/veronika-chi-chi-quintet-d81b8f5f5026/",
     "kind": "album"
   },
   "/albumai/veronika-januleviciute-lietuviu-liaudies-dainos-824ab309ba11/": {
@@ -6961,6 +7962,13 @@
     "album": "Hommage à Čiurlionis LP",
     "artist": "Vidmantas Bartulis",
     "artist_path": "/atlikejai/vidmantas-bartulis-412a19b73131/",
+    "kind": "album"
+  },
+  "/albumai/vidmantas-cepkauskas-vidis-v-12-55-ceci-n-est-pas-une-v-3c9e00d7b5c3/": {
+    "active": true,
+    "album": "Vidis – V – 12:55 (Ceci n’est pas une V) – 2LP",
+    "artist": "Vidmantas Čepkauskas",
+    "artist_path": "/atlikejai/vidmantas-cepkauskas-21573801bee8/",
     "kind": "album"
   },
   "/albumai/viktoras-kuprevicius-ir-giedrius-kuprevicius-kauno-varpu-muzika-b000e4c966bc/": {
@@ -7047,6 +8055,13 @@
     "artist_path": "/atlikejai/vilniaus-gatves-ee7df257ad5a/",
     "kind": "album"
   },
+  "/albumai/vilniaus-kvartetas-styginis-kvartetas-styginis-kvartetas-nr-1-styginis-kvartetas-nr-1-b9866e5308e2/": {
+    "active": true,
+    "album": "Styginis Kvartetas / Styginis Kvartetas Nr. 1 / Styginis Kvartetas Nr. 1",
+    "artist": "Vilniaus Kvartetas",
+    "artist_path": "/atlikejai/vilniaus-kvartetas-63d37824c802/",
+    "kind": "album"
+  },
   "/albumai/vilniaus-ploksteliu-irasu-studijos-pramogines-muzikos-orkestras-gintarine-pora-75-54360dd51809/": {
     "active": true,
     "album": "GINTARINĖ PORA 75",
@@ -7082,11 +8097,25 @@
     "artist_path": "/atlikejai/vilnius-jjazz-ensemble-0521ed469eb2/",
     "kind": "album"
   },
+  "/albumai/vincas-kreve-argo-milzinkapis-5e4da608750d/": {
+    "active": true,
+    "album": "Milžinkapis LP",
+    "artist": "Vincas Krėvė, Argo",
+    "artist_path": "/atlikejai/vincas-kreve-argo-e9709e85a661/",
+    "kind": "album"
+  },
   "/albumai/vincas-kudirka-juozas-naujalis-tautiska-giesme-lietuva-brangi-2afd98d0dc94/": {
     "active": true,
     "album": "TAUTIŠKA GIESMĖ & LIETUVA BRANGI",
     "artist": "VINCAS KUDIRKA & JUOZAS NAUJALIS",
     "artist_path": "/atlikejai/vincas-kudirka-juozas-naujalis-ad1c89d4cb76/",
+    "kind": "album"
+  },
+  "/albumai/vincas-kudirka-maironis-juozas-naujalis-tautiska-giesme-lietuva-brangi-5a0363bd2e8c/": {
+    "active": true,
+    "album": "Tautiška Giesmė / Lietuva Brangi",
+    "artist": "Vincas Kudirka / Maironis, Juozas Naujalis",
+    "artist_path": "/atlikejai/vincas-kudirka-maironis-juozas-naujalis-a099cee19b16/",
     "kind": "album"
   },
   "/albumai/vince-jonuskaite-lietuviskos-dainos-cd1ebfa912a0/": {
@@ -7115,6 +8144,13 @@
     "album": "Virgilijus Noreika Dainuoja Lietuvių Liaudies Dainas",
     "artist": "Virgilijus Noreika, «Sutartinė», P. Tamošaitis",
     "artist_path": "/atlikejai/virgilijus-noreika-sutartine-p-tamosaitis-e18f15deaf54/",
+    "kind": "album"
+  },
+  "/albumai/virgilijus-noreika-virgilijus-noreika-251af372354c/": {
+    "active": true,
+    "album": "Virgilijus Noreika LP",
+    "artist": "Virgilijus Noreika",
+    "artist_path": "/atlikejai/virgilijus-noreika-e0fb22ae9632/",
     "kind": "album"
   },
   "/albumai/virgis-stakenas-baladynas-bf9fb62442eb/": {
@@ -7227,6 +8263,13 @@
     "album": "Variations 2LP",
     "artist": "Vyacheslav Ganelin, Deniss Pashkevich, Arkady Gotesman",
     "artist_path": "/atlikejai/vyacheslav-ganelin-deniss-pashkevich-arkady-gotesman-cd699101cf14/",
+    "kind": "album"
+  },
+  "/albumai/vygandas-telksnys-paklydusi-akimirka-vygando-telksnio-dainos-cef024ff62f3/": {
+    "active": true,
+    "album": "Paklydusi Akimirka (Vygando Telksnio Dainos)",
+    "artist": "Vygandas Telksnys",
+    "artist_path": "/atlikejai/vygandas-telksnys-a111d7b781ab/",
     "kind": "album"
   },
   "/albumai/vygandas-telksnys-vygando-telksnio-estradines-dainos-6ee008289699/": {
@@ -7358,6 +8401,13 @@
     "artist_path": "/atlikejai/vytautas-laurusas-532b4f1448d9/",
     "kind": "album"
   },
+  "/albumai/vytautas-macernis-sielos-paveikslas-2e2e185597cf/": {
+    "active": true,
+    "album": "Sielos Paveikslas LP",
+    "artist": "Vytautas Mačernis",
+    "artist_path": "/atlikejai/vytautas-macernis-3e7d999ce3e3/",
+    "kind": "album"
+  },
   "/albumai/vytautas-siskauskas-geriausios-akimirkos-5027113496a3/": {
     "active": true,
     "album": "Geriausios akimirkos",
@@ -7405,6 +8455,13 @@
     "album": "VYTAUTO BACEVIČIAUS SELECTED PIANO WORKS",
     "artist": "YUSUKE ISHII",
     "artist_path": "/atlikejai/yusuke-ishii-91de3b6927bf/",
+    "kind": "album"
+  },
+  "/albumai/zalvarinis-cantabile-81f2f55a8ded/": {
+    "active": true,
+    "album": "Cantabile LP",
+    "artist": "Žalvarinis",
+    "artist_path": "/atlikejai/zalvarinis-63fde7560487/",
     "kind": "album"
   },
   "/albumai/zalvarinis-sventaragis-akustinis-ant-gedimino-pilies-kalno-4d85f65b16ae/": {
@@ -7618,6 +8675,11 @@
     "artist": "Akli",
     "kind": "artist"
   },
+  "/atlikejai/albinas-zukauskas-ab2798709ca0/": {
+    "active": true,
+    "artist": "Albinas Žukauskas",
+    "kind": "artist"
+  },
   "/atlikejai/aleksandra-staskeviciute-721891cf8768/": {
     "active": true,
     "artist": "Aleksandra Staškevičiūtė",
@@ -7695,7 +8757,12 @@
   },
   "/atlikejai/andrius-kulikauskas-708e235df1e6/": {
     "active": true,
-    "artist": "Andrius Kulikauskas",
+    "artist": "Andrius KULIKAUSKAS",
+    "kind": "artist"
+  },
+  "/atlikejai/andrius-kuprevicius-b318f2b2ca42/": {
+    "active": true,
+    "artist": "Andrius Kuprevicius",
     "kind": "artist"
   },
   "/atlikejai/andrius-mamontovas-8f5ef7c2fcf6/": {
@@ -7793,6 +8860,11 @@
     "artist": "ARTISANS",
     "kind": "artist"
   },
+  "/atlikejai/arvo-part-890bd816a020/": {
+    "active": true,
+    "artist": "Arvo Part",
+    "kind": "artist"
+  },
   "/atlikejai/astra-ir-alfredas-salciai-b87870f0f5c4/": {
     "active": true,
     "artist": "ASTRA IR ALFREDAS ŠALČIAI",
@@ -7806,6 +8878,11 @@
   "/atlikejai/atlanta-d3ecc5b7fe38/": {
     "active": true,
     "artist": "Atlanta",
+    "kind": "artist"
+  },
+  "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/": {
+    "active": true,
+    "artist": "Atlikėjas nepatikslintas",
     "kind": "artist"
   },
   "/atlikejai/audrius-balsys-ir-romas-lileikis-e7cc31616ef8/": {
@@ -7856,6 +8933,11 @@
   "/atlikejai/ba-unplugged-bf609d17fed0/": {
     "active": true,
     "artist": "Ba. ‎– Unplugged",
+    "kind": "artist"
+  },
+  "/atlikejai/baltasis-kiras-ce06bbeb8b06/": {
+    "active": true,
+    "artist": "Baltasis Kiras",
     "kind": "artist"
   },
   "/atlikejai/baltasis-kiras-kauno-big-band-4782cadd719d/": {
@@ -7988,6 +9070,11 @@
     "artist": "BUTKUTĖ DŽORDANA",
     "kind": "artist"
   },
+  "/atlikejai/caline-with-c-fd4da865dfbf/": {
+    "active": true,
+    "artist": "Caline with C",
+    "kind": "artist"
+  },
   "/atlikejai/candee-train-collective-01df0483a2f3/": {
     "active": true,
     "artist": "Candee Train Collective",
@@ -8073,6 +9160,11 @@
     "artist": "DADCAP",
     "kind": "artist"
   },
+  "/atlikejai/dainius-pulauskas-263494bdcd36/": {
+    "active": true,
+    "artist": "Dainius Pulauskas",
+    "kind": "artist"
+  },
   "/atlikejai/dainos-a42ed37e1e81/": {
     "active": true,
     "artist": "Dainos",
@@ -8086,6 +9178,16 @@
   "/atlikejai/dainos-teatras-vytautas-kernagis-238597994093/": {
     "active": true,
     "artist": "DAINOS TEATRAS ( VYTAUTAS KERNAGIS )",
+    "kind": "artist"
+  },
+  "/atlikejai/dana-stankaitis-95f869e1ad69/": {
+    "active": true,
+    "artist": "Dana Stankaitis",
+    "kind": "artist"
+  },
+  "/atlikejai/danielius-dolskis-df3210a8c083/": {
+    "active": true,
+    "artist": "Danielius Dolskis",
     "kind": "artist"
   },
   "/atlikejai/dans-turbulans-f104aa9fef9a/": {
@@ -8116,6 +9218,11 @@
   "/atlikejai/delfinai-cfed26b5ae48/": {
     "active": true,
     "artist": "Delfinai",
+    "kind": "artist"
+  },
+  "/atlikejai/deserted-island-7a385388aa26/": {
+    "active": true,
+    "artist": "Deserted Island",
     "kind": "artist"
   },
   "/atlikejai/despotin-fam-9be943ed4aff/": {
@@ -8288,6 +9395,11 @@
     "artist": "Erdve",
     "kind": "artist"
   },
+  "/atlikejai/erica-jennings-6782b18ed59a/": {
+    "active": true,
+    "artist": "Erica Jennings",
+    "kind": "artist"
+  },
   "/atlikejai/erzvilko-bandoniju-ansamblis-visi-folklorinis-ansamblis-554b6694f7d7/": {
     "active": true,
     "artist": "Eržvilko Bandonijų Ansamblis / VISI Folklorinis Ansamblis",
@@ -8296,6 +9408,11 @@
   "/atlikejai/estradines-melodijos-d325f3526f73/": {
     "active": true,
     "artist": "Estradinės Melodijos",
+    "kind": "artist"
+  },
+  "/atlikejai/estradinis-orkestras-oktava-5c6d8a88e965/": {
+    "active": true,
+    "artist": "Estradinis Orkestras „Oktava”",
     "kind": "artist"
   },
   "/atlikejai/eugenijus-svarcas-e7f2ba0d55fd/": {
@@ -8403,6 +9520,11 @@
     "artist": "Ganelin-Tarasov",
     "kind": "artist"
   },
+  "/atlikejai/ganelin-tarasov-chekasin-2fef79c4b349/": {
+    "active": true,
+    "artist": "Ganelin, Tarasov, Chekasin",
+    "kind": "artist"
+  },
   "/atlikejai/garbanotas-af0a8951e279/": {
     "active": true,
     "artist": "Garbanotas",
@@ -8473,6 +9595,11 @@
     "artist": "Gintas Rožė",
     "kind": "artist"
   },
+  "/atlikejai/gintautas-abarius-f2936e814b15/": {
+    "active": true,
+    "artist": "Gintautas Abarius",
+    "kind": "artist"
+  },
   "/atlikejai/gintautas-abarius-jazz-quartet-e950b7c73b51/": {
     "active": true,
     "artist": "Gintautas Abarius Jazz Quartet",
@@ -8506,6 +9633,11 @@
   "/atlikejai/grazina-apanaviciute-80750b705e62/": {
     "active": true,
     "artist": "Gražina Apanavičiūtė",
+    "kind": "artist"
+  },
+  "/atlikejai/grazina-apanaviciute-lietuvos-nacionalines-filharmonijos-simfoninis-orkestras-dirigentas-j-domarkas-4d4733bd5d3f/": {
+    "active": true,
+    "artist": "Gražina Apanavičiūtė, Lietuvos Nacionalinės Filharmonijos Simfoninis Orkestras , Dirigentas J. Domarkas*",
     "kind": "artist"
   },
   "/atlikejai/grazinyte-tyla-mirga-2a1645db82ab/": {
@@ -8543,6 +9675,11 @@
     "artist": "harmans",
     "kind": "artist"
   },
+  "/atlikejai/haruspic-arturas-slipavicius-vytautas-labutis-20e80e5bfedd/": {
+    "active": true,
+    "artist": "Haruspic ( Artūras Šlipavičius, Vytautas Labutis)",
+    "kind": "artist"
+  },
   "/atlikejai/haruspic-e498d20241b9/": {
     "active": true,
     "artist": "HARUSPIC",
@@ -8575,7 +9712,7 @@
   },
   "/atlikejai/ijo-d9d1f65b877d/": {
     "active": true,
-    "artist": "Ijo",
+    "artist": "IJO",
     "kind": "artist"
   },
   "/atlikejai/illume-97b7976052b1/": {
@@ -8595,7 +9732,7 @@
   },
   "/atlikejai/ir-visa-tai-kas-yra-grazu-yra-grazu-d960c65114f3/": {
     "active": true,
-    "artist": "Ir Visa Tai, Kas Yra Gražu, Yra Gražu",
+    "artist": "Ir Visa Tai Kas Yra Gražu Yra Gražu",
     "kind": "artist"
   },
   "/atlikejai/irasas-492622e27bdf/": {
@@ -8893,6 +10030,11 @@
     "artist": "Kastetas",
     "kind": "artist"
   },
+  "/atlikejai/katarsis-54fc6c153e58/": {
+    "active": true,
+    "artist": "KATARSIS",
+    "kind": "artist"
+  },
   "/atlikejai/katedra-46371b8edc7c/": {
     "active": true,
     "artist": "Katedra",
@@ -9053,6 +10195,11 @@
     "artist": "L.SOMOV &DILETA",
     "kind": "artist"
   },
+  "/atlikejai/laimio-vilkonciaus-dainos-d11fd69c58df/": {
+    "active": true,
+    "artist": "Laimio Vilkončiaus dainos",
+    "kind": "artist"
+  },
   "/atlikejai/laimis-vilkoncius-b15e32658432/": {
     "active": true,
     "artist": "LAIMIS VILKONČIUS",
@@ -9143,6 +10290,11 @@
     "artist": "LEOPOLDAS DIGRYS ( VARGONAI ) IR ORKESTRAS",
     "kind": "artist"
   },
+  "/atlikejai/liam-gallagher-9aa61c232507/": {
+    "active": true,
+    "artist": "Liam Gallagher",
+    "kind": "artist"
+  },
   "/atlikejai/liaudies-muzikos-teatro-trupe-e50c60b027db/": {
     "active": true,
     "artist": "Liaudies Muzikos Teatro Trupė",
@@ -9158,6 +10310,11 @@
     "artist": "Liepa",
     "kind": "artist"
   },
+  "/atlikejai/lietuva-f51f6afefb26/": {
+    "active": true,
+    "artist": "Lietuva",
+    "kind": "artist"
+  },
   "/atlikejai/lietuvos-radijo-ir-televizijos-moteru-oktetas-e06f9a565450/": {
     "active": true,
     "artist": "Lietuvos Radijo Ir Televizijos Moterų Oktetas",
@@ -9171,6 +10328,11 @@
   "/atlikejai/lietuvos-tsr-akluju-draugijos-puciamuju-instrumentu-orkestras-05fb01bf0c5e/": {
     "active": true,
     "artist": "Lietuvos TSR Aklųjų Draugijos Pučiamųjų Instrumentų Orkestras",
+    "kind": "artist"
+  },
+  "/atlikejai/lietuvos-tsr-liaudies-muzika-64ecf99f4d0c/": {
+    "active": true,
+    "artist": "Lietuvos TSR liaudies muzika",
     "kind": "artist"
   },
   "/atlikejai/lift91-33d6f49071f1/": {
@@ -9198,6 +10360,11 @@
     "artist": "Linas Adomaitis",
     "kind": "artist"
   },
+  "/atlikejai/linas-baltas-c0f63f52c220/": {
+    "active": true,
+    "artist": "Linas Baltas",
+    "kind": "artist"
+  },
   "/atlikejai/linkyte-monika-89356a270358/": {
     "active": true,
     "artist": "LINKYTĖ MONIKA",
@@ -9211,6 +10378,11 @@
   "/atlikejai/lithuanian-chamber-orchestra-saulius-sondeckis-edd7b3ff5f4f/": {
     "active": true,
     "artist": "Lithuanian Chamber Orchestra, Saulius Sondeckis",
+    "kind": "artist"
+  },
+  "/atlikejai/lithuanian-hip-afa5b589fc6e/": {
+    "active": true,
+    "artist": "LITHUANIAN HIP",
     "kind": "artist"
   },
   "/atlikejai/liuce-420815220bb7/": {
@@ -9528,6 +10700,11 @@
     "artist": "Mūza Rubackytė",
     "kind": "artist"
   },
+  "/atlikejai/muza-rubackyte-valentinas-gelgotas-dd9a1e06b7d2/": {
+    "active": true,
+    "artist": "Mūza Rubackytė, Valentinas Gelgotas",
+    "kind": "artist"
+  },
   "/atlikejai/muzikos-ir-sokio-performansas-4b919662bfe4/": {
     "active": true,
     "artist": "Muzikos ir šokio performansas",
@@ -9563,9 +10740,24 @@
     "artist": "NELĖ PALTINIENĖ IR EUGENIJUS IVANAUSKAS",
     "kind": "artist"
   },
+  "/atlikejai/nelly-nele-paltiniene-05557afba517/": {
+    "active": true,
+    "artist": "Nelly / Nelė Paltinienė",
+    "kind": "artist"
+  },
+  "/atlikejai/nelly-nele-paltiniene-ir-eugenijus-ivanauskas-f7de18d7c934/": {
+    "active": true,
+    "artist": "Nelly / Nelė Paltinienė Ir Eugenijus Ivanauskas",
+    "kind": "artist"
+  },
+  "/atlikejai/nelly-nele-paltiniene-kopu-balsai-c1f5dd495b6e/": {
+    "active": true,
+    "artist": "Nelly / Nelė Paltinienė Kopų Balsai",
+    "kind": "artist"
+  },
   "/atlikejai/nelly-paltiniene-967032a1d215/": {
     "active": true,
-    "artist": "NELLY PALTINIENĖ",
+    "artist": "Nelly Paltinienė",
     "kind": "artist"
   },
   "/atlikejai/nerija-c7cc922b205b/": {
@@ -9576,6 +10768,11 @@
   "/atlikejai/nerius-peciura-b269a7940410/": {
     "active": true,
     "artist": "NĖRIUS PEČIŪRA",
+    "kind": "artist"
+  },
+  "/atlikejai/nijole-ambrazaityte-ec063162d014/": {
+    "active": true,
+    "artist": "Nijolė Ambrazaitytė",
     "kind": "artist"
   },
   "/atlikejai/nijole-sciukaite-126c2c261242/": {
@@ -9810,7 +11007,7 @@
   },
   "/atlikejai/punkto-f8808a0489fe/": {
     "active": true,
-    "artist": "punktò",
+    "artist": "Punktò",
     "kind": "artist"
   },
   "/atlikejai/pushaz-a6d42966d64f/": {
@@ -9826,6 +11023,11 @@
   "/atlikejai/r-katilius-l-lobkova-27353801808e/": {
     "active": true,
     "artist": "R. Katilius, L. Lobkova",
+    "kind": "artist"
+  },
+  "/atlikejai/radviliskio-rajono-liaudies-dainininkai-ir-muzikantai-1ceb251c7566/": {
+    "active": true,
+    "artist": "Radviliškio Rajono Liaudies Dainininkai Ir Muzikantai",
     "kind": "artist"
   },
   "/atlikejai/rafael-cerato-ikarius-feat-liu-bei-80c3745614dc/": {
@@ -9911,6 +11113,11 @@
   "/atlikejai/roe-deers-and-midsummer-vilnius-festival-orchestra-lp-f4ddbbefcdfd/": {
     "active": true,
     "artist": "Roe Deers and Midsummer Vilnius Festival Orchestra LP",
+    "kind": "artist"
+  },
+  "/atlikejai/rokas-jurkus-b414b45f8c9a/": {
+    "active": true,
+    "artist": "Rokas Jurkus",
     "kind": "artist"
   },
   "/atlikejai/rokas-pralgauskas-quintet-035f12d740df/": {
@@ -10028,6 +11235,11 @@
     "artist": "SANTAKA",
     "kind": "artist"
   },
+  "/atlikejai/sarunas-maciulis-ir-poliarizuoti-stiklai-baf78a24f1b2/": {
+    "active": true,
+    "artist": "Šarūnas Mačiulis Ir Poliarizuoti Stiklai",
+    "kind": "artist"
+  },
   "/atlikejai/saule-ir-jura-sun-sea-4154fd331582/": {
     "active": true,
     "artist": "Saulė ir Jūra / Sun & Sea",
@@ -10081,6 +11293,11 @@
   "/atlikejai/sbs-3cf2fb332fb3/": {
     "active": true,
     "artist": "SBS",
+    "kind": "artist"
+  },
+  "/atlikejai/sbsonic-718ce09eb816/": {
+    "active": true,
+    "artist": "Sbsonic",
     "kind": "artist"
   },
   "/atlikejai/sel-69110cefbfea/": {
@@ -10283,6 +11500,11 @@
     "artist": "STRANGULIATORIUS",
     "kind": "artist"
   },
+  "/atlikejai/studija-vaivorykste-71c4b2e1976f/": {
+    "active": true,
+    "artist": "Studija / Vaivorykštė",
+    "kind": "artist"
+  },
   "/atlikejai/studija-vaivorykste-b-calzono-ir-a-armono-dainos-fa6f88edfec3/": {
     "active": true,
     "artist": "Studija / Vaivorykštė ‎– B. Calzono Ir A. Armono Dainos",
@@ -10311,6 +11533,11 @@
   "/atlikejai/sventinis-bankuchenas-4196d31a8b7e/": {
     "active": true,
     "artist": "Šventinis Bankuchenas",
+    "kind": "artist"
+  },
+  "/atlikejai/t-makacinas-8e6fe133f311/": {
+    "active": true,
+    "artist": "T. Makačinas",
     "kind": "artist"
   },
   "/atlikejai/tai-ka-d72620495320/": {
@@ -10503,6 +11730,11 @@
     "artist": "V. Pietaris",
     "kind": "artist"
   },
+  "/atlikejai/v-tarasovas-532ebb7ee65b/": {
+    "active": true,
+    "artist": "V. Tarasovas",
+    "kind": "artist"
+  },
   "/atlikejai/v-tarasovas-ir-v-landsbergis-67ef5e35c3fe/": {
     "active": true,
     "artist": "V. Tarasovas ir V. Landsbergis",
@@ -10514,7 +11746,7 @@
     "kind": "artist"
   },
   "/atlikejai/v-vidis-74cadc42425d/": {
-    "active": true,
+    "active": false,
     "artist": "V (Vidis)",
     "kind": "artist"
   },
@@ -10536,6 +11768,11 @@
   "/atlikejai/vaivorykste-roko-grupe-vad-e-grazio-fc98b0b0a94c/": {
     "active": true,
     "artist": "Vaivorykštė / Roko Grupė, Vad. E.Gražio",
+    "kind": "artist"
+  },
+  "/atlikejai/valentinas-bagdonas-e0f3e2c8854c/": {
+    "active": true,
+    "artist": "Valentinas Bagdonas",
     "kind": "artist"
   },
   "/atlikejai/valstybinis-m-k-ciurlionio-kvartetas-1d5bd12bff19/": {
@@ -10563,6 +11800,11 @@
     "artist": "Varveklis, Atsuktuvas, WC, Už Tėvynę LP",
     "kind": "artist"
   },
+  "/atlikejai/veronika-chi-chi-quintet-d81b8f5f5026/": {
+    "active": true,
+    "artist": "Veronika Chi Chi Quintet",
+    "kind": "artist"
+  },
   "/atlikejai/veronika-januleviciute-64c787b81b41/": {
     "active": true,
     "artist": "Veronika Janulevičiūtė",
@@ -10576,6 +11818,11 @@
   "/atlikejai/vidmantas-bartulis-412a19b73131/": {
     "active": true,
     "artist": "Vidmantas Bartulis",
+    "kind": "artist"
+  },
+  "/atlikejai/vidmantas-cepkauskas-21573801bee8/": {
+    "active": true,
+    "artist": "Vidmantas Čepkauskas",
     "kind": "artist"
   },
   "/atlikejai/viktoras-kuprevicius-ir-giedrius-kuprevicius-3792292ae830/": {
@@ -10623,6 +11870,11 @@
     "artist": "VILNIAUS GATVĖS",
     "kind": "artist"
   },
+  "/atlikejai/vilniaus-kvartetas-63d37824c802/": {
+    "active": true,
+    "artist": "Vilniaus Kvartetas",
+    "kind": "artist"
+  },
   "/atlikejai/vilniaus-ploksteliu-irasu-studijos-pramogines-muzikos-orkestras-c6e7a262c5d8/": {
     "active": true,
     "artist": "VILNIAUS PLOKŠTELIŲ ĮRAŠŲ STUDIJOS PRAMOGINĖS MUZIKOS ORKESTRAS",
@@ -10643,9 +11895,19 @@
     "artist": "Vilnius Jjazz Ensemble",
     "kind": "artist"
   },
+  "/atlikejai/vincas-kreve-argo-e9709e85a661/": {
+    "active": true,
+    "artist": "Vincas Krėvė, Argo",
+    "kind": "artist"
+  },
   "/atlikejai/vincas-kudirka-juozas-naujalis-ad1c89d4cb76/": {
     "active": true,
     "artist": "VINCAS KUDIRKA & JUOZAS NAUJALIS",
+    "kind": "artist"
+  },
+  "/atlikejai/vincas-kudirka-maironis-juozas-naujalis-a099cee19b16/": {
+    "active": true,
+    "artist": "Vincas Kudirka / Maironis, Juozas Naujalis",
     "kind": "artist"
   },
   "/atlikejai/vince-jonuskaite-a1de00bdb0ac/": {
@@ -10766,6 +12028,11 @@
   "/atlikejai/vytautas-laurusas-532b4f1448d9/": {
     "active": true,
     "artist": "Vytautas Laurušas",
+    "kind": "artist"
+  },
+  "/atlikejai/vytautas-macernis-3e7d999ce3e3/": {
+    "active": true,
+    "artist": "Vytautas Mačernis",
     "kind": "artist"
   },
   "/atlikejai/vytautas-siskauskas-529a59397097/": {
