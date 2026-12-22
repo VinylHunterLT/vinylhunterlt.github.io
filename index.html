@@ -408,7 +408,11 @@ String(r.previous_price).replace(",",".")
 
 Object.assign(translations,{"Visi šio albumo pasiūlymai":"All offers for this album","Kiti atlikėjo albumai":"Other albums by this artist","Nuo ":"From ","Pasiūlymai: ":"Offers: ","Skirtingi leidimai gali skirtis. Patikrink pardavėjo informaciją.":"Editions may differ. Check the seller details.","Kitų albumų nerasta.":"No other albums found.","Uždaryti":"Close"});
 function artistKey(r){return normalizeSearch(r.artist).replace(/[^\p{L}\p{N}]+/gu," ").trim();}
-function albumKey(r){return normalizeSearch(r.album).replace(/\b(?:\d+\s*)?lp\b|\bviniline plokstele\b|\bvinilas\b|\bvinyl\b/gu," ").replace(/[^\p{L}\p{N}]+/gu," ").trim();}
+// Treat a box suffix attached to a numbered multi-LP format as packaging, not part of the title.
+function albumKey(r){
+const title=normalizeSearch(r.album).replace(/\b([2-9]|[1-9]\d+)\s*(?:[x×]\s*)?lp\b[\s()[\]{}–—-]*box(?:[\s-]+set)?\b(?=[\s()[\]{}–—-]*$)/gu,"$1lp");
+return title.replace(/\b(?:\d+\s*(?:[x×]\s*)?)?lp\b|\bviniline plokstele\b|\bvinilas\b|\bvinyl\b/gu," ").replace(/[^\p{L}\p{N}]+/gu," ").trim();
+}
 function comparable(r){return ["nauji","naudoti","unknown","nepatikslinta"].includes(r.type)&&Number.isFinite(price(r))&&price(r)>0&&safeUrl(r.url);}
 function albumCover(r){return safeUrl(r.image)?'<img class="cover" referrerpolicy="no-referrer" src="'+safeUrl(r.image)+'" alt="'+t("Albumo viršelis")+'">':'<div class="cover cover-placeholder"></div>';}
 const albumDialog=document.getElementById("albumDialog");
