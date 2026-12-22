@@ -242,7 +242,7 @@ document.addEventListener("DOMContentLoaded",init);
 <button onclick="setType('recent',this)" data-i18n="🕒 Nauji radiniai">🕒 Nauji radiniai</button>
 <button onclick="setType('nauji',this)" data-i18n="Naujos">Naujos</button>
 <button onclick="setType('naudoti',this)" data-i18n="Naudotos">Naudotos</button>
-<button onclick="setType('anonsai',this)" data-i18n="Anonsai">Anonsai</button>
+<button id="announcementsTab" hidden onclick="setType('anonsai',this)" data-i18n="Anonsai">Anonsai</button>
 <button onclick="setType('discount',this)" data-i18n="Atpigusios">Atpigusios</button>
 </nav><div class="viewbuttons"><button id="viewList" onclick="setView('list')" data-i18n="☰ Sąrašas">☰ Sąrašas</button><button id="viewGrid" onclick="setView('grid')" data-i18n="▦ Tinklelis">▦ Tinklelis</button></div></div>
 
@@ -303,9 +303,13 @@ try{const saved=JSON.parse(localStorage.getItem("vhFavorites")||"[]");if(Array.i
 function updateFavorites(){document.getElementById("favoritesCount").textContent=favorites.size;const b=document.getElementById("favoritesButton");b.classList.toggle("active",favoritesOnly);b.setAttribute("aria-pressed",String(favoritesOnly));}
 function toggleFavorites(){if(stockMode){stockMode=false;favoritesOnly=false;}favoritesOnly=!favoritesOnly;updateFavorites();render();}
 function toggleFavorite(id){const item=records.find(x=>String(x.id)===String(id))||favoriteMeta[id]||stockHistory[id];if(!favorites.has(id)&&item)vhAlbumEvent("add_to_wishlist",item);if(favorites.has(id))favorites.delete(id);else favorites.add(id);try{localStorage.setItem("vhFavorites",JSON.stringify([...favorites]));}catch{}updateFavorites();rememberFavorites();if(favoritesOnly||stockMode)render();else for(const b of document.querySelectorAll(".favorite-toggle")){if(b.dataset.id===id){b.classList.toggle("saved",favorites.has(id));b.textContent=favorites.has(id)?"♥":"♡";b.setAttribute("aria-pressed",String(favorites.has(id)));b.setAttribute("aria-label",t(favorites.has(id)?"Pašalinti iš įsimintų":"Įsiminti pasiūlymą"));}}}
-document.getElementById("results").addEventListener("click",e=>{const b=e.target.closest(".favorite-toggle");if(b){toggleFavorite(b.dataset.id);return;}if(e.target.closest("a,button"))return;const card=e.target.closest(".record");if(card)openAlbum(card.dataset.recordId);});
-document.getElementById("results").addEventListener("keydown",e=>{if(e.target.matches(".record")&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openAlbum(e.target.dataset.recordId);}});
+document.getElementById("results").addEventListener("click",e=>{const b=e.target.closest(".favorite-toggle");if(b){toggleFavorite(b.dataset.id);return;}if(e.target.closest("a,button"))return;const card=e.target.closest(".record");if(card?.dataset.recordId)openAlbum(card.dataset.recordId);});
+document.getElementById("results").addEventListener("keydown",e=>{if(e.target.matches(".record[data-record-id]")&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openAlbum(e.target.dataset.recordId);}});
 let records=[];
+let announcementRecords=[];
+function catalogueToday(){return new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Vilnius",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());}
+function releaseLabel(r){return new Intl.DateTimeFormat(lang==="en"?"en-GB":"lt-LT",{dateStyle:"long",timeZone:"UTC"}).format(new Date(r.release_date+"T00:00:00Z"));}
+Object.assign(translations,{"Išankstinis užsakymas":"Pre-order","Planuojamas išleidimas: ":"Expected release: ","Anonsų nerasta.":"No announcements found.","Rasta anonsų: ":"Announcements found: "});
 let country="lt";
 let category="all";
 let excludedShops=new Set();
@@ -383,6 +387,7 @@ render();
 
 function setType(value,button){
 stockMode=false;
+if(value==="anonsai"&&category!==value){favoritesOnly=false;updateFavorites();clearSearch();country="all";activate(document.querySelector("button[onclick=\"setCountry('all',this)\"]"));}
 category=value;
 activate(button);
 render();
@@ -444,7 +449,7 @@ offers.sort((a,b)=>price(a)-price(b));
 const groups=new Map();for(const x of sameArtist){const k=albumKey(x);if(!k||k===key)continue;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x);}
 const money=x=>price(x).toLocaleString(lang==="en"?"en-GB":"lt-LT",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
 document.getElementById("closeAlbum").setAttribute("aria-label",t("Uždaryti"));
-document.getElementById("albumDetails").innerHTML=`<div class="album-head">${albumCover(r)}<div><small>${safe(r.artist)}</small><h2 id="albumDialogTitle">${safe(r.album)}</h2>${offers.length?'<div class="price">'+t("Nuo ")+money(offers[0])+'</div>':""}<small>${t("Pasiūlymai: ")}${offers.length}</small></div></div><div class="album-content"><h3>${t("Visi šio albumo pasiūlymai")}</h3><p class="album-note">${t("Skirtingi leidimai gali skirtis. Patikrink pardavėjo informaciją.")}</p>${offers.map(x=>`<div class="album-offer">${albumCover(x)}<div class="offer-description"><strong>${safe(t(x.seller||x.source))}</strong><p><small>${safe(t(x.type==="naudoti"?"Naudota plokštelė":"Nauja plokštelė"))} · ${safe(x.album)} ${safe(x.year||"")} ${safe(x.condition||"")} ${safe(x.sleeve_condition||"")}</small></p>${Number.isFinite(Date.parse(x.first_seen))?`<p><small>${t("Aptikta: ")}${safe(new Date(x.first_seen).toLocaleString(lang==="en"?"en-GB":"lt-LT"))}</small></p>`:""}</div><div><span class="price">${money(x)}</span><div class="stock-count">${t("Likutis: ")}${stockText(x)}</div></div><a class="link" href="${safeUrl(x.url)}" aria-label="${offerLinkLabel(x)}" target="_blank" rel="noopener noreferrer">${t("Peržiūrėti pasiūlymą")}</a></div>`).join("")}${discogsAlbumLink(r)}<h3 style="margin-top:24px">${t("Kiti atlikėjo albumai")}</h3>${[...groups.values()].map(g=>`<button class="related-album" data-related="${safe(g[0].id)}">${albumCover(g[0])}<span><strong>${safe(g[0].album)}</strong><br><small>${t("Pasiūlymai: ")}${g.length}</small></span><strong style="color:#dfb875">${t("Nuo ")}${money(g[0])}</strong> ›</button>`).join("")||'<p>'+t("Kitų albumų nerasta.")+'</p>'}</div>`;
+document.getElementById("albumDetails").innerHTML=`<div class="album-head">${albumCover(r)}<div><small>${safe(r.artist)}</small><h2 id="albumDialogTitle">${safe(r.album)}</h2>${offers.length?'<div class="price">'+t("Nuo ")+money(offers[0])+'</div>':""}<small>${t("Pasiūlymai: ")}${offers.length}</small></div></div><div class="album-content"><h3>${t("Visi šio albumo pasiūlymai")}</h3><p class="album-note">${t("Skirtingi leidimai gali skirtis. Patikrink pardavėjo informaciją.")}</p>${offers.map(x=>`<div class="album-offer">${albumCover(x)}<div class="offer-description"><strong>${safe(t(x.seller||x.source))}</strong><p><small>${safe(t(x.type==="naudoti"?"Naudota plokštelė":"Nauja plokštelė"))} · ${safe(x.album)} ${safe(x.year||"")} ${safe(x.condition||"")} ${safe(x.sleeve_condition||"")}</small></p>${Number.isFinite(Date.parse(x.first_seen))?`<p><small>${t("Aptikta: ")}${safe(new Date(x.first_seen).toLocaleString(lang==="en"?"en-GB":"lt-LT"))}</small></p>`:""}</div><div><span class="price">${money(x)}</span><div class="stock-count">${t("Likutis: ")}${stockText(x)}</div></div><a class="link" href="${safeUrl(x.url)}" aria-label="${offerLinkLabel(x)}" target="_blank" rel="noopener noreferrer">${t(r.type==="anonsai"?"Išankstinis užsakymas":"Peržiūrėti pasiūlymą")}</a></div>`).join("")}${discogsAlbumLink(r)}<h3 style="margin-top:24px">${t("Kiti atlikėjo albumai")}</h3>${[...groups.values()].map(g=>`<button class="related-album" data-related="${safe(g[0].id)}">${albumCover(g[0])}<span><strong>${safe(g[0].album)}</strong><br><small>${t("Pasiūlymai: ")}${g.length}</small></span><strong style="color:#dfb875">${t("Nuo ")}${money(g[0])}</strong> ›</button>`).join("")||'<p>'+t("Kitų albumų nerasta.")+'</p>'}</div>`;
 if(!albumDialog.open)albumDialog.showModal();albumDialog.scrollTop=0;
 }
 Object.assign(translations,{"Likutis: ":"Stock: ","Pigiausio pasiūlymo likutis: ":"Lowest-price offer stock: "," vnt.":" units"});
@@ -512,7 +517,10 @@ const q=normalizeSearch(document.getElementById("search").value);
 const max=document.getElementById("maxprice").value;
 const sort=document.getElementById("sort").value;
 
-let items=records.filter(r=>{
+const announcements=category==="anonsai"&&!favoritesOnly;
+const today=catalogueToday();
+let items=(announcements?announcementRecords:records).filter(r=>{
+if(announcements&&r.release_date<=today)return false;
 if(favoritesOnly)return favorites.has(String(r.id)) && (!q || normalizeSearch((r.artist||"")+" "+(r.album||"")).includes(q));
 if(excludedShops.has(r.source||"Nežinoma"))return false;
 if(country!=="all" &&
@@ -530,7 +538,7 @@ return !q || (r.searchKey ??= normalizeSearch((r.artist||"")+" "+(r.album||"")))
 });
 
 const offerTotal=items.length;
-if(!favoritesOnly){
+if(!favoritesOnly&&!announcements){
 const eligible=new Map();
 for(const r of records){
 if(!r.offerKey||excludedShops.has(r.source||"Nežinoma"))continue;
@@ -547,12 +555,13 @@ if(sort==="cheap")return price(a)-price(b);
 if(sort==="expensive")return price(b)-price(a);
 if(sort==="artist")return String(a.artist)
 .localeCompare(String(b.artist),"lt");
+if(announcements)return a.release_date.localeCompare(b.release_date)||String(a.artist).localeCompare(String(b.artist),"lt");
 return String(b.first_seen||"")
 .localeCompare(String(a.first_seen||""));
 });
 
 document.getElementById("count").textContent=
-favoritesOnly?t("Rasta plokštelių: ")+items.length:(lang==="en"?"Albums found: ":"Rasta albumų: ")+items.length+" | "+(lang==="en"?"Offers: ":"Pasiūlymų: ")+offerTotal;
+announcements?t("Rasta anonsų: ")+items.length:favoritesOnly?t("Rasta plokštelių: ")+items.length:(lang==="en"?"Albums found: ":"Rasta albumų: ")+items.length+" | "+(lang==="en"?"Offers: ":"Pasiūlymų: ")+offerTotal;
 
 filteredItems=items;
 shown=0;
@@ -563,8 +572,8 @@ function appendPage(){
 const results=document.getElementById("results");
 const items=filteredItems.slice(shown,shown+PAGE_SIZE);
 results.insertAdjacentHTML("beforeend",items.map(r=>`
-<div class="record" tabindex="0" data-record-id="${safe(r.id)}" aria-label="${safe(r.artist+" – "+r.album)}">
-<button class="favorite-toggle ${favorites.has(String(r.id))?"saved":""}" data-id="${safe(r.id)}" aria-pressed="${favorites.has(String(r.id))}" aria-label="${t(favorites.has(String(r.id))?"Pašalinti iš įsimintų":"Įsiminti pasiūlymą")}">${favorites.has(String(r.id))?"♥":"♡"}</button>
+<div class="record" ${r.type==="anonsai"?"":`tabindex="0" data-record-id="${safe(r.id)}"`} aria-label="${safe(r.artist+" – "+r.album)}">
+${r.type==="anonsai"?"":`<button class="favorite-toggle ${favorites.has(String(r.id))?"saved":""}" data-id="${safe(r.id)}" aria-pressed="${favorites.has(String(r.id))}" aria-label="${t(favorites.has(String(r.id))?"Pašalinti iš įsimintų":"Įsiminti pasiūlymą")}">${favorites.has(String(r.id))?"♥":"♡"}</button>`}
 
 ${safeUrl(r.image)?`
 <img class="cover" loading="lazy" decoding="async" referrerpolicy="no-referrer"
@@ -583,7 +592,7 @@ alt="${t("Albumo viršelis")}">`:`<div class="cover cover-placeholder" role="img
 <span class="discount">${t(" Atpigo")}</span>`:""}
 
 <div class="price">${safe(r.price)}</div>
-${offerCount(r)?`<div class="offer-count">${t("Pasiūlymai: ")}${offerCount(r)}</div>${cheapestStock(r)}`:""}
+${r.type!=="anonsai"&&offerCount(r)?`<div class="offer-count">${t("Pasiūlymai: ")}${offerCount(r)}</div>${cheapestStock(r)}`:""}
 
 </div><div class="record-meta">${r.country_group==="lt"?
 `<span class="tag">${t("🇱🇹 Lietuviška")}</span>`:""}
@@ -591,6 +600,7 @@ ${offerCount(r)?`<div class="offer-count">${t("Pasiūlymai: ")}${offerCount(r)}<
 ${r.year?`<span class="tag">${safe(r.year)}${lang==="lt"?" m.":""}</span>`:""}
 
 <span class="tag">${safe(t(r.label||"Būklė nepatikslinta"))}</span>
+${r.type==="anonsai"?`<span class="tag fresh-tag">${t("Planuojamas išleidimas: ")}${safe(releaseLabel(r))}</span>`:""}
 
 ${r.condition?`
 <span class="tag">${t("Vinilas: ")}${safe(r.condition)}</span>`:""}
@@ -601,7 +611,7 @@ ${r.sleeve_condition?`
 ${r.record_label?`
 <p><small>${safe(r.record_label)}</small></p>`:""}
 
-${isRecent(r)?`<span class="tag fresh-tag" title="${t("Aptikta per paskutines 24 valandas")}">${t("NAUJA")}</span>`:""}
+${r.type!=="anonsai"&&isRecent(r)?`<span class="tag fresh-tag" title="${t("Aptikta per paskutines 24 valandas")}">${t("NAUJA")}</span>`:""}
 
 </div><div class="record-action">${safeUrl(r.url)?`
 <a class="link" href="${safeUrl(r.url)}" aria-label="${offerLinkLabel(r)}"
@@ -615,9 +625,9 @@ shown+=items.length;
 if(!filteredItems.length){
 const empty=document.createElement("div");
 empty.className="catalog-empty";
-empty.textContent=t("Plokštelių nerasta.");
+empty.textContent=t(category==="anonsai"&&!favoritesOnly?"Anonsų nerasta.":"Plokštelių nerasta.");
 const term=document.getElementById("search").value.trim();
-if(term && records.length && !favoritesOnly){
+if(term && records.length && !favoritesOnly && category!=="anonsai"){
 const button=document.createElement("button");
 button.type="button";
 button.className="discogs-search";
@@ -671,8 +681,8 @@ if(!response.ok)throw Error(name);
 return response.json();
 };
 // Start independent requests together. A failed auxiliary feed must not discard the catalog.
-const [main,foreign,history,ranking,status]=await Promise.allSettled(
-["records","foreign_records","stock_history","weekly_top","status"].map(readJson)
+const [main,foreign,history,ranking,status,announcements]=await Promise.allSettled(
+["records","foreign_records","stock_history","weekly_top","status","announcements"].map(readJson)
 );
 if(!Array.isArray(main.value))throw Error("Duomenys nepasiekiami");
 const mainRecords=main.value;
@@ -704,6 +714,8 @@ const w=ranking.value;
 const nextRanking=Array.isArray(w?.albums)&&w.albums.length&&w.albums.every(a=>Array.isArray(a)&&a.length===2&&a.every(v=>typeof v==="string"))&&Number.isFinite(Date.parse(w.updated_at))?w.albums:null;
 const prepared=await prepareCatalog(nextRecords,nextRanking);
 records=nextRecords;
+if(announcements.status==="fulfilled"&&Array.isArray(announcements.value?.records)){announcementRecords=announcements.value.records.filter(r=>r.type==="anonsai"&&/^\d{4}-\d{2}-\d{2}$/.test(r.release_date)&&r.release_date>catalogueToday()&&Number.isFinite(Date.parse(r.release_date))&&safeUrl(r.url));for(const r of announcementRecords)if(ltArtists.has(artistCountryKey(r.artist)))r.country_group="lt";}
+document.getElementById("announcementsTab").hidden=!announcementRecords.some(r=>r.release_date>catalogueToday());
 offerCounts=prepared.counts;
 weeklyAlbums=prepared.picks;
 weeklyRanking=nextRanking;
