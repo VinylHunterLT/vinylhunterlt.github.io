@@ -171,6 +171,7 @@ main.catalog-loading #count:empty{display:none}
 .discogs-search:hover,.discogs-search:focus-visible{background:#dfb875;color:#141414}
 .catalog-empty{grid-column:1/-1;text-align:center;padding:26px 8px;color:#ddd}
 @media(max-width:600px){.discogs-search{width:100%}}
+.publisher-note{margin:8px 0;color:#ddd;font-size:13px;line-height:1.55}.publisher-note a{color:#dfb875;text-decoration:underline}#publisherSelect{min-width:0;text-overflow:ellipsis}
 </style>
 <script>
 (function(){
@@ -244,6 +245,7 @@ document.addEventListener("DOMContentLoaded",init);
 <button onclick="setType('naudoti',this)" data-i18n="Naudotos">Naudotos</button>
 <button id="announcementsTab" hidden onclick="setType('anonsai',this)" data-i18n="Anonsai">Anonsai</button>
 <button onclick="setType('discount',this)" data-i18n="Atpigusios">Atpigusios</button>
+<button onclick="setType('publishers',this)" data-i18n="Leidėjai">Leidėjai</button>
 </nav><div class="viewbuttons"><button id="viewList" onclick="setView('list')" data-i18n="☰ Sąrašas">☰ Sąrašas</button><button id="viewGrid" onclick="setView('grid')" data-i18n="▦ Tinklelis">▦ Tinklelis</button></div></div>
 
 <main class="catalog-loading">
@@ -262,7 +264,8 @@ document.addEventListener("DOMContentLoaded",init);
 
 <details class="shops"><summary id="shopSummary" data-i18n="Parduotuvės: visos">Parduotuvės: visos</summary>
 <div class="shop-popup"><label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
-<div id="shopOptions"></div></div></details></div>
+<div id="shopOptions"></div></div></details><select id="publisherSelect" hidden aria-label="Pasirinkti leidėją" data-aria-label="Pasirinkti leidėją" onchange="render()"><option value="all" data-i18n="Visi leidėjai">Visi leidėjai</option><option value="Suru Records">Suru Records</option><option value="Pasidaryk Pats Records">Pasidaryk Pats Records</option><option value="Vinilo studija">Vinilo studija</option></select></div>
+<div id="publisherNote" hidden class="publisher-note"><span data-i18n="Leidėjų parduotuvių pasiūlymai. Ne visos plokštelės yra jų pačių leidiniai.">Leidėjų parduotuvių pasiūlymai. Ne visos plokštelės yra jų pačių leidiniai.</span> <a href="https://mamontovas.lt/parduotuve/?tipas=vinyl" target="_blank" rel="noopener noreferrer">Mono Stereo Įrašai</a> <span data-i18n="(katalogas dar nesusietas)">(katalogas dar nesusietas)</span></div>
 <div class="viewbar"><p id="count"></p><p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p></div>
 <section id="stockPanel" class="stock-panel" hidden></section><div class="catalog-layout" id="catalogLayout" aria-busy="true"><div class="catalog-content"><div id="results"></div>
 <button id="more" style="width:100%;margin:12px 0" hidden data-i18n="Rodyti daugiau">Rodyti daugiau</button></div><aside class="weekly-top" id="weeklyTop" hidden><h2 data-i18n="Savaitės TOP 3">Savaitės TOP 3</h2><p class="weekly-top-note" data-i18n="Redakcijos atranka">Redakcijos atranka</p><div class="top-items" id="topItems"></div></aside></div>
@@ -312,6 +315,9 @@ function releaseLabel(r){return new Intl.DateTimeFormat(lang==="en"?"en-GB":"lt-
 Object.assign(translations,{"Išankstinis užsakymas":"Pre-order","Planuojamas išleidimas: ":"Expected release: ","Anonsų nerasta.":"No announcements found.","Rasta anonsų: ":"Announcements found: "});
 let country="lt";
 let category="all";
+const publisherSources=new Set(["Suru Records","Pasidaryk Pats Records","Vinilo studija"]);
+function publisherOffer(r,selected){return r.type==="nauji"&&publisherSources.has(r.source)&&(selected==="all"||r.source===selected);}
+Object.assign(translations,{"Leidėjai":"Labels","Visi leidėjai":"All labels","Pasirinkti leidėją":"Choose a label","Leidėjų parduotuvių pasiūlymai. Ne visos plokštelės yra jų pačių leidiniai.":"Offers from label shops. Not every record is their own release.","(katalogas dar nesusietas)":"(catalogue not yet connected)"});
 let excludedShops=new Set();
 try{const saved=JSON.parse(localStorage.getItem("vhExcludedShops")||"[]");if(Array.isArray(saved))excludedShops=new Set(saved);}catch{}
 function normalizeSearch(value){
@@ -387,7 +393,8 @@ render();
 
 function setType(value,button){
 stockMode=false;
-if(value==="anonsai"&&category!==value){favoritesOnly=false;updateFavorites();clearSearch();country="all";activate(document.querySelector("button[onclick=\"setCountry('all',this)\"]"));}
+if((value==="anonsai"||value==="publishers")&&category!==value){favoritesOnly=false;updateFavorites();clearSearch();country="all";activate(document.querySelector("button[onclick=\"setCountry('all',this)\"]"));}
+if(value==="publishers"&&category!==value){document.getElementById("publisherSelect").value="all";document.getElementById("maxprice").value="";document.getElementById("sort").value="recent";}
 category=value;
 activate(button);
 render();
@@ -503,13 +510,19 @@ layout.hidden=stockMode;
 const live=weeklyRanking!==null;
 const picks=weeklyAlbums;
 const note=panel.querySelector(".weekly-top-note");note.dataset.i18n=live?"Pagal 7 dienų peržiūras":"Redakcijos atranka";note.textContent=t(note.dataset.i18n);
-panel.hidden=stockMode||favoritesOnly||!picks.length;
+panel.hidden=stockMode||favoritesOnly||category==="publishers"||!picks.length;
 layout.style.gridTemplateColumns=panel.hidden?"minmax(0,1fr)":"";
 document.getElementById("topItems").innerHTML=picks.map(r=>'<button type="button" class="top-card" data-top-id="'+safe(r.id)+'">'+albumCover(r)+'<strong>'+safe(r.artist)+'</strong><small>'+safe(r.album)+'</small><span class="top-price">'+safe(r.price)+'</span></button>').join("");
 }
 document.getElementById("topItems").addEventListener("click",e=>{const b=e.target.closest("[data-top-id]");if(!b)return;const r=records.find(x=>String(x.id)===b.dataset.topId);if(r){vhAlbumEvent("weekly_top_click",r);openAlbum(String(r.id));}});
 function render(){
 renderWeeklyTop();
+const publishers=category==="publishers"&&!favoritesOnly&&!stockMode;
+const publisherSelect=document.getElementById("publisherSelect");
+publisherSelect.hidden=!publishers;
+document.getElementById("publisherNote").hidden=!publishers;
+document.querySelector("details.shops").hidden=publishers;
+const selectedPublisher=publisherSelect.value;
 if(stockMode){renderStock();return;}
 document.getElementById("stockPanel").hidden=true;document.getElementById("results").hidden=false;document.getElementById("stockButton").classList.remove("active");
 const q=normalizeSearch(document.getElementById("search").value);
@@ -522,14 +535,14 @@ const today=catalogueToday();
 let items=(announcements?announcementRecords:records).filter(r=>{
 if(announcements&&r.release_date<=today)return false;
 if(favoritesOnly)return favorites.has(String(r.id)) && (!q || normalizeSearch((r.artist||"")+" "+(r.album||"")).includes(q));
-if(excludedShops.has(r.source||"Nežinoma"))return false;
+if(publishers?!publisherOffer(r,selectedPublisher):excludedShops.has(r.source||"Nežinoma"))return false;
 if(country!=="all" &&
 r.country_group!==country)return false;
 
 if(category==="recent" && !isRecent(r))return false;
 if(category==="discount" && !isDiscount(r))return false;
 
-if(!["all","recent","discount"].includes(category)
+if(!["all","recent","discount","publishers"].includes(category)
 &&r.type!==category)return false;
 
 if(max!=="" && !(price(r)<=Number(max)))return false;
@@ -541,9 +554,9 @@ const offerTotal=items.length;
 if(!favoritesOnly&&!announcements){
 const eligible=new Map();
 for(const r of records){
-if(!r.offerKey||excludedShops.has(r.source||"Nežinoma"))continue;
+if(!r.offerKey||(publishers?!publisherOffer(r,selectedPublisher):excludedShops.has(r.source||"Nežinoma")))continue;
 if(country!=="all"&&r.country_group!==country)continue;
-if(!["all","recent","discount"].includes(category)&&r.type!==category)continue;
+if(!["all","recent","discount","publishers"].includes(category)&&r.type!==category)continue;
 const k=r.offerKey;
 if(!eligible.has(k)||price(r)<price(eligible.get(k)))eligible.set(k,r);
 }
@@ -627,7 +640,7 @@ const empty=document.createElement("div");
 empty.className="catalog-empty";
 empty.textContent=t(category==="anonsai"&&!favoritesOnly?"Anonsų nerasta.":"Plokštelių nerasta.");
 const term=document.getElementById("search").value.trim();
-if(term && records.length && !favoritesOnly && category!=="anonsai"){
+if(term && records.length && !favoritesOnly && !["anonsai","publishers"].includes(category)){
 const button=document.createElement("button");
 button.type="button";
 button.className="discogs-search";
