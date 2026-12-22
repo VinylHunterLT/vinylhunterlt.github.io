@@ -14,7 +14,7 @@
     "kind": "album"
   },
   "/albumai/2-donatai-2-donatai-white-ec2e87c6833d/": {
-    "active": true,
+    "active": false,
     "album": "2 DONATAI (WHITE VINYL) 1LP",
     "artist": "2 DONATAI",
     "artist_path": "/atlikejai/2-donatai-cfd7efa57f29/",
@@ -1942,8 +1942,8 @@
   },
   "/albumai/delfinai-svajones-b9d3517f4dac/": {
     "active": true,
-    "album": "Svajonės",
-    "artist": "Delfinai",
+    "album": "SVAJONĖS",
+    "artist": "DELFINAI",
     "artist_path": "/atlikejai/delfinai-cfed26b5ae48/",
     "kind": "album"
   },
@@ -1997,7 +1997,7 @@
     "kind": "album"
   },
   "/albumai/despotin-fam-greicio-pilkas-marmuras-ba07b8b32c88/": {
-    "active": true,
+    "active": false,
     "album": "GREIČIO (PILKAS MARMURAS) 1LP",
     "artist": "DESPOTIN FAM",
     "artist_path": "/atlikejai/despotin-fam-9be943ed4aff/",
@@ -2193,7 +2193,7 @@
     "kind": "album"
   },
   "/albumai/dzordana-butkute-dzordana-54c3244f1976/": {
-    "active": true,
+    "active": false,
     "album": "DŽORDANA",
     "artist": "DŽORDANA BUTKUTĖ",
     "artist_path": "/atlikejai/dzordana-butkute-16c6347dfe66/",
@@ -2648,7 +2648,7 @@
     "kind": "album"
   },
   "/albumai/g-g-sindikatas-99-grey-3a18246d47b8/": {
-    "active": true,
+    "active": false,
     "album": "99 (Grey Vinyl) (LP)",
     "artist": "G&G Sindikatas",
     "artist_path": "/atlikejai/g-g-sindikatas-a5b30aa7231c/",
@@ -3764,7 +3764,7 @@
     "kind": "album"
   },
   "/albumai/jurga-tik-as-ir-tu-juodas-c5a622610640/": {
-    "active": true,
+    "active": false,
     "album": "TIK AŠ IR TU - JUODAS VINILAS 1LP",
     "artist": "JURGA",
     "artist_path": "/atlikejai/jurga-33443237d271/",
@@ -3982,7 +3982,7 @@
   },
   "/albumai/kastetas-kruvino-pusplycio-paslaptis-9458fc84e90e/": {
     "active": true,
-    "album": "LP “Kruvino pusplyčio paslaptis“",
+    "album": "LP „Kruvino pusplyčio paslaptis“",
     "artist": "Kastetas",
     "artist_path": "/atlikejai/kastetas-ed2fa97b77c2/",
     "kind": "album"
@@ -5991,8 +5991,8 @@
   },
   "/albumai/pikaso-nebyliu-namai-e8c1b2d9d9eb/": {
     "active": true,
-    "album": "NEBYLIŲ NAMAI",
-    "artist": "PIKASO",
+    "album": "Nebylių Namai LP",
+    "artist": "Pikaso",
     "artist_path": "/atlikejai/pikaso-b50a499ba7f3/",
     "kind": "album"
   },
@@ -6123,7 +6123,7 @@
     "kind": "album"
   },
   "/albumai/povilioniene-veronika-su-petru-vysniausku-duetai-9ebf77927f23/": {
-    "active": true,
+    "active": false,
     "album": "SU PETRU VYŠNIAUSKU / DUETAI 1LP",
     "artist": "POVILIONIENĖ VERONIKA",
     "artist_path": "/atlikejai/povilioniene-veronika-138b6b934d9b/",
@@ -6872,7 +6872,7 @@
     "kind": "album"
   },
   "/albumai/siela-haliucinacijos-63c57dfa76e7/": {
-    "active": true,
+    "active": false,
     "album": "HALIUCINACIJOS 1LP",
     "artist": "SIELA",
     "artist_path": "/atlikejai/siela-1e819c810a5b/",
@@ -7068,7 +7068,7 @@
     "kind": "album"
   },
   "/albumai/solo-ansamblis-scenos-coloured-480e8f1ad42e/": {
-    "active": true,
+    "active": false,
     "album": "Scenos 2LP – Coloured",
     "artist": "Solo Ansamblis",
     "artist_path": "/atlikejai/solo-ansamblis-d8b2ec1c9c08/",
@@ -9217,7 +9217,7 @@
   },
   "/atlikejai/delfinai-cfed26b5ae48/": {
     "active": true,
-    "artist": "Delfinai",
+    "artist": "DELFINAI",
     "kind": "artist"
   },
   "/atlikejai/deserted-island-7a385388aa26/": {
@@ -9317,7 +9317,7 @@
   },
   "/atlikejai/dzordana-butkute-16c6347dfe66/": {
     "active": true,
-    "artist": "DŽORDANA BUTKUTĖ",
+    "artist": "Džordana Butkutė",
     "kind": "artist"
   },
   "/atlikejai/edita-gumauskaite-marius-narbutis-7182dd3b73fb/": {
@@ -10937,7 +10937,7 @@
   },
   "/atlikejai/pikaso-b50a499ba7f3/": {
     "active": true,
-    "artist": "PIKASO",
+    "artist": "Pikaso",
     "kind": "artist"
   },
   "/atlikejai/pindrops-a2df860ee025/": {
@@ -10996,7 +10996,7 @@
     "kind": "artist"
   },
   "/atlikejai/povilioniene-veronika-138b6b934d9b/": {
-    "active": true,
+    "active": false,
     "artist": "POVILIONIENĖ VERONIKA",
     "kind": "artist"
   },
@@ -11372,7 +11372,7 @@
   },
   "/atlikejai/siela-1e819c810a5b/": {
     "active": true,
-    "artist": "SIELA",
+    "artist": "Siela",
     "kind": "artist"
   },
   "/atlikejai/siela-4strings-d52be9e33ade/": {
