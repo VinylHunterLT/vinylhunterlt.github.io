@@ -2078,6 +2078,13 @@
     "artist_path": "/atlikejai/g-g-sindikatas-a5b30aa7231c/",
     "kind": "album"
   },
+  "/albumai/g-g-sindikatas-unplugged-689f191d57b6/": {
+    "active": true,
+    "album": "UNPLUGGED 3LP",
+    "artist": "G&G SINDIKATAS",
+    "artist_path": "/atlikejai/g-g-sindikatas-a5b30aa7231c/",
+    "kind": "album"
+  },
   "/albumai/g-g-sindikatas-unplugged-box-9685693a07e2/": {
     "active": true,
     "album": "Unplugged 3LP Box",
@@ -6028,8 +6035,8 @@
   },
   "/albumai/solo-ansamblis-scenos-9da86c99d9b3/": {
     "active": true,
-    "album": "Scenos 2LP",
-    "artist": "Solo Ansamblis",
+    "album": "SCENOS 2LP",
+    "artist": "SOLO ANSAMBLIS",
     "artist_path": "/atlikejai/solo-ansamblis-d8b2ec1c9c08/",
     "kind": "album"
   },
