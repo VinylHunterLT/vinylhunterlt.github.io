@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-22T23:37:44.370827+00:00",
-  "last_attempt": "2026-12-22T22:47:43.124749+00:00",
-  "total_records": 2132,
-  "new_records": 1,
+  "last_check": "2026-12-23T23:42:48.671462+00:00",
+  "last_attempt": "2026-12-23T22:52:45.989283+00:00",
+  "total_records": 2146,
+  "new_records": 12,
   "discounted_records": 0,
   "records": [
     {
@@ -3856,28 +3856,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:2397",
-      "artist": "Depeche Mode",
-      "album": "The Best Of Volume 1 (Reissue Repress) (3LP)",
-      "price": "53.55 €",
-      "price_value": 53.55,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2019",
-      "record_label": "Mute – mutel15, Sony Music – 88985451301",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/depeche-mode-the-best-of-volume-1-reissue-repress-3lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/11/depeche-mode-the-best-of-volume-1-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:2478",
       "artist": "Fancy",
       "album": "Masquerade (Les Marionnettes) (LP) vinilinės plokštelės – vinilai",
@@ -4729,28 +4707,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/richard-marx-stories-to-tell-greatest-hits-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2022/09/richard-marx-stories-to-tell-greatest-hits-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:3171",
-      "artist": "Peter Schilling",
-      "album": "Fehler Im System (Limited Edition Green Vinyl) (LP)",
-      "price": "32.30 €",
-      "price_value": 32.3,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2021",
-      "record_label": "WEA – 24. 0026-1",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/peter-schilling-fehler-im-system-limited-edition-green-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/07/peter-schilling-fehler-im-system-green-1.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -9312,28 +9268,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:13099",
-      "artist": "The Cure",
-      "album": "Entreat Plus (Reissue Remastered Repress) (2LP)",
-      "price": "34.85 €",
-      "price_value": 34.85,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2016",
-      "record_label": "Polydor / Fiction Records / Universal Music Catalogue – 00602547875822",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/the-cure-entreat-plus-reissue-remastered-repress-2lp-vinilines-ploksteles-vinilai/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2023/06/the-cure-entreat-plus-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:13119",
       "artist": "Sparks",
       "album": "The Girl Is Crying In Her Latte (Black Vinyl) (LP) vinilinės plokštelės – vinilai",
@@ -10691,28 +10625,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/dragonforce-extreme-power-metal-2lp-vinilines-ploksteles-vinilai/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2023/09/dragonforce-extreme-power-metal-1-viniline-plokstele.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:16140",
-      "artist": "Uriah Heep",
-      "album": "Demons And Wizards (The Art Of The Album Edition) (Reissue Remastered) (LP)",
-      "price": "28.90 €",
-      "price_value": 28.9,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2018",
-      "record_label": "BMG / Sanctuary – BMGAA08LP",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/uriah-heep-demons-and-wizards-the-art-of-the-album-edition-reissue-remastered-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2023/09/uriah-heep-demons-and-wizards-deluxe-1-viniline-plokstele.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -20356,28 +20268,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:28545",
-      "artist": "Enigma",
-      "album": "Love Sensuality Devotion: The Remix Collection (Collector’s Edition Etched Red Vinyl) (2LP)",
-      "price": "51.00 €",
-      "price_value": 51.0,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2025",
-      "record_label": "Maschina – MASHLP-323R",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/enigma-love-sensuality-devotion-the-remix-collection-collectors-edition-etched-red-vinyl-2lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/02/enigma-love-sensuality-devotion-the-remix-collection-red-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:28550",
       "artist": "Heavy Cruiser",
       "album": "Heavy Cruiser (Reissue Green Vinyl) (LP)",
@@ -29369,28 +29259,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/frank-sinatra-sings-for-only-the-lonely-natural-marble-vinyl-jazz-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2025/08/frank-sinatra-sings-for-only-the-lonely-marble-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:33530",
-      "artist": "Marvin Gaye",
-      "album": "The Best Of – Live! (LP)",
-      "price": "18.70 €",
-      "price_value": 18.7,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2019",
-      "record_label": "Bellevue Publishing – 02147-VB",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/marvin-gaye-the-best-of-live-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/08/marvin-gaye-the-best-of-live-1.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -46908,6 +46776,446 @@
       ],
       "first_seen": "2026-12-22T22:47:43.124749+00:00",
       "previous_price": null
+    },
+    {
+      "id": "LPManija:402",
+      "artist": "AC/DC",
+      "album": "Back In Black (Reissue Remastered) (LP)",
+      "price": "29.75 €",
+      "price_value": 29.75,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "",
+      "record_label": "Columbia / Albert Productions / Sony Music – 5107651",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/ac-dc-back-in-black-2009-reissue-remastered-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2023/01/ac-dc-back-in-black-1-viniline-plokstele.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-12T12:59:50.579085+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:620",
+      "artist": "Def Leppard",
+      "album": "On Through The Night (Remastered) (LP)",
+      "price": "30.60 €",
+      "price_value": 30.6,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2020",
+      "record_label": "UMC – 0800722",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/def-leppard-on-through-the-night-2019-remastered-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/08/def-leppard-on-through-the-night-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:871",
+      "artist": "Def Leppard",
+      "album": "Hysteria (Reissue Remastered) (2LP)",
+      "price": "43.35 €",
+      "price_value": 43.35,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2017",
+      "record_label": "UMC / Bludgeon Riffola – 5756092",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/def-leppard-hysteria-double-lp-for-the-first-time/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/08/def-leppard-hysteria-1-viniline-plokstele.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:879",
+      "artist": "Electric Light Orchestra",
+      "album": "All Over The World: The Very Best Of (Reissue) (2LP)",
+      "price": "35.70 €",
+      "price_value": 35.7,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2016",
+      "record_label": "Epic / Legacy / Sony Music – 88985312351",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/electric-light-orchestra-all-over-the-world-the-very-best-of-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/09/elo-all-over-the-world-the-very-best-of-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-12T12:59:50.579085+00:00",
+      "previous_price": "34.00 €"
+    },
+    {
+      "id": "LPManija:5582",
+      "artist": "Moby",
+      "album": "Play (Limited Edition Reissue) (2LP)",
+      "price": "39.10 €",
+      "price_value": 39.1,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "",
+      "record_label": "Mute / BMG – Stumm172",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/moby-play-limited-edition-reissue-2lp-vinilines-ploksteles-vinilai/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/10/moby-play-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:6413",
+      "artist": "Def Leppard",
+      "album": "Songs From The Sparkle Lounge (Reissue) (LP) vinilinės plokštelės – vinilai",
+      "price": "30.60 €",
+      "price_value": 30.6,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2021",
+      "record_label": "Bludgeon Riffola / Mercury – 0818006, UMC – 0602508180064",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/def-leppard-songs-from-the-sparkle-lounge-reissue-lp-vinilines-ploksteles-vinilai/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/12/def-leppard-songs-from-the-sparkle-lounge-1-viniline-plokstele.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:21888",
+      "artist": "DJ BoBo",
+      "album": "Dance With Me (Limited Edition Purple Vinyl) (LP) vinilinės plokštelės – vinilai",
+      "price": "34.85 €",
+      "price_value": 34.85,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2023",
+      "record_label": "Fresh Music – FM 165007",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/dj-bobo-dance-with-me-limited-edition-purple-vinyl-lp-vinilines-ploksteles-vinilai/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2024/04/dj-bobo-dance-with-me-purple-1-viniline-plokstele.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:34435",
+      "artist": "Pink Floyd",
+      "album": "Animals (Reissue Remastered) (LP)",
+      "price": "34.00 €",
+      "price_value": 34.0,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2025",
+      "record_label": "Columbia / Sony Music – 88875184271",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/pink-floyd-animals-reissue-remastered-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/10/pink-floyd-2025-animals-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:36781",
+      "artist": "Pink Floyd",
+      "album": "The Endless River (Reissue) (2LP)",
+      "price": "51.00 €",
+      "price_value": 51.0,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2014",
+      "record_label": "Columbia / Sony Music – 88875007881",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/pink-floyd-the-endless-river-reissue-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/02/pink-floyd-the-endless-river-sony-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:37691",
+      "artist": "Chris Norman",
+      "album": "Lifelines (Limited Edition Marbled Vinyl) (2LP)",
+      "price": "44.20 €",
+      "price_value": 44.2,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Stars by Edel – 0221201SBE",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/chris-norman-lifelines-limited-edition-marbled-vinyl-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/03/chris-norman-lifelines-marbled-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:39075",
+      "artist": "Raye",
+      "album": "This Music May Contain Hope. (Marigold Yellow Vinyl) (2LP)",
+      "price": "39.10 €",
+      "price_value": 39.1,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Human Re Sources – TMMCHLP01",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/raye-this-music-may-contain-hope-marigold-yellow-vinyl-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/06/raye-this-music-may-contain-hope-marigold-yellow-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-12T12:59:50.579085+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:39640",
+      "artist": "Peter Gabriel",
+      "album": "In The Big Room (2LP)",
+      "price": "40.80 €",
+      "price_value": 40.8,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Real World Records – PGLP22, 884108017258",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/peter-gabriel-in-the-big-room-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/07/peter-gabriel-in-the-big-room-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:41380",
+      "artist": "Rush",
+      "album": "The Spirit Of Radio: Greatest Hits 1974-1987 (2LP)",
+      "price": "42.50 €",
+      "price_value": 42.5,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Mercury / Anthem / UMG – 00881061198970",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/rush-the-spirit-of-radio-greatest-hits-1974-1987-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/10/rush-the-spirit-of-radio-greatest-hits-1974-1987-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-12T12:59:50.579085+00:00",
+      "previous_price": "40.80 €"
+    },
+    {
+      "id": "LPManija:42558",
+      "artist": "Roxette",
+      "album": "Look Sharp! (Reissue 40th Anniversary Limited Edition Gold Vinyl) (LP)",
+      "price": "31.45 €",
+      "price_value": 31.45,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Parlophone / Warner Music Sweden – 0827568019134",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/roxette-look-sharp-reissue-40th-anniversary-limited-edition-gold-vinyl-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/roxette-look-sharp-gold-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-12T12:59:50.579085+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42799",
+      "artist": "Tesla",
+      "album": "Homage (2LP)",
+      "price": "40.80 €",
+      "price_value": 40.8,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Frontiers Records – FR LP 1568",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/tesla-homage-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/tesla-homage-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42804",
+      "artist": "VA",
+      "album": "Buddha-Bar: Summer Sessions Ibiza (Pink / Purple Vinyl) (2LP)",
+      "price": "42.50 €",
+      "price_value": 42.5,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "George V Records / Wagram Music – 3506606",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/va-buddha-bar-summer-sessions-ibiza-pink-purple-vinyl-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/va-buddha-bar-summer-sessions-ibiza-colored-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:4740",
+      "artist": "Кино",
+      "album": "Черный альбом (Reissue Remastered) (LP)",
+      "price": "47.60 €",
+      "price_value": 47.6,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2021",
+      "record_label": "Maschina Records – MKK901LP",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/kino-chernyj-albom-reissue-remastered-lp-vinilines-ploksteles-vinilai/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/09/kino-kino-1-viniline-plokstele.webp",
+      "lpmanija_categories": [
+        "31"
+      ],
+      "first_seen": "2026-12-12T12:59:50.579085+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:5928",
+      "artist": "Кино",
+      "album": "Группа крови (Reissue Remastered Limited Edition) (LP)",
+      "price": "47.60 €",
+      "price_value": 47.6,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2019",
+      "record_label": "Maschina Records – MKK881LP",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/kino-gruppa-krovi-limited-edition-reissue-remastered-lp-vinilines-ploksteles-vinilai/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/11/kino-gruppa-krovi-1-viniline-plokstele.webp",
+      "lpmanija_categories": [
+        "31"
+      ],
+      "first_seen": "2026-12-12T12:59:50.579085+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:15126",
+      "artist": "Кино",
+      "album": "Кинохроники 2021/1982 (Remastered Limited Edition) (2LP)",
+      "price": "61.20 €",
+      "price_value": 61.2,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2022",
+      "record_label": "Maschina Records – MASHLP-099",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/kino-kinochroniki-2021-1982-remastered-limited-edition-black-vinyl-2lp-vinilines-ploksteles-vinilai/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2023/08/kino-kinochroniki-2021-1982-1-viniline-plokstele.webp",
+      "lpmanija_categories": [
+        "31"
+      ],
+      "first_seen": "2026-12-12T12:59:50.579085+00:00",
+      "previous_price": "59.50 €"
+    },
+    {
+      "id": "LPManija:19638",
+      "artist": "Кино",
+      "album": "Звезда по имени Солнце (Reissue Remastered) (LP)",
+      "price": "47.60 €",
+      "price_value": 47.6,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2019",
+      "record_label": "Maschina Records – MKK891LP",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/kino-zvezda-po-imeni-solnce-reissue-remastered-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2024/01/kino-zvezda-po-imeni-solnce-rem-1-viniline-plokstele.webp",
+      "lpmanija_categories": [
+        "31"
+      ],
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
     }
   ],
   "history": {
@@ -47219,9 +47527,15 @@
     },
     "LPManija:879": {
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "price": "34.00 €",
-      "previous_price": null,
-      "price_changes": []
+      "price": "35.70 €",
+      "previous_price": "34.00 €",
+      "price_changes": [
+        {
+          "date": "2026-12-23T22:52:45.989283+00:00",
+          "old_price": "34.00 €",
+          "new_price": "35.70 €"
+        }
+      ]
     },
     "LPManija:885": {
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
@@ -59027,9 +59341,15 @@
     },
     "LPManija:41380": {
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "price": "40.80 €",
-      "previous_price": null,
-      "price_changes": []
+      "price": "42.50 €",
+      "previous_price": "40.80 €",
+      "price_changes": [
+        {
+          "date": "2026-12-23T22:52:45.989283+00:00",
+          "old_price": "40.80 €",
+          "new_price": "42.50 €"
+        }
+      ]
     },
     "LPManija:41399": {
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
@@ -59675,9 +59995,15 @@
     },
     "LPManija:15126": {
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "price": "59.50 €",
-      "previous_price": null,
-      "price_changes": []
+      "price": "61.20 €",
+      "previous_price": "59.50 €",
+      "price_changes": [
+        {
+          "date": "2026-12-23T22:52:45.989283+00:00",
+          "old_price": "59.50 €",
+          "new_price": "61.20 €"
+        }
+      ]
     },
     "LPManija:19085": {
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
@@ -59990,22 +60316,94 @@
       "price": "35.70 €",
       "previous_price": null,
       "price_changes": []
+    },
+    "LPManija:620": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "30.60 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:871": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "43.35 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:5582": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "39.10 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:6413": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "30.60 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:21888": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "34.85 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:34435": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "34.00 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:36781": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "51.00 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:37691": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "44.20 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:39640": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "40.80 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42799": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "40.80 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42804": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "42.50 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:19638": {
+      "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "price": "47.60 €",
+      "previous_price": null,
+      "price_changes": []
     }
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-22T22:47:43.153051+00:00",
-      "last_success": "2026-12-22T23:33:39.673038+00:00",
-      "count": 2101,
+      "last_attempt": "2026-12-23T22:52:46.031706+00:00",
+      "last_success": "2026-12-23T23:38:43.583472+00:00",
+      "count": 2111,
       "failures": 0,
-      "day": "2026-12-23"
+      "day": "2026-12-24"
     },
     "31": {
-      "last_attempt": "2026-12-22T23:33:39.673063+00:00",
-      "last_success": "2026-12-22T23:37:44.368929+00:00",
-      "count": 31,
+      "last_attempt": "2026-12-23T23:38:43.583508+00:00",
+      "last_success": "2026-12-23T23:42:48.668740+00:00",
+      "count": 35,
       "failures": 0,
-      "day": "2026-12-23"
+      "day": "2026-12-24"
     }
   },
   "errors": []
