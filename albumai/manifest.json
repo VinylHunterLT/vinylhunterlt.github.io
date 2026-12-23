@@ -5542,7 +5542,7 @@
     "kind": "album"
   },
   "/albumai/mykolaitis-saulius-mykolaitis-935accc98ff3/": {
-    "active": true,
+    "active": false,
     "album": "MYKOLAITIS LP",
     "artist": "MYKOLAITIS SAULIUS",
     "artist_path": "/atlikejai/mykolaitis-saulius-f6571b876c4d/",
@@ -5801,7 +5801,7 @@
     "kind": "album"
   },
   "/albumai/orlova-alina-nakties-atvirukai-59452a0162e9/": {
-    "active": true,
+    "active": false,
     "album": "NAKTIES ATVIRUKAI LP",
     "artist": "ORLOVA ALINA",
     "artist_path": "/atlikejai/orlova-alina-b1db8a21ad47/",
@@ -6319,7 +6319,7 @@
     "kind": "album"
   },
   "/albumai/rinkinys-lrt-opus-pilnatis-e10c5ed9cad7/": {
-    "active": true,
+    "active": false,
     "album": "LRT OPUS PILNATIS 2LP",
     "artist": "RINKINYS",
     "artist_path": "/atlikejai/rinkinys-bc0c15dfa486/",
@@ -10716,7 +10716,7 @@
     "kind": "artist"
   },
   "/atlikejai/mykolaitis-saulius-f6571b876c4d/": {
-    "active": true,
+    "active": false,
     "artist": "MYKOLAITIS SAULIUS",
     "kind": "artist"
   },
