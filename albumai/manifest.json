@@ -7789,7 +7789,7 @@
     "kind": "album"
   },
   "/albumai/vairas-auksine-kolekcija-ac9547d977d2/": {
-    "active": true,
+    "active": false,
     "album": "Auksinė Kolekcija",
     "artist": "Vairas",
     "artist_path": "/atlikejai/vairas-d4c4811f7e94/",
