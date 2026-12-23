@@ -1865,8 +1865,8 @@
   },
   "/albumai/de-phazz-belooped-c1ef0575012e/": {
     "active": true,
-    "album": "Belooped",
-    "artist": "De-Phazz",
+    "album": "„Belooped“",
+    "artist": "De Phazz",
     "artist_path": "/atlikejai/de-phazz-2c875608de22/",
     "kind": "album"
   },
@@ -7068,7 +7068,7 @@
     "kind": "album"
   },
   "/albumai/solo-ansamblis-scenos-coloured-480e8f1ad42e/": {
-    "active": false,
+    "active": true,
     "album": "Scenos 2LP – Coloured",
     "artist": "Solo Ansamblis",
     "artist_path": "/atlikejai/solo-ansamblis-d8b2ec1c9c08/",
