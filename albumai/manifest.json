@@ -174,6 +174,13 @@
     "artist_path": "/atlikejai/akli-303f9dba7dcb/",
     "kind": "album"
   },
+  "/albumai/alan-alexander-milne-pukuotuko-pasaulis-coloured-bfa0f1484ddd/": {
+    "active": true,
+    "album": "Pukuotuko Pasaulis – coloured",
+    "artist": "Alan Alexander Milne",
+    "artist_path": "/atlikejai/alan-alexander-milne-66c3b77bac81/",
+    "kind": "album"
+  },
   "/albumai/albinas-zukauskas-vytautas-kybartas-atabradai-poezija-60b49bb8ba34/": {
     "active": true,
     "album": "Vytautas Kybartas – Atabradai LP (Poezija)",
@@ -8673,6 +8680,11 @@
   "/atlikejai/akli-303f9dba7dcb/": {
     "active": true,
     "artist": "Akli",
+    "kind": "artist"
+  },
+  "/atlikejai/alan-alexander-milne-66c3b77bac81/": {
+    "active": true,
+    "artist": "Alan Alexander Milne",
     "kind": "artist"
   },
   "/atlikejai/albinas-zukauskas-ab2798709ca0/": {
