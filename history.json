@@ -89780,7 +89780,7 @@
   },
   "iMuzika:101991": {
     "first_seen": "2026-12-13T09:18:33.051399+00:00",
-    "price": "28.00 €",
+    "price": "25.60 €",
     "country_group": "foreign"
   },
   "iMuzika:101990": {
@@ -94320,7 +94320,7 @@
   },
   "iMuzika:9388": {
     "first_seen": "2026-12-13T09:18:33.051399+00:00",
-    "price": "29.60 €",
+    "price": "28.80 €",
     "country_group": "foreign"
   },
   "iMuzika:99410": {
@@ -94380,7 +94380,7 @@
   },
   "iMuzika:65746": {
     "first_seen": "2026-12-13T09:18:33.051399+00:00",
-    "price": "28.00 €",
+    "price": "26.40 €",
     "country_group": "foreign"
   },
   "iMuzika:54685": {
@@ -102581,7 +102581,7 @@
   },
   "iMuzika:62148": {
     "first_seen": "2026-12-13T09:18:33.051399+00:00",
-    "price": "28.80 €",
+    "price": "26.40 €",
     "country_group": "foreign"
   },
   "iMuzika:61210": {
@@ -120523,7 +120523,7 @@
   },
   "Muzika1.lt:3257": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "32.99 €",
+    "price": "55.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:966": {
@@ -120633,7 +120633,7 @@
   },
   "Muzika1.lt:3048": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "23.99 €",
+    "price": "22.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:3054": {
@@ -120643,7 +120643,7 @@
   },
   "Muzika1.lt:3362": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "23.99 €",
+    "price": "24.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:675": {
@@ -122048,7 +122048,7 @@
   },
   "Muzika1.lt:568": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "23.99 €",
+    "price": "24.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:3770": {
@@ -122058,7 +122058,7 @@
   },
   "Muzika1.lt:1248": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "31.49 €",
+    "price": "37.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:1293": {
@@ -129878,7 +129878,7 @@
   },
   "Muzika1.lt:10880": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "43.99 €",
+    "price": "48.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:10887": {
@@ -130768,7 +130768,7 @@
   },
   "Muzika1.lt:4304": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "28.99 €",
+    "price": "27.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:4308": {
@@ -131348,7 +131348,7 @@
   },
   "Muzika1.lt:4163": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "42.49 €",
+    "price": "45.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:3350": {
@@ -131588,7 +131588,7 @@
   },
   "Muzika1.lt:2855": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "26.99 €",
+    "price": "28.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:4152": {
@@ -131648,7 +131648,7 @@
   },
   "Muzika1.lt:1137": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "36.99 €",
+    "price": "37.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:1235": {
@@ -158575,5 +158575,45 @@
     "first_seen": "2026-12-23T22:01:23.840875+00:00",
     "price": "33.49 €",
     "country_group": "foreign"
+  },
+  "iMuzika:98577": {
+    "first_seen": "2026-12-24T22:01:17.303280+00:00",
+    "price": "107.00 €",
+    "country_group": "foreign"
+  },
+  "iMuzika:98573": {
+    "first_seen": "2026-12-24T22:01:17.303280+00:00",
+    "price": "68.00 €",
+    "country_group": "foreign"
+  },
+  "iMuzika:98360": {
+    "first_seen": "2026-12-24T22:01:17.303280+00:00",
+    "price": "67.00 €",
+    "country_group": "foreign"
+  },
+  "Vinilo studija:14650": {
+    "first_seen": "2026-12-24T22:01:17.303280+00:00",
+    "price": "29.00 €",
+    "country_group": "foreign"
+  },
+  "Vinilo studija:16774": {
+    "first_seen": "2026-12-24T22:01:17.303280+00:00",
+    "price": "55.00 €",
+    "country_group": "foreign"
+  },
+  "Vinilo studija:32184": {
+    "first_seen": "2026-12-24T22:01:17.303280+00:00",
+    "price": "39.00 €",
+    "country_group": "foreign"
+  },
+  "Vinilo studija:34829": {
+    "first_seen": "2026-12-24T22:01:17.303280+00:00",
+    "price": "60.00 €",
+    "country_group": "foreign"
+  },
+  "Vinilo studija:38614": {
+    "first_seen": "2026-12-24T22:01:17.303280+00:00",
+    "price": "50.00 €",
+    "country_group": "lt"
   }
 }
