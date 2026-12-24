@@ -6487,7 +6487,7 @@
     "kind": "album"
   },
   "/albumai/rondo-lietuvai-23a2227d8a09/": {
-    "active": true,
+    "active": false,
     "album": "Lietuvai",
     "artist": "Rondo",
     "artist_path": "/atlikejai/rondo-8512dc04f04c/",
