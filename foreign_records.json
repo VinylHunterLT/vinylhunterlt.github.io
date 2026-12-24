@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-23T23:42:48.671462+00:00",
-  "last_attempt": "2026-12-23T22:52:45.989283+00:00",
-  "total_records": 2146,
-  "new_records": 12,
+  "last_check": "2026-12-24T23:40:19.863057+00:00",
+  "last_attempt": "2026-12-24T22:50:15.413264+00:00",
+  "total_records": 2148,
+  "new_records": 5,
   "discounted_records": 0,
   "records": [
     {
@@ -45106,28 +45106,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:42172",
-      "artist": "Rod Stewart",
-      "album": "Greatest Hits Vol. 2 (Limited Edition Aqua Vinyl) (LP)",
-      "price": "32.30 €",
-      "price_value": 32.3,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "Warner Records / Rhino Records – RCV1 7271747, 603497820054",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/rod-stewart-greatest-hits-vol-2-limited-edition-aqua-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/11/rod-stewart-greatest-hits-vol-2-aqua-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:42178",
       "artist": "ZZ Top",
       "album": "Greatest Hits (Reissue Limited Indie Edition Translucent Yellow / Blue Vinyl) (2LP)",
@@ -45693,28 +45671,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/guns-n-roses-better-the-devil-ii-unofficial-limited-edition-light-blue-marble-vinyl-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/guns-n-roses-better-the-devil-volume-2-light-blue-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:42553",
-      "artist": "Jean-Michel Jarre",
-      "album": "Oxygene (Reissue Remastered 50th Anniversary Limited Edition Turquoise Eco Vinyl) (LP)",
-      "price": "38.25 €",
-      "price_value": 38.25,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "Disques Dreyfus / BMG – 964277211",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/jean-michel-jarre-oxygene-reissue-remastered-50th-anniversary-limited-edition-turquoise-eco-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/jean-michel-jarre-oxygene-turquoise-1.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -46646,28 +46602,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:42705",
-      "artist": "Bill Evans / Jim Hall",
-      "album": "Undercurrent (Reissue Light Red Marble Vinyl) (LP)",
-      "price": "20.40 €",
-      "price_value": 20.4,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "Context / Second Records – SRPD0109ME",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/bill-evans-jim-hall-undercurrent-reissue-light-red-marble-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/bill-evans-jim-hall-undercurrent-red-marble-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-19T08:00:55.864253+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:42720",
       "artist": "Ibis",
       "album": "Sun Supreme (Reissue Limited Edition Gold / Black Marbled Vinyl) (LP)",
@@ -47215,6 +47149,116 @@
         "31"
       ],
       "first_seen": "2026-12-23T22:52:45.989283+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:24573",
+      "artist": "Cymande",
+      "album": "Cymande (Reissue) (LP)",
+      "price": "35.70 €",
+      "price_value": 35.7,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "",
+      "record_label": "Philips – 6305 181 D",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/cymande-cymande-reissue-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2024/08/cymande-cymande-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-24T22:50:15.413264+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42820",
+      "artist": "Asia",
+      "album": "Indigo (Orange Blue Splatter Vinyl) (2LP)",
+      "price": "46.75 €",
+      "price_value": 46.75,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Frontiers Records – FR LP 1602, FR LP 1602OBS",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/asia-indigo-orange-blue-splatter-vinyl-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/asia-indigo-orange-blue-splatter-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-24T22:50:15.413264+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42831",
+      "artist": "El Pasador",
+      "album": "Amada Mia Amore Mio (Reissue Remastered Limited Edition) (LP)",
+      "price": "39.10 €",
+      "price_value": 39.1,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2023",
+      "record_label": "Maschina – LPMSCN228",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/el-pasador-amada-mia-amore-mio-reissue-remastered-limited-edition-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/el-pasador-amada-mia-amore-mio-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-24T22:50:15.413264+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42838",
+      "artist": "McCoy Mrubata",
+      "album": "Brasskap Sessions Volume III (LP)",
+      "price": "26.35 €",
+      "price_value": 26.35,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Second Records – SRAR0035",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/mccoy-mrubata-brasskap-sessions-volume-iii-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/mccoy-mrubata-brasskap-sessions-3-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-24T22:50:15.413264+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42844",
+      "artist": "The Rolling Stones",
+      "album": "Foreign Tongues, Loose Lips (Limited Deluxe Edition Red Vinyl) (12″ EP+CD)",
+      "price": "34.85 €",
+      "price_value": 34.85,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Rolling Stones Records – 00881061263289, Polydor – 6126328",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/the-rolling-stones-foreign-tongues-loose-lips-limited-deluxe-edition-red-vinyl-12-epcd/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/the-rolling-stones-foreign-tongues-loose-lips-red-ep-cd-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-24T22:50:15.413264+00:00",
       "previous_price": null
     }
   ],
@@ -60388,22 +60432,52 @@
       "price": "47.60 €",
       "previous_price": null,
       "price_changes": []
+    },
+    "LPManija:24573": {
+      "first_seen": "2026-12-24T22:50:15.413264+00:00",
+      "price": "35.70 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42820": {
+      "first_seen": "2026-12-24T22:50:15.413264+00:00",
+      "price": "46.75 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42831": {
+      "first_seen": "2026-12-24T22:50:15.413264+00:00",
+      "price": "39.10 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42838": {
+      "first_seen": "2026-12-24T22:50:15.413264+00:00",
+      "price": "26.35 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42844": {
+      "first_seen": "2026-12-24T22:50:15.413264+00:00",
+      "price": "34.85 €",
+      "previous_price": null,
+      "price_changes": []
     }
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-23T22:52:46.031706+00:00",
-      "last_success": "2026-12-23T23:38:43.583472+00:00",
-      "count": 2111,
+      "last_attempt": "2026-12-24T22:50:15.461898+00:00",
+      "last_success": "2026-12-24T23:36:14.774850+00:00",
+      "count": 2113,
       "failures": 0,
-      "day": "2026-12-24"
+      "day": "2026-12-25"
     },
     "31": {
-      "last_attempt": "2026-12-23T23:38:43.583508+00:00",
-      "last_success": "2026-12-23T23:42:48.668740+00:00",
+      "last_attempt": "2026-12-24T23:36:14.774878+00:00",
+      "last_success": "2026-12-24T23:40:19.859571+00:00",
       "count": 35,
       "failures": 0,
-      "day": "2026-12-24"
+      "day": "2026-12-25"
     }
   },
   "errors": []
