@@ -438,10 +438,54 @@ String(r.previous_price).replace(",",".")
 
 Object.assign(translations,{"Visi šio albumo pasiūlymai":"All offers for this album","Kiti atlikėjo albumai":"Other albums by this artist","Nuo ":"From ","Pasiūlymai: ":"Offers: ","Skirtingi leidimai gali skirtis. Patikrink pardavėjo informaciją.":"Editions may differ. Check the seller details.","Kitų albumų nerasta.":"No other albums found.","Uždaryti":"Close"});
 function artistKey(r){return normalizeSearch(r.artist).replace(/[^\p{L}\p{N}]+/gu," ").trim();}
+// Repair feed rows with a clear artist/title separator, keeping every offer ID and URL.
+function recoverCatalogIdentity(r){
+const artist=String(r.artist||"").trim(),album=String(r.album||"").trim();
+if(r.source==="Vinyloteka"){
+if(!album){
+const parts=artist.split(/\s*\u200e\s*[–—-]\s*/u);
+if(parts.length===2&&parts.every(x=>x.trim()))return {...r,artist:parts[0].trim(),album:parts[1].trim()};
+}else{
+const parts=album.split(/\s*\u200e\s*[–—-]\s*/u);
+if(parts.length===2&&parts[1].trim()&&artistKey({artist:parts[0]})===artistKey(r))
+return {...r,album:parts[1].trim()};
+}
+}
+if(r.source==="Muzikumas"&&!album){
+// Backticks/smart single quotation marks in this feed delimit the album;
+// keep leading/trailing edition notes, and never guess unquoted titles.
+const m=artist.match(/^(.+?)\s+[`‘]([^]+)[`‘’]\s*((?:\([^()]+\)\s*)?(?:\d+\s*)?lp)?\s*$/iu);
+if(m&&m[1].trim()&&m[2].trim())return {...r,artist:m[1].trim(),album:[m[2].trim(),m[3]].filter(Boolean).join(" ")};
+}
+return r;
+}
+// Only unambiguous pressing/packaging annotations may disappear from the comparison key.
+// Keep release titles, live recordings, deluxe/expanded editions, remixes and track-list variants distinct.
+const pressingTagPatterns=[
+/^(?:(?:reissues?|remasters?|remastered|repress|audiophile|limited edition|numbered edition|vinyl reissues?)\s*)+$/u,
+/^(?:reissues? |remastered |repress |limited edition |numbered edition |audiophile )*(?:black|white|red|blue|green|yellow|orange|pink|purple|gold|silver|clear|colou?red|transparent|marble|splatter|picture disc) vinyl$/u,
+/^(?:audiophile edition|audiophile vinyl reissues|picture disc|180\s*g(?:ram)?(?: vinyl)?|200\s*g(?:ram)?(?: vinyl)?|gatefold|japan press|usa press|uk press|is kolekcijos|naujo leidimo|seno leidimo|senas leidimas|senas usa leidimas|senas uk leidimas|naudotas vinilas)$/u
+];
+function isPressingTag(value){
+const text=normalizeSearch(value).replace(/[\s-]+/g," ").trim();
+return pressingTagPatterns.some(p=>p.test(text));
+}
+function stripPressingSuffixes(title){
+let previous;
+do{
+previous=title;
+const bracket=title.match(/\s*[([]([^()[\]]+)[)\]]\s*$/u);
+if(bracket&&isPressingTag(bracket[1]))title=title.slice(0,bracket.index).trim();
+else if(bracket&&/^(?:\d+\s*(?:[x×]\s*)?)?lp$/u.test(bracket[1].trim()))title=title.slice(0,bracket.index).trim();
+else title=title.replace(/\s+(?:\d+\s*(?:[x×]\s*)?)?lp\s*$/u,"").trim();
+}while(title&&title!==previous);
+return title;
+}
 // Treat a box suffix attached to a numbered multi-LP format as packaging, not part of the title.
 function albumKey(r){
 const title=normalizeSearch(r.album).replace(/\b([2-9]|[1-9]\d+)\s*(?:[x×]\s*)?lp\b[\s()[\]{}–—-]*box(?:[\s-]+set)?\b(?=[\s()[\]{}–—-]*$)/gu,"$1lp");
-return title.replace(/\b(?:\d+\s*(?:[x×]\s*)?)?lp\b|\bviniline plokstele\b|\bvinilas\b|\bvinyl\b/gu," ").replace(/[^\p{L}\p{N}]+/gu," ").trim();
+const base=stripPressingSuffixes(title)||title;
+return base.replace(/\b(?:\d+\s*(?:[x×]\s*)?)?lp\b|\bviniline plokstele\b|\bvinilas\b|\bvinyl\b/gu," ").replace(/[^\p{L}\p{N}]+/gu," ").trim();
 }
 function comparable(r){return ["nauji","naudoti","unknown","nepatikslinta"].includes(r.type)&&Number.isFinite(price(r))&&price(r)>0&&safeUrl(r.url);}
 function albumCover(r){return safeUrl(r.image)?'<img class="cover" referrerpolicy="no-referrer" src="'+safeUrl(r.image)+'" alt="'+t("Albumo viršelis")+'">':'<div class="cover cover-placeholder"></div>';}
@@ -748,6 +792,7 @@ const ltArtists=new Set(["sel","natalijabunke","akli","lilasirinnomine",...nextR
 for(const k of ["","various","variousartists","va","unknown","nezinomas","ivairusatlikejai","soundtrack"])ltArtists.delete(k);
 for(const r of nextRecords)if(r.country_group==="foreign"&&ltArtists.has(artistCountryKey(r.artist)))r.country_group="lt";
 
+for(let i=0;i<nextRecords.length;i++)nextRecords[i]=recoverCatalogIdentity(nextRecords[i]);
 const w=ranking.value;
 const nextRanking=Array.isArray(w?.albums)&&w.albums.length&&w.albums.every(a=>Array.isArray(a)&&a.length===2&&a.every(v=>typeof v==="string"))&&Number.isFinite(Date.parse(w.updated_at))?w.albums:null;
 const prepared=await prepareCatalog(nextRecords,nextRanking);
