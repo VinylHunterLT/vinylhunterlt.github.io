@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-24T23:40:19.863057+00:00",
-  "last_attempt": "2026-12-24T22:50:15.413264+00:00",
-  "total_records": 2148,
-  "new_records": 5,
+  "last_check": "2026-12-25T23:33:59.763722+00:00",
+  "last_attempt": "2026-12-25T22:43:36.057056+00:00",
+  "total_records": 2146,
+  "new_records": 0,
   "discounted_records": 0,
   "records": [
     {
@@ -47064,28 +47064,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:4740",
-      "artist": "Кино",
-      "album": "Черный альбом (Reissue Remastered) (LP)",
-      "price": "47.60 €",
-      "price_value": 47.6,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2021",
-      "record_label": "Maschina Records – MKK901LP",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/kino-chernyj-albom-reissue-remastered-lp-vinilines-ploksteles-vinilai/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/09/kino-kino-1-viniline-plokstele.webp",
-      "lpmanija_categories": [
-        "31"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:5928",
       "artist": "Кино",
       "album": "Группа крови (Reissue Remastered Limited Edition) (LP)",
@@ -47106,28 +47084,6 @@
       ],
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
       "previous_price": null
-    },
-    {
-      "id": "LPManija:15126",
-      "artist": "Кино",
-      "album": "Кинохроники 2021/1982 (Remastered Limited Edition) (2LP)",
-      "price": "61.20 €",
-      "price_value": 61.2,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2022",
-      "record_label": "Maschina Records – MASHLP-099",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/kino-kinochroniki-2021-1982-remastered-limited-edition-black-vinyl-2lp-vinilines-ploksteles-vinilai/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2023/08/kino-kinochroniki-2021-1982-1-viniline-plokstele.webp",
-      "lpmanija_categories": [
-        "31"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": "59.50 €"
     },
     {
       "id": "LPManija:19638",
@@ -60466,18 +60422,18 @@
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-24T22:50:15.461898+00:00",
-      "last_success": "2026-12-24T23:36:14.774850+00:00",
+      "last_attempt": "2026-12-25T22:43:36.096347+00:00",
+      "last_success": "2026-12-25T23:29:55.212925+00:00",
       "count": 2113,
       "failures": 0,
-      "day": "2026-12-25"
+      "day": "2026-12-26"
     },
     "31": {
-      "last_attempt": "2026-12-24T23:36:14.774878+00:00",
-      "last_success": "2026-12-24T23:40:19.859571+00:00",
-      "count": 35,
+      "last_attempt": "2026-12-25T23:29:55.212956+00:00",
+      "last_success": "2026-12-25T23:33:59.761117+00:00",
+      "count": 33,
       "failures": 0,
-      "day": "2026-12-25"
+      "day": "2026-12-26"
     }
   },
   "errors": []
