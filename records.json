@@ -92497,6 +92497,25 @@
     "first_seen": "2026-12-13T19:30:52.047508+00:00"
   },
   {
+    "id": "Atlikėjų parduotuvės:www.muzikosherojai.lt:782",
+    "artist": "Kastetas",
+    "album": "LP „Kruvino pusplyčio paslaptis“",
+    "price": "30.00 €",
+    "price_value": 30.0,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "Atlikėjų parduotuvės",
+    "seller": "Muzikos herojai",
+    "url": "https://www.muzikosherojai.lt/preke/lp-kruvino-pusplycio-paslaptis/",
+    "image": "https://www.muzikosherojai.lt/wp-content/uploads/2024/01/Vinilas_Kastetas_Kruvino-puslpycio-paslaptis.jpg",
+    "first_seen": "2026-12-13T18:13:06.809623+00:00"
+  },
+  {
     "id": "Atlikėjų parduotuvės:atributika.sindikatas.com:317",
     "artist": "G&G Sindikatas",
     "album": "DUONA KASDIENINĖ / SKELETAI SPINTOJE LP",
@@ -92532,25 +92551,6 @@
     "seller": "G&G Sindikatas",
     "url": "https://atributika.sindikatas.com/product/duona-kasdienine-skeletai-spintoje-lp-7-plokstele/",
     "image": "https://atributika.sindikatas.com/wp-content/uploads/2025/04/DKSS_DUB_4-300x300.jpg",
-    "first_seen": "2026-12-13T18:13:06.809623+00:00"
-  },
-  {
-    "id": "Atlikėjų parduotuvės:www.muzikosherojai.lt:782",
-    "artist": "Kastetas",
-    "album": "LP „Kruvino pusplyčio paslaptis“",
-    "price": "30.00 €",
-    "price_value": 30.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "Atlikėjų parduotuvės",
-    "seller": "Muzikos herojai",
-    "url": "https://www.muzikosherojai.lt/preke/lp-kruvino-pusplycio-paslaptis/",
-    "image": "https://www.muzikosherojai.lt/wp-content/uploads/2024/01/Vinilas_Kastetas_Kruvino-puslpycio-paslaptis.jpg",
     "first_seen": "2026-12-13T18:13:06.809623+00:00"
   },
   {
