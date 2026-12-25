@@ -103969,7 +103969,7 @@
   },
   "iMuzika:84144": {
     "first_seen": "2026-12-13T09:18:33.051399+00:00",
-    "price": "21.84 €",
+    "price": "25.60 €",
     "country_group": "foreign"
   },
   "iMuzika:84142": {
@@ -106234,7 +106234,7 @@
   },
   "iMuzika:62892": {
     "first_seen": "2026-12-13T09:18:33.051399+00:00",
-    "price": "28.00 €",
+    "price": "31.20 €",
     "country_group": "foreign"
   },
   "iMuzika:62847": {
@@ -107047,7 +107047,7 @@
   },
   "iMuzika:58621": {
     "first_seen": "2026-12-13T09:18:33.051399+00:00",
-    "price": "12.00 €",
+    "price": "31.20 €",
     "country_group": "foreign"
   },
   "iMuzika:58502": {
@@ -107067,7 +107067,7 @@
   },
   "iMuzika:58438": {
     "first_seen": "2026-12-13T09:18:33.051399+00:00",
-    "price": "4.00 €",
+    "price": "8.80 €",
     "country_group": "foreign"
   },
   "iMuzika:58433": {
@@ -107481,7 +107481,7 @@
   },
   "iMuzika:56341": {
     "first_seen": "2026-12-13T09:18:33.051399+00:00",
-    "price": "8.00 €",
+    "price": "10.40 €",
     "country_group": "foreign"
   },
   "iMuzika:56340": {
@@ -120718,7 +120718,7 @@
   },
   "Muzika1.lt:1256": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "22.49 €",
+    "price": "27.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:684": {
@@ -120743,7 +120743,7 @@
   },
   "Muzika1.lt:3480": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "21.49 €",
+    "price": "19.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:153": {
@@ -120858,7 +120858,7 @@
   },
   "Muzika1.lt:263": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "25.49 €",
+    "price": "27.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:256": {
@@ -121638,7 +121638,7 @@
   },
   "Muzika1.lt:2744": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "34.49 €",
+    "price": "37.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:2814": {
@@ -122378,7 +122378,7 @@
   },
   "Muzika1.lt:3630": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "28.49 €",
+    "price": "42.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:3656": {
@@ -124008,7 +124008,7 @@
   },
   "Muzika1.lt:8": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "24.49 €",
+    "price": "25.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:400": {
@@ -131343,7 +131343,7 @@
   },
   "Muzika1.lt:427": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "27.49 €",
+    "price": "29.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:4163": {
@@ -131373,7 +131373,7 @@
   },
   "Muzika1.lt:3363": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "22.99 €",
+    "price": "35.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:3700": {
@@ -131638,7 +131638,7 @@
   },
   "Muzika1.lt:456": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "28.49 €",
+    "price": "37.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:1073": {
@@ -158615,5 +158615,10 @@
     "first_seen": "2026-12-24T22:01:17.303280+00:00",
     "price": "50.00 €",
     "country_group": "lt"
+  },
+  "Muzika1.lt:3545": {
+    "first_seen": "2026-12-25T22:01:18.916954+00:00",
+    "price": "33.99 €",
+    "country_group": "foreign"
   }
 }
