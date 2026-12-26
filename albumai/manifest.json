@@ -5731,7 +5731,7 @@
     "kind": "album"
   },
   "/albumai/og-version-bilietas-i-roju-grey-e86dd65a27f6/": {
-    "active": true,
+    "active": false,
     "album": "Bilietas Į Rojų (Grey Vinyl) LP",
     "artist": "OG Version",
     "artist_path": "/atlikejai/og-version-db0bcee3171f/",
@@ -10818,7 +10818,7 @@
     "kind": "artist"
   },
   "/atlikejai/og-version-db0bcee3171f/": {
-    "active": true,
+    "active": false,
     "artist": "OG Version",
     "kind": "artist"
   },
