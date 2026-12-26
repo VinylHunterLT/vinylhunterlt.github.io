@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-25T23:33:59.763722+00:00",
-  "last_attempt": "2026-12-25T22:43:36.057056+00:00",
-  "total_records": 2146,
-  "new_records": 0,
+  "last_check": "2026-12-26T23:45:56.237189+00:00",
+  "last_attempt": "2026-12-26T22:52:09.515104+00:00",
+  "total_records": 2147,
+  "new_records": 5,
   "discounted_records": 0,
   "records": [
     {
@@ -4428,28 +4428,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:2876",
-      "artist": "Cigarettes After Sex",
-      "album": "Cigarettes After Sex (Reissue) (LP)",
-      "price": "33.15 €",
-      "price_value": 33.15,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2023",
-      "record_label": "Partisan Records – PTKF2146-1",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/cigarettes-after-sex-cigarettes-after-sex-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/04/cigarettes-after-sex-cigarettes-after-sex-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:2886",
       "artist": "Red Hot Chili Peppers",
       "album": "Unlimited Love (Standard Edition Black Vinyl) (2LP)",
@@ -6203,28 +6181,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/judas-priest-ram-it-down-2017-reissue-lp-vinilines-ploksteles-vinilai/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2022/10/judas-priest-ram-it-down-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:5445",
-      "artist": "a-ha",
-      "album": "True North (Recycled Black Vinyl) (2LP)",
-      "price": "35.70 €",
-      "price_value": 35.7,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2022",
-      "record_label": "Sony Music / RCA – 196587083014",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/a-ha-true-north-recycled-black-vinyl-2lp-vinilines-ploksteles-vinilai/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/10/a-ha-true-north-1.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -43764,28 +43720,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:41506",
-      "artist": "Kiss",
-      "album": "You Wanted The Best, You Got The Best!! (30th Anniversary Remastered) (2LP)",
-      "price": "39.10 €",
-      "price_value": 39.1,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "Mercury / UMe – 00199957736497",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/kiss-you-wanted-the-best-you-got-the-best-30th-anniversary-remastered-2lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/10/kiss-you-wanted-the-best-you-got-the-best-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:41515",
       "artist": "Mountain",
       "album": "Live At The Fillmore East In NYC June 28 1971 (Yellow Vinyl) (2LP)",
@@ -46140,28 +46074,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:33183",
-      "artist": "Filatov & Karas",
-      "album": "Vinyl (Limited Edition) (LP)",
-      "price": "38.25 €",
-      "price_value": 38.25,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2025",
-      "record_label": "Maschina Records – MASHLP357",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/filatov-karas-vinyl-limited-edition-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/08/filatov-karas-vinyl-1.webp",
-      "lpmanija_categories": [
-        "31"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:33571",
       "artist": "Валерий Меладзе",
       "album": "Последний романтик (Limited Edition) (LP)",
@@ -47215,6 +47127,116 @@
         "33"
       ],
       "first_seen": "2026-12-24T22:50:15.413264+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42869",
+      "artist": "Fantastique",
+      "album": "Fantastique (Reissue Remastered Limited Edition) (LP)",
+      "price": "39.10 €",
+      "price_value": 39.1,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2023",
+      "record_label": "Maschina – LPMSCN199",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/fantastique-fantastique-reissue-remastered-limited-edition-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/fantastique-fantastique-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-26T22:52:09.515104+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42875",
+      "artist": "Morten Harket",
+      "album": "Human Grace (LP)",
+      "price": "30.60 €",
+      "price_value": 30.6,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Compass Point AS / Warner Music – 1200214470722",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/morten-harket-human-grace-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/morten-harket-human-grace-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-26T22:52:09.515104+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42882",
+      "artist": "Morphine",
+      "album": "Cocoon (Limited Indie Exclusive Edition Opaque Natural Vinyl) (LP)",
+      "price": "37.40 €",
+      "price_value": 37.4,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Partisan Records – PTRSN3067-1",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/morphine-cocoon-limited-indie-exclusive-edition-opaque-natural-vinyl-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/morphine-cocoon-opaque-natural-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-26T22:52:09.515104+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42889",
+      "artist": "Queen",
+      "album": "A Day At The Races (Reissue 50th Anniversary Limited Edition Blue Marbled Vinyl) (LP)",
+      "price": "39.95 €",
+      "price_value": 39.95,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Columbia / Sony Music – 19958478071",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/queen-a-day-at-the-races-reissue-50th-anniversary-limited-edition-blue-marbled-vinyl-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/queen-a-day-at-the-races-blue-marbled-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-26T22:52:09.515104+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42897",
+      "artist": "Therion",
+      "album": "Beyond Sanctorum (Reissue Remastered) (LP)",
+      "price": "33.15 €",
+      "price_value": 33.15,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2022",
+      "record_label": "Hammerheart Records – HHR 2022-14",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/therion-beyond-sanctorum-reissue-remastered-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/therion-beyond-sanctorum-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-26T22:52:09.515104+00:00",
       "previous_price": null
     }
   ],
@@ -60418,22 +60440,52 @@
       "price": "34.85 €",
       "previous_price": null,
       "price_changes": []
+    },
+    "LPManija:42869": {
+      "first_seen": "2026-12-26T22:52:09.515104+00:00",
+      "price": "39.10 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42875": {
+      "first_seen": "2026-12-26T22:52:09.515104+00:00",
+      "price": "30.60 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42882": {
+      "first_seen": "2026-12-26T22:52:09.515104+00:00",
+      "price": "37.40 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42889": {
+      "first_seen": "2026-12-26T22:52:09.515104+00:00",
+      "price": "39.95 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42897": {
+      "first_seen": "2026-12-26T22:52:09.515104+00:00",
+      "price": "33.15 €",
+      "previous_price": null,
+      "price_changes": []
     }
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-25T22:43:36.096347+00:00",
-      "last_success": "2026-12-25T23:29:55.212925+00:00",
-      "count": 2113,
+      "last_attempt": "2026-12-26T22:52:09.549663+00:00",
+      "last_success": "2026-12-26T23:41:46.330434+00:00",
+      "count": 2115,
       "failures": 0,
-      "day": "2026-12-26"
+      "day": "2026-12-27"
     },
     "31": {
-      "last_attempt": "2026-12-25T23:29:55.212956+00:00",
-      "last_success": "2026-12-25T23:33:59.761117+00:00",
-      "count": 33,
+      "last_attempt": "2026-12-26T23:41:46.330472+00:00",
+      "last_success": "2026-12-26T23:45:56.235065+00:00",
+      "count": 32,
       "failures": 0,
-      "day": "2026-12-26"
+      "day": "2026-12-27"
     }
   },
   "errors": []
