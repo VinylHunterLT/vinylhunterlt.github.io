@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-26T23:45:56.237189+00:00",
-  "last_attempt": "2026-12-26T22:52:09.515104+00:00",
-  "total_records": 2147,
-  "new_records": 5,
+  "last_check": "2026-12-27T23:40:21.812762+00:00",
+  "last_attempt": "2026-12-27T22:50:20.963907+00:00",
+  "total_records": 2145,
+  "new_records": 2,
   "discounted_records": 0,
   "records": [
     {
@@ -13206,28 +13206,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:20583",
-      "artist": "Gamma Ray",
-      "album": "30 Years Live Anniversary (Limited Edition Yellow/Green/Turquoise Vinyl) (3LP+Blu-ray)",
-      "price": "35.70 €",
-      "price_value": 35.7,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2021",
-      "record_label": "Ear Music – 0217002EMU",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/gamma-ray-30-years-live-anniversary-limited-edition-yellow-green-turquoise-vinyl-3lpblu-ray/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2024/02/gamma-ray-30-years-live-anniversary-1-viniline-plokstele.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:20617",
       "artist": "Leaf Hound",
       "album": "Growers Of Mushroom (Reissue) (LP)",
@@ -21779,28 +21757,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/arabs-in-aspic-far-out-in-aradabia-reissue-remastered-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2025/03/arabs-in-aspic-far-out-in-aradabia-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:29347",
-      "artist": "Black Sabbath",
-      "album": "Paranoia: BBC Sunday Show London 1970 (Purple Vinyl) (LP)",
-      "price": "19.55 €",
-      "price_value": 19.55,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2024",
-      "record_label": "Second Records – SRFM0001CV",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/black-sabbath-paranoia-bbc-sunday-show-london-1970-purple-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/03/black-sabbath-paranoia-live-1970-purple-1.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -32735,28 +32691,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/dexter-gordon-go-reissue-red-vinyl-jazz-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2025/11/dexter-gordon-go-red-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:35348",
-      "artist": "Metallica",
-      "album": "Live At The Hammersmith Odeon, London 1986 (Unofficial Grey Marble Vinyl) (LP)",
-      "price": "22.95 €",
-      "price_value": 22.95,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2024",
-      "record_label": "Second Records – SRFM0011ME-2",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/metallica-live-at-the-hammersmith-odeon-london-1986-unofficial-grey-marble-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/11/metallica-live-at-the-hammersmith-odeon-london-1986-marble-1.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -47086,28 +47020,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:42838",
-      "artist": "McCoy Mrubata",
-      "album": "Brasskap Sessions Volume III (LP)",
-      "price": "26.35 €",
-      "price_value": 26.35,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "Second Records – SRAR0035",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/mccoy-mrubata-brasskap-sessions-volume-iii-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/mccoy-mrubata-brasskap-sessions-3-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-24T22:50:15.413264+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:42844",
       "artist": "The Rolling Stones",
       "album": "Foreign Tongues, Loose Lips (Limited Deluxe Edition Red Vinyl) (12″ EP+CD)",
@@ -47237,6 +47149,50 @@
         "33"
       ],
       "first_seen": "2026-12-26T22:52:09.515104+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42911",
+      "artist": "Christopher",
+      "album": "What’cha Gonna Do? (Reissue) (LP)",
+      "price": "32.30 €",
+      "price_value": 32.3,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2015",
+      "record_label": "Hifly Sound Anstalt – HIFLY8017",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/christopher-whatcha-gonna-do-reissue-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/christopher-whatcha-gonna-do-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-27T22:50:20.963907+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42921",
+      "artist": "John Coltrane And Johnny Hartman (Reissue Petrol Blue Vinyl) (LP)",
+      "album": "John Coltrane And Johnny Hartman (Reissue Petrol Blue Vinyl) (LP)",
+      "price": "16.15 €",
+      "price_value": 16.15,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Context / Second Records – SRPD0111CV",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/john-coltrane-and-johnny-hartman-reissue-petrol-blue-vinyl-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/john-coltrane-and-johnny-hartman-petrol-blue-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-27T22:50:20.963907+00:00",
       "previous_price": null
     }
   ],
@@ -60470,22 +60426,34 @@
       "price": "33.15 €",
       "previous_price": null,
       "price_changes": []
+    },
+    "LPManija:42911": {
+      "first_seen": "2026-12-27T22:50:20.963907+00:00",
+      "price": "32.30 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42921": {
+      "first_seen": "2026-12-27T22:50:20.963907+00:00",
+      "price": "16.15 €",
+      "previous_price": null,
+      "price_changes": []
     }
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-26T22:52:09.549663+00:00",
-      "last_success": "2026-12-26T23:41:46.330434+00:00",
-      "count": 2115,
+      "last_attempt": "2026-12-27T22:50:21.012422+00:00",
+      "last_success": "2026-12-27T23:36:16.952817+00:00",
+      "count": 2113,
       "failures": 0,
-      "day": "2026-12-27"
+      "day": "2026-12-28"
     },
     "31": {
-      "last_attempt": "2026-12-26T23:41:46.330472+00:00",
-      "last_success": "2026-12-26T23:45:56.235065+00:00",
+      "last_attempt": "2026-12-27T23:36:16.952845+00:00",
+      "last_success": "2026-12-27T23:40:21.809319+00:00",
       "count": 32,
       "failures": 0,
-      "day": "2026-12-27"
+      "day": "2026-12-28"
     }
   },
   "errors": []
