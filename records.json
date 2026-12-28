@@ -602,26 +602,6 @@
     "first_seen": "2026-12-26T19:21:43.175339+00:00"
   },
   {
-    "id": "Vinyloteka:138809",
-    "artist": "Nelė Paltinienė Ir Eugenijus Ivanauskas",
-    "album": "Dainuoja Nelė Paltinienė Ir Eugenijus Ivanauskas",
-    "price": "13.00 €",
-    "price_value": 13.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "???",
-    "record_label": "",
-    "release_country": "USSR",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/lietuviu/nele-paltiniene-ir-eugenijus-ivanauskas-dainuoja-nele-paltiniene-ir-eugenijus-ivanauskas/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2026/12/R-1755479-1352015864-7641.jpg",
-    "first_seen": "2026-12-26T15:56:21.197558+00:00"
-  },
-  {
     "id": "Vinyloteka:92808",
     "artist": "Stasys Povilaitis ‎– Dainuoja Stasys Povilaitis",
     "album": "",
@@ -57321,7 +57301,7 @@
     "record_label": "",
     "source": "Muzika1.lt",
     "url": "https://muzika1.lt/shop/adas-playground-4494",
-    "image": "https://pull-22ea5.kxcdn.com/web/image/product.template/4494/image_512/Adas%20-%20Playground?unique=3c734c7&webp=92",
+    "image": "https://pull-22ea5.kxcdn.com/web/image/product.template/4494/image_512/Adas%20-%20Playground?unique=27e76c1&webp=92",
     "first_seen": "2026-12-17T11:18:07.001873+00:00"
   },
   {
@@ -90637,26 +90617,6 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/eugenijus-svarcas-raudonkepuraite/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-5280519-1413106629-7831-300x309.jpg",
-    "stock_stale": true,
-    "first_seen": "2026-12-14T17:30:58.928414+00:00"
-  },
-  {
-    "stock": 1,
-    "id": "Vinylomania:90289",
-    "artist": "Various",
-    "album": "Lietuvių Liaudies Pasakos",
-    "price": "20.00 €",
-    "price_value": 20.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "Vinylomania",
-    "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/various-lietuviu-liaudies-pasakos-2/",
-    "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-2422575-1283215443-300x302.jpg",
     "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
