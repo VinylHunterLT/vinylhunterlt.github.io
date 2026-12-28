@@ -4891,7 +4891,7 @@
     "kind": "album"
   },
   "/albumai/lukas-pilkauskas-sodu-dainos-ep-7f16219123a6/": {
-    "active": true,
+    "active": false,
     "album": "Sodų Dainos EP",
     "artist": "Lukas Pilkauskas",
     "artist_path": "/atlikejai/lukas-pilkauskas-d9a67038e179/",
@@ -7075,7 +7075,7 @@
     "kind": "album"
   },
   "/albumai/solo-ansamblis-scenos-coloured-480e8f1ad42e/": {
-    "active": true,
+    "active": false,
     "album": "Scenos 2LP – Coloured",
     "artist": "Solo Ansamblis",
     "artist_path": "/atlikejai/solo-ansamblis-d8b2ec1c9c08/",
