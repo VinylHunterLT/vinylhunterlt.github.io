@@ -1567,7 +1567,7 @@
   },
   "iMuzika:83412": {
     "first_seen": "2026-12-11T11:55:06.842614+00:00",
-    "price": "19.00 €",
+    "price": "17.00 €",
     "country_group": "lt"
   },
   "iMuzika:83411": {
@@ -1612,7 +1612,7 @@
   },
   "iMuzika:82000": {
     "first_seen": "2026-12-11T11:55:06.842614+00:00",
-    "price": "9.00 €",
+    "price": "8.00 €",
     "country_group": "lt"
   },
   "iMuzika:81999": {
@@ -1637,7 +1637,7 @@
   },
   "iMuzika:81979": {
     "first_seen": "2026-12-11T11:55:06.842614+00:00",
-    "price": "12.00 €",
+    "price": "11.00 €",
     "country_group": "lt"
   },
   "iMuzika:81975": {
@@ -1662,7 +1662,7 @@
   },
   "iMuzika:81622": {
     "first_seen": "2026-12-11T11:55:06.842614+00:00",
-    "price": "291.00 €",
+    "price": "262.00 €",
     "country_group": "lt"
   },
   "iMuzika:77396": {
@@ -1682,7 +1682,7 @@
   },
   "iMuzika:67074": {
     "first_seen": "2026-12-11T11:55:06.842614+00:00",
-    "price": "11.00 €",
+    "price": "10.00 €",
     "country_group": "lt"
   },
   "iMuzika:66822": {
@@ -1741,7 +1741,7 @@
   },
   "iMuzika:61705": {
     "first_seen": "2026-12-11T11:55:06.842614+00:00",
-    "price": "9.00 €",
+    "price": "8.00 €",
     "country_group": "lt"
   },
   "iMuzika:61481": {
@@ -158780,5 +158780,10 @@
     "first_seen": "2026-12-27T22:01:18.106488+00:00",
     "price": "31.99 €",
     "country_group": "foreign"
+  },
+  "LPManija:42928": {
+    "first_seen": "2026-12-28T07:56:26.467526+00:00",
+    "price": "48.45 €",
+    "country_group": "lt"
   }
 }
