@@ -20,5 +20,27 @@
         "views": 11
       }
     ]
+  },
+  "2026-12-28": {
+    "updated_at": "2026-12-28T06:07:27.112248+00:00",
+    "period_start": "2026-12-21",
+    "period_end": "2026-12-27",
+    "top3": [
+      {
+        "artist": "SEL",
+        "album": "Tarp Tavęs ir Manęs  2LP",
+        "views": 42
+      },
+      {
+        "artist": "G & G Sindikatas",
+        "album": "Unplugged  3LP Box",
+        "views": 15
+      },
+      {
+        "artist": "Lilas ir Innomine",
+        "album": "2009 – 2020  2LP",
+        "views": 8
+      }
+    ]
   }
 }
