@@ -2,7 +2,10 @@ name: Weekly TOP 3
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 5,7,9,11 * * 1'
+    - cron: '0 6 * * 1'
+      timezone: "Europe/Vilnius"
+    - cron: '23 8,10,12 * * 1'
+      timezone: "Europe/Vilnius"
   push:
     branches: [main]
     paths:
