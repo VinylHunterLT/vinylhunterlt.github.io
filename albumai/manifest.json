@@ -3918,8 +3918,8 @@
     "kind": "album"
   },
   "/albumai/kamaniu-silelis-ziureti-i-saule-3505128df4ff/": {
-    "active": false,
-    "album": "Žiūrėti į Saulę",
+    "active": true,
+    "album": "Žiūrėti Į Saulę LP",
     "artist": "Kamanių Šilelis",
     "artist_path": "/atlikejai/kamaniu-silelis-58db52e84bcd/",
     "kind": "album"
