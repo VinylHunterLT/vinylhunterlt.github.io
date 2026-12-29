@@ -3448,7 +3448,7 @@
     "kind": "album"
   },
   "/albumai/jazzu-alisa-144-clear-ce529eef533b/": {
-    "active": true,
+    "active": false,
     "album": "Alisa 144 (Clear Vinyl) (LP)",
     "artist": "Jazzu",
     "artist_path": "/atlikejai/jazzu-95ea639527a1/",
@@ -3862,7 +3862,7 @@
     "kind": "album"
   },
   "/albumai/justinas-jarutis-po-manes-tik-gyvenimas-limited-edition-orange-8cf6ea847d8b/": {
-    "active": true,
+    "active": false,
     "album": "Po manęs tik gyvenimas (Limited Edition Orange Vinyl) (LP)",
     "artist": "Justinas Jarutis",
     "artist_path": "/atlikejai/justinas-jarutis-c430e5d10293/",
@@ -7292,7 +7292,7 @@
     "kind": "album"
   },
   "/albumai/t-makacinas-disko-muzika-4955e91a58c7/": {
-    "active": false,
+    "active": true,
     "album": "Disko muzika LP",
     "artist": "T. Makačinas",
     "artist_path": "/atlikejai/t-makacinas-8e6fe133f311/",
@@ -11548,7 +11548,7 @@
     "kind": "artist"
   },
   "/atlikejai/t-makacinas-8e6fe133f311/": {
-    "active": false,
+    "active": true,
     "artist": "T. Makačinas",
     "kind": "artist"
   },
