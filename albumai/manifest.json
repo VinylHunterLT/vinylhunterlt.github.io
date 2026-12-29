@@ -2909,7 +2909,7 @@
     "kind": "album"
   },
   "/albumai/giedre-akustiskai-vol-i-af4c092c7d41/": {
-    "active": true,
+    "active": false,
     "album": "Akustiškai Vol. I",
     "artist": "Giedrė",
     "artist_path": "/atlikejai/giedre-3e43df89a7be/",
@@ -3116,6 +3116,13 @@
     "album": "Legendos 2LP",
     "artist": "Gleb Pyšniak, Rokas Zubovas",
     "artist_path": "/atlikejai/gleb-pysniak-rokas-zubovas-5dd102773e9b/",
+    "kind": "album"
+  },
+  "/albumai/godo-yorke-perkunija-718a78ea7f54/": {
+    "active": true,
+    "album": "PERKŪNIJA LP",
+    "artist": "GODO YORKE",
+    "artist_path": "/atlikejai/godo-yorke-7cb0cdb63abd/",
     "kind": "album"
   },
   "/albumai/gon-find-me-4ccf693b04f8/": {
@@ -9630,6 +9637,11 @@
   "/atlikejai/gleb-pysniak-rokas-zubovas-5dd102773e9b/": {
     "active": true,
     "artist": "Gleb Pyšniak, Rokas Zubovas",
+    "kind": "artist"
+  },
+  "/atlikejai/godo-yorke-7cb0cdb63abd/": {
+    "active": true,
+    "artist": "GODO YORKE",
     "kind": "artist"
   },
   "/atlikejai/gon-5e0e5ddfda4a/": {
