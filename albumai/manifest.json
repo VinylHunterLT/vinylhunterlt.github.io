@@ -3953,7 +3953,7 @@
     "kind": "album"
   },
   "/albumai/kardiofonas-kaledu-eglute-d84f9e2108b0/": {
-    "active": true,
+    "active": false,
     "album": "Kalėdų Eglutė",
     "artist": "Kardiofonas",
     "artist_path": "/atlikejai/kardiofonas-ab1c141e87d7/",
