@@ -1949,8 +1949,8 @@
   },
   "/albumai/delfinai-svajones-b9d3517f4dac/": {
     "active": true,
-    "album": "SVAJONĖS",
-    "artist": "DELFINAI",
+    "album": "Svajonės",
+    "artist": "Delfinai",
     "artist_path": "/atlikejai/delfinai-cfed26b5ae48/",
     "kind": "album"
   },
@@ -2754,7 +2754,7 @@
     "kind": "album"
   },
   "/albumai/gabriele-vilkickyte-vilko-svelnumas-reissue-2f1ed2c1590f/": {
-    "active": true,
+    "active": false,
     "album": "Vilko švelnumas (Reissue) (LP)",
     "artist": "Gabrielė Vilkickytė",
     "artist_path": "/atlikejai/gabriele-vilkickyte-cdb1f538b2bf/",
@@ -2973,7 +2973,7 @@
   },
   "/albumai/giedre-nuolat-pildoma-0543cfee7d2c/": {
     "active": true,
-    "album": "Nuolat pildoma",
+    "album": "Nuolat Pildoma",
     "artist": "Giedrė",
     "artist_path": "/atlikejai/giedre-3e43df89a7be/",
     "kind": "album"
@@ -7803,7 +7803,7 @@
     "kind": "album"
   },
   "/albumai/vairas-auksine-kolekcija-ac9547d977d2/": {
-    "active": false,
+    "active": true,
     "album": "Auksinė Kolekcija",
     "artist": "Vairas",
     "artist_path": "/atlikejai/vairas-d4c4811f7e94/",
@@ -9236,7 +9236,7 @@
   },
   "/atlikejai/delfinai-cfed26b5ae48/": {
     "active": true,
-    "artist": "DELFINAI",
+    "artist": "Delfinai",
     "kind": "artist"
   },
   "/atlikejai/deserted-island-7a385388aa26/": {
