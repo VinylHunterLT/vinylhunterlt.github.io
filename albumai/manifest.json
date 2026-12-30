@@ -2214,7 +2214,7 @@
     "kind": "album"
   },
   "/albumai/dzordana-dzordana-77dafbb9c58a/": {
-    "active": true,
+    "active": false,
     "album": "Džordana",
     "artist": "Džordana",
     "artist_path": "/atlikejai/dzordana-bf7a0b31f07e/",
@@ -3624,7 +3624,7 @@
   },
   "/albumai/jovani-noriu-sokt-cf03b25e71b1/": {
     "active": true,
-    "album": "Noriu Šokt",
+    "album": "Noriu Šokt LP",
     "artist": "Jovani",
     "artist_path": "/atlikejai/jovani-87919d53006d/",
     "kind": "album"
@@ -4303,7 +4303,7 @@
     "kind": "album"
   },
   "/albumai/kostas-kubilinskas-molio-motiejukas-58c83be923dc/": {
-    "active": true,
+    "active": false,
     "album": "Molio Motiejukas",
     "artist": "Kostas Kubilinskas",
     "artist_path": "/atlikejai/kostas-kubilinskas-fb1329a7225a/",
@@ -10185,7 +10185,7 @@
     "kind": "artist"
   },
   "/atlikejai/kostas-kubilinskas-fb1329a7225a/": {
-    "active": true,
+    "active": false,
     "artist": "Kostas Kubilinskas",
     "kind": "artist"
   },
