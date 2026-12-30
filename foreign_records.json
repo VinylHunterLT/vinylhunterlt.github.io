@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-28T23:41:44.888612+00:00",
-  "last_attempt": "2026-12-28T22:51:59.265923+00:00",
-  "total_records": 2139,
-  "new_records": 1,
+  "last_check": "2026-12-30T00:26:49.064140+00:00",
+  "last_attempt": "2026-12-29T23:36:47.699256+00:00",
+  "total_records": 2140,
+  "new_records": 2,
   "discounted_records": 0,
   "records": [
     {
@@ -46778,28 +46778,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:5928",
-      "artist": "Кино",
-      "album": "Группа крови (Reissue Remastered Limited Edition) (LP)",
-      "price": "47.60 €",
-      "price_value": 47.6,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2019",
-      "record_label": "Maschina Records – MKK881LP",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/kino-gruppa-krovi-limited-edition-reissue-remastered-lp-vinilines-ploksteles-vinilai/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/11/kino-gruppa-krovi-1-viniline-plokstele.webp",
-      "lpmanija_categories": [
-        "31"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:19638",
       "artist": "Кино",
       "album": "Звезда по имени Солнце (Reissue Remastered) (LP)",
@@ -47061,6 +47039,50 @@
         "33"
       ],
       "first_seen": "2026-12-28T22:51:59.265923+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:35239",
+      "artist": "Sparks",
+      "album": "In Outer Space (Reissue Remastered Limited Edition Purple Vinyl) (LP)",
+      "price": "34.00 €",
+      "price_value": 34.0,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2018",
+      "record_label": "Repertoire Records – REP2395, V290",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/sparks-in-outer-space-reissue-remastered-limited-edition-purple-vinyl-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/11/sparks-in-outer-space-purple-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-29T23:36:47.699256+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42946",
+      "artist": "Sparks",
+      "album": "Angst In My Pants (Reissue Remastered Limited Edition Red Translucent Vinyl) (LP)",
+      "price": "34.00 €",
+      "price_value": 34.0,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2022",
+      "record_label": "Repertoire Records – REP2465, V356C",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/sparks-angst-in-my-pants-reissue-remastered-limited-edition-red-translucent-vinyl-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/sparks-angst-in-my-pants-red-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-29T23:36:47.699256+00:00",
       "previous_price": null
     }
   ],
@@ -60312,22 +60334,34 @@
       "price": "46.75 €",
       "previous_price": null,
       "price_changes": []
+    },
+    "LPManija:35239": {
+      "first_seen": "2026-12-29T23:36:47.699256+00:00",
+      "price": "34.00 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42946": {
+      "first_seen": "2026-12-29T23:36:47.699256+00:00",
+      "price": "34.00 €",
+      "previous_price": null,
+      "price_changes": []
     }
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-28T22:51:59.305252+00:00",
-      "last_success": "2026-12-28T23:37:40.874632+00:00",
-      "count": 2107,
+      "last_attempt": "2026-12-29T23:36:47.736809+00:00",
+      "last_success": "2026-12-30T00:22:44.641147+00:00",
+      "count": 2109,
       "failures": 0,
-      "day": "2026-12-29"
+      "day": "2026-12-30"
     },
     "31": {
-      "last_attempt": "2026-12-28T23:37:40.874661+00:00",
-      "last_success": "2026-12-28T23:41:44.885996+00:00",
-      "count": 32,
+      "last_attempt": "2026-12-30T00:22:44.641182+00:00",
+      "last_success": "2026-12-30T00:26:49.061818+00:00",
+      "count": 31,
       "failures": 0,
-      "day": "2026-12-29"
+      "day": "2026-12-30"
     }
   },
   "errors": []
