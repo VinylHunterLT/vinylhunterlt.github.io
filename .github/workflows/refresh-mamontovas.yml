@@ -1,4 +1,5 @@
-name: Refresh catalogue after Mamontovas integration
+name: Immediate catalogue refresh
+# Trigger: THE ROOP integration
 on:
   push:
     branches: [main]
