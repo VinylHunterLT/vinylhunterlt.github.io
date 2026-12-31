@@ -172,6 +172,41 @@ main.catalog-loading #count:empty{display:none}
 .catalog-empty{grid-column:1/-1;text-align:center;padding:26px 8px;color:#ddd}
 @media(max-width:600px){.discogs-search{width:100%}}
 .searchbar .sort-filter{min-width:0}.sort-filter summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sort-filter label{position:relative;cursor:pointer}.sort-filter label input[type=radio]{position:absolute;width:14px;height:14px;opacity:0;margin:0;padding:0}.sort-filter .sort-check{width:14px;height:14px;border:1px solid #999;border-radius:2px;box-sizing:border-box;flex:none;background:#222;display:grid;place-items:center;color:#222;font-size:12px;line-height:1;font-weight:bold}.sort-filter input:checked+.sort-check{background:#dfb875;border-color:#dfb875}.sort-filter input:checked+.sort-check:after{content:"✓"}.sort-filter input:focus-visible+.sort-check{outline:2px solid #dfb875;outline-offset:3px}
+
+/* Mobile catalogue controls: progressive disclosure, no horizontal swiping. */
+.mobile-recent-label,#mobileFilterToggle,#mobileAdvancedFilters{display:none}
+@media(max-width:600px){
+  .catalog-nav{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;padding:8px 10px 0}
+  .catalog-nav #countryNav,.catalog-nav #typeNav{grid-column:1/-1;width:100%;min-width:0;overflow:visible}
+  .catalog-nav #countryNav{gap:5px}
+  .catalog-nav #countryNav button{padding:8px 11px;min-height:36px;font-size:12px}
+  .catalog-nav #typeNav{display:grid;grid-template-columns:.8fr 1.15fr .95fr 1.15fr;gap:5px}
+  .catalog-nav #typeNav button{min-width:0;padding:8px 3px;min-height:36px;font-size:12px;text-align:center}
+  .desktop-recent-label{display:none}
+  .mobile-recent-label{display:inline}
+  .catalog-nav .viewbuttons{margin-left:0;gap:5px;min-width:0}
+  .catalog-nav .viewbuttons button{padding:8px 10px;min-height:36px;font-size:12px}
+  #mobileFilterToggle{display:flex;align-items:center;justify-content:center;gap:5px;min-height:36px;min-width:0;padding:8px 10px;font-size:12px;border:1px solid #575048;background:#292929}
+  #mobileFilterToggle.has-filters,#mobileFilterToggle[aria-expanded="true"]{border-color:#dfb875;color:#dfb875}
+  #mobileFilterToggle .filter-chevron{width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 1px 3px 2px;flex-shrink:0}
+  #mobileFilterToggle[aria-expanded="true"] .filter-chevron{transform:rotate(225deg);margin-top:5px}
+  #mobileFilterCount{font-size:10px;font-weight:bold;border-radius:20px;min-width:17px;padding:2px 4px;color:#171717;background:#dfb875;text-align:center}
+  .searchbar{grid-template-columns:minmax(0,1fr);gap:6px;padding:5px 0}
+  .searchbar .searchfield input{font-size:16px;height:42px}
+  #mobileAdvancedFilters:not([hidden]){display:grid;grid-column:1/-1;grid-template-columns:minmax(0,1fr);gap:6px;padding:8px;border:1px solid #45413a;border-radius:10px;background:#191919}
+  #mobileCategoryOptions{display:flex;gap:5px;flex-wrap:wrap}
+  #mobileCategoryOptions button{flex:1 1 auto;padding:9px 5px;min-height:36px;border-radius:9px;font-size:12px}
+  #mobileAdvancedFilters .filters{grid-template-columns:1fr 1fr}
+  #mobileAdvancedFilters .shops{min-width:0}
+  #mobileAdvancedFilters #maxprice{font-size:16px}
+  .searchbar:has(#mobileAdvancedFilters:not([hidden])){position:relative;top:auto}
+}
+@media(max-width:360px){
+  .catalog-nav .viewbuttons button{padding:8px 7px;font-size:11px}
+  #mobileFilterToggle{padding:8px 7px;font-size:11px}
+  .catalog-nav #typeNav button{font-size:11px}
+  .catalog-nav #countryNav button{padding:8px 9px}
+}
 </style>
 <script>
 (function(){
@@ -232,21 +267,21 @@ document.addEventListener("DOMContentLoaded",init);
 <div class="language-buttons"><button id="favoritesButton" onclick="toggleFavorites()" aria-pressed="false">♡ <span data-i18n="Įsiminti">Įsiminti</span> <span id="favoritesCount">0</span></button><button id="stockButton" onclick="toggleStock()" data-i18n="Likučių stebėjimas">Likučių stebėjimas</button><button id="langLT" onclick="setLanguage('lt')">LT</button><button id="langEN" onclick="setLanguage('en')">EN</button></div>
 </header>
 
-<div class="catalog-nav"><nav>
+<div class="catalog-nav"><nav id="countryNav">
 <button class="active" onclick="setCountry('lt',this)" data-i18n="🇱🇹 Lietuviškos">🇱🇹 Lietuviškos</button>
 <button onclick="setCountry('foreign',this)" data-i18n="🌍 Užsienio">🌍 Užsienio</button>
 <button onclick="setCountry('all',this)" data-i18n="Visos">Visos</button>
 </nav>
 
-<nav>
+<nav id="typeNav">
 <button class="active" onclick="setType('all',this)" data-i18n="Visos">Visos</button>
-<button onclick="setType('recent',this)" data-i18n="🕒 Nauji radiniai">🕒 Nauji radiniai</button>
+<button onclick="setType('recent',this)"><span class="desktop-recent-label" data-i18n="🕒 Nauji radiniai">🕒 Nauji radiniai</span><span class="mobile-recent-label" data-i18n="Radiniai">Radiniai</span></button>
 <button onclick="setType('nauji',this)" data-i18n="Naujos">Naujos</button>
 <button onclick="setType('naudoti',this)" data-i18n="Naudotos">Naudotos</button>
-<button id="announcementsTab" hidden onclick="setType('anonsai',this)" data-i18n="Anonsai">Anonsai</button>
-<button onclick="setType('discount',this)" data-i18n="Atpigusios">Atpigusios</button>
-<button onclick="setType('publishers',this)" data-i18n="Leidėjai">Leidėjai</button>
-</nav><div class="viewbuttons"><button id="viewList" onclick="setView('list')" data-i18n="☰ Sąrašas">☰ Sąrašas</button><button id="viewGrid" onclick="setView('grid')" data-i18n="▦ Tinklelis">▦ Tinklelis</button></div></div>
+<button class="secondary-type" id="announcementsTab" hidden onclick="setType('anonsai',this)" data-i18n="Anonsai">Anonsai</button>
+<button class="secondary-type" onclick="setType('discount',this)" data-i18n="Atpigusios">Atpigusios</button>
+<button class="secondary-type" onclick="setType('publishers',this)" data-i18n="Leidėjai">Leidėjai</button>
+</nav><div class="viewbuttons"><button id="viewList" onclick="setView('list')" data-i18n="☰ Sąrašas">☰ Sąrašas</button><button id="viewGrid" onclick="setView('grid')" data-i18n="▦ Tinklelis">▦ Tinklelis</button></div><button id="mobileFilterToggle" type="button" aria-expanded="false" aria-controls="mobileAdvancedFilters"><span id="mobileFilterLabel">Daugiau filtrų</span><span id="mobileFilterCount" hidden></span><span class="filter-chevron" aria-hidden="true"></span></button></div>
 
 <main class="catalog-loading">
 
@@ -266,7 +301,7 @@ document.addEventListener("DOMContentLoaded",init);
 
 <details class="shops" id="shopFilter"><summary id="shopSummary" data-i18n="Parduotuvės: visos">Parduotuvės: visos</summary>
 <div class="shop-popup"><label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span id="allShopsLabel" data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
-<div id="shopOptions"></div></div></details></div>
+<div id="shopOptions"></div></div></details><div id="mobileAdvancedFilters" hidden><div id="mobileCategoryOptions"></div></div></div>
 <div class="viewbar"><p id="count"></p><p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p></div>
 <section id="stockPanel" class="stock-panel" hidden></section><div class="catalog-layout" id="catalogLayout" aria-busy="true"><div class="catalog-content"><div id="results"></div>
 <button id="more" style="width:100%;margin:12px 0" hidden data-i18n="Rodyti daugiau">Rodyti daugiau</button></div><aside class="weekly-top" id="weeklyTop" hidden><h2 data-i18n="Savaitės TOP 3">Savaitės TOP 3</h2><p class="weekly-top-note" data-i18n="Redakcijos atranka">Redakcijos atranka</p><div class="top-items" id="topItems"></div></aside></div>
@@ -386,7 +421,8 @@ return u.protocol==="https:"?safe(u.href):"";
 }
 
 function activate(button){
-button.parentElement.querySelectorAll("button")
+const buttons=button.closest("#typeNav,#mobileCategoryOptions")?document.querySelectorAll("#typeNav button,#mobileCategoryOptions button"):button.parentElement.querySelectorAll("button");
+buttons
 .forEach(b=>b.classList.remove("active"));
 button.classList.add("active");
 }
@@ -415,6 +451,7 @@ if(value==="anonsai"&&category!==value){favoritesOnly=false;updateFavorites();cl
 if(value==="publishers"&&category!==value){favoritesOnly=false;updateFavorites();}
 category=value;
 activate(button);
+if(button.closest("#mobileCategoryOptions")){setMobileFiltersOpen(false);document.getElementById("mobileFilterToggle").focus({preventScroll:true});}
 render();
 }
 
@@ -581,6 +618,7 @@ function render(){
 renderWeeklyTop();
 const publishers=publisherMode();
 if(shopFilterIsPublisher!==publishers)updateShops();
+updateMobileFilterIndicator();
 if(stockMode){renderStock();return;}
 document.getElementById("stockPanel").hidden=true;document.getElementById("results").hidden=false;document.getElementById("stockButton").classList.remove("active");
 const q=normalizeSearch(document.getElementById("search").value);
@@ -845,7 +883,54 @@ if(r)vhAlbumEvent("shop_click",r);
 else window.vhTrack("shop_click",{shop_name:url.hostname.slice(0,100)});
 },true);
 Object.assign(translations,{"Išvalyti paiešką":"Clear search"," | Sena.lt duomenys neatnaujinti":" | Sena.lt data not refreshed","Labai gera":"Very good","Gera":"Good","Patenkinama":"Acceptable","Prasta":"Poor","Nauja":"New"});
+
+Object.assign(translations,{"Radiniai":"Finds","Daugiau filtrų":"More filters"});
+const mobileFilterMedia=window.matchMedia("(max-width:600px)");
+const mobileFilterToggle=document.getElementById("mobileFilterToggle");
+const mobileAdvancedFilters=document.getElementById("mobileAdvancedFilters");
+const mobileCategoryOptions=document.getElementById("mobileCategoryOptions");
+const desktopTypeNav=document.getElementById("typeNav");
+const movableCategoryButtons=[...desktopTypeNav.querySelectorAll(".secondary-type")];
+const desktopSearchbar=document.querySelector(".searchbar");
+const movableFilterRow=desktopSearchbar.querySelector(".filters");
+const movableShopFilter=document.getElementById("shopFilter");
+function setMobileFiltersOpen(open){
+  const show=!!open&&mobileFilterMedia.matches;
+  mobileAdvancedFilters.hidden=!show;
+  mobileFilterToggle.setAttribute("aria-expanded",String(show));
+  if(!show){
+    document.getElementById("sortFilter").open=false;
+    movableShopFilter.open=false;
+  }
+}
+function updateMobileFilterIndicator(){
+  const choice=movableCategoryButtons.find(b=>b.classList.contains("active"));
+  const extra=Number(document.getElementById("maxprice").value!=="")
+    +Number(document.querySelector('input[name="catalogSort"]:checked')?.value!=="recent")
+    +Number(document.getElementById("allShops").indeterminate||!document.getElementById("allShops").checked);
+  document.getElementById("mobileFilterLabel").textContent=choice?t(choice.dataset.i18n):t("Daugiau filtrų");
+  const count=document.getElementById("mobileFilterCount");
+  count.textContent=String(extra);count.hidden=extra===0;
+  mobileFilterToggle.classList.toggle("has-filters",!!choice||extra>0);
+  mobileFilterToggle.setAttribute("aria-label",t("Daugiau filtrų")+(choice?": "+t(choice.dataset.i18n):"")+(extra?" ("+extra+")":""));
+}
+function layoutMobileFilters(){
+  setMobileFiltersOpen(false);
+  if(mobileFilterMedia.matches){
+    mobileCategoryOptions.append(...movableCategoryButtons);
+    mobileAdvancedFilters.append(movableFilterRow,movableShopFilter);
+  }else{
+    desktopTypeNav.append(...movableCategoryButtons);
+    desktopSearchbar.insertBefore(movableFilterRow,mobileAdvancedFilters);
+    desktopSearchbar.insertBefore(movableShopFilter,mobileAdvancedFilters);
+  }
+  updateMobileFilterIndicator();
+}
+mobileFilterToggle.addEventListener("click",()=>setMobileFiltersOpen(mobileAdvancedFilters.hidden));
+mobileFilterMedia.addEventListener("change",layoutMobileFilters);
+
 applyLanguage();
+layoutMobileFilters();
 updateSearchClear();
 applyView();
 updateFavorites();
