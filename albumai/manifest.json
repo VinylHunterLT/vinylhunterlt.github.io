@@ -378,9 +378,23 @@
     "artist_path": "/atlikejai/andrius-mamontovas-8f5ef7c2fcf6/",
     "kind": "album"
   },
+  "/albumai/andrius-mamontovas-geriausios-dainos-i-dalis-3e62f108485c/": {
+    "active": true,
+    "album": "GERIAUSIOS DAINOS. I DALIS",
+    "artist": "Andrius Mamontovas",
+    "artist_path": "/atlikejai/andrius-mamontovas-8f5ef7c2fcf6/",
+    "kind": "album"
+  },
   "/albumai/andrius-mamontovas-mono-arba-stereo-2bca35d2a583/": {
     "active": true,
-    "album": "Mono Arba Stereo",
+    "album": "Mono arba stereo",
+    "artist": "Andrius Mamontovas",
+    "artist_path": "/atlikejai/andrius-mamontovas-8f5ef7c2fcf6/",
+    "kind": "album"
+  },
+  "/albumai/andrius-mamontovas-o-meile-19dad6d82c41/": {
+    "active": true,
+    "album": "O, Meile",
     "artist": "Andrius Mamontovas",
     "artist_path": "/atlikejai/andrius-mamontovas-8f5ef7c2fcf6/",
     "kind": "album"
@@ -402,6 +416,13 @@
   "/albumai/andrius-mamontovas-perlai-ir-sakuros-pirmas-leidimas-su-parasu-6077f23f62a5/": {
     "active": true,
     "album": "Perlai Ir Sakuros (pirmas leidimas SU PARAŠU)",
+    "artist": "Andrius Mamontovas",
+    "artist_path": "/atlikejai/andrius-mamontovas-8f5ef7c2fcf6/",
+    "kind": "album"
+  },
+  "/albumai/andrius-mamontovas-perlai-ir-sakuros-rozinis-leidimas-19ef9d999860/": {
+    "active": true,
+    "album": "Perlai ir Sakuros – rožinis leidimas",
     "artist": "Andrius Mamontovas",
     "artist_path": "/atlikejai/andrius-mamontovas-8f5ef7c2fcf6/",
     "kind": "album"
@@ -2032,7 +2053,7 @@
     "kind": "album"
   },
   "/albumai/diktatura-lietuvai-07b168c339cb/": {
-    "active": true,
+    "active": false,
     "album": "LIETUVAI LP",
     "artist": "DIKTATŪRA",
     "artist_path": "/atlikejai/diktatura-54672c96dd0e/",
@@ -2127,6 +2148,13 @@
     "album": "FILOTOPIJA 1LP",
     "artist": "DOMINYKAS NORKUS",
     "artist_path": "/atlikejai/dominykas-norkus-c522221de802/",
+    "kind": "album"
+  },
+  "/albumai/donatas-montvydas-1987-9591318c0a2b/": {
+    "active": true,
+    "album": "1987",
+    "artist": "Donatas Montvydas",
+    "artist_path": "/atlikejai/donatas-montvydas-fdd4b3614bad/",
     "kind": "album"
   },
   "/albumai/donatas-petreikis-another-spirit-2b9dbcee8d05/": {
@@ -2430,9 +2458,16 @@
     "artist_path": "/atlikejai/eugenijus-svarcas-e7f2ba0d55fd/",
     "kind": "album"
   },
+  "/albumai/evgenya-redko-deives-4cfabdd3b9f4/": {
+    "active": true,
+    "album": "DEIVĖS",
+    "artist": "Evgenya Redko",
+    "artist_path": "/atlikejai/evgenya-redko-504f7196ba0c/",
+    "kind": "album"
+  },
   "/albumai/evgenya-redko-planeta-fa1d0065a79e/": {
     "active": true,
-    "album": "„Planeta“",
+    "album": "PLANETA",
     "artist": "Evgenya Redko",
     "artist_path": "/atlikejai/evgenya-redko-504f7196ba0c/",
     "kind": "album"
@@ -2573,7 +2608,7 @@
   "/albumai/freaks-on-floor-waves-9b95653721fb/": {
     "active": true,
     "album": "WAVES",
-    "artist": "FREAKS ON FLOOR",
+    "artist": "Freaks on Floor",
     "artist_path": "/atlikejai/freaks-on-floor-3a05bc7febea/",
     "kind": "album"
   },
@@ -3835,7 +3870,7 @@
   },
   "/albumai/justinas-jarutis-debesimis-braidyti-9b4d4dccbd20/": {
     "active": true,
-    "album": "Debesimis Braidyti",
+    "album": "DEBESIMIS BRAIDYTI",
     "artist": "Justinas Jarutis",
     "artist_path": "/atlikejai/justinas-jarutis-c430e5d10293/",
     "kind": "album"
@@ -3849,7 +3884,7 @@
   },
   "/albumai/justinas-jarutis-greatest-hits-kitos-liudnos-dainos-f7c5dea2480a/": {
     "active": true,
-    "album": "Greatest Hits & Kitos Liūdnos Dainos",
+    "album": "GREATEST HITS & KITOS LIŪDNOS DAINOS",
     "artist": "Justinas Jarutis",
     "artist_path": "/atlikejai/justinas-jarutis-c430e5d10293/",
     "kind": "album"
@@ -3877,7 +3912,7 @@
   },
   "/albumai/justinas-jarutis-taves-manes-saves-6ae4844f559c/": {
     "active": true,
-    "album": "Tavęs, Manęs , Savęs",
+    "album": "Tavęs Manęs Savęs",
     "artist": "Justinas Jarutis",
     "artist_path": "/atlikejai/justinas-jarutis-c430e5d10293/",
     "kind": "album"
@@ -4057,10 +4092,24 @@
     "artist_path": "/atlikejai/kazimieras-liksa-ir-kamerinis-orkestras-090b5d06823b/",
     "kind": "album"
   },
+  "/albumai/kazimieras-liksa-kazimieras-liksa-ir-kamerinis-orkestras-lukiskiu-kalejimas-2-0-d0cd44aa8d37/": {
+    "active": true,
+    "album": "Kazimieras Likša ir kamerinis orkestras Lukiškių kalėjimas 2.0 Vinilas",
+    "artist": "Kazimieras Likša",
+    "artist_path": "/atlikejai/kazimieras-liksa-28b95a511681/",
+    "kind": "album"
+  },
   "/albumai/kazimieras-liksa-metamorfozes-08079870bcb3/": {
     "active": true,
     "album": "METAMORFOZĖS",
     "artist": "KAZIMIERAS LIKŠA",
+    "artist_path": "/atlikejai/kazimieras-liksa-28b95a511681/",
+    "kind": "album"
+  },
+  "/albumai/kazimieras-liksa-tavo-mylimiausia-daina-5631ac23c507/": {
+    "active": true,
+    "album": "Tavo Mylimiausia Daina Vinilas",
+    "artist": "Kazimieras Likša",
     "artist_path": "/atlikejai/kazimieras-liksa-28b95a511681/",
     "kind": "album"
   },
@@ -4303,7 +4352,7 @@
     "kind": "album"
   },
   "/albumai/kostas-kubilinskas-molio-motiejukas-58c83be923dc/": {
-    "active": false,
+    "active": true,
     "album": "Molio Motiejukas",
     "artist": "Kostas Kubilinskas",
     "artist_path": "/atlikejai/kostas-kubilinskas-fb1329a7225a/",
@@ -6095,7 +6144,7 @@
     "kind": "album"
   },
   "/albumai/polifonija-xvi-amziaus-lietuvos-muzika-lithuanian-music-of-the-xvi-th-century-112dd04fed77/": {
-    "active": true,
+    "active": false,
     "album": "XVI Amžiaus Lietuvos Muzika = Lithuanian Music Of The XVI th Century",
     "artist": "Polifonija",
     "artist_path": "/atlikejai/polifonija-ad3516f06923/",
@@ -7494,6 +7543,13 @@
     "artist_path": "/atlikejai/the-roop-dfe577374b65/",
     "kind": "album"
   },
+  "/albumai/the-roop-momentum-signed-copy-56150de201f2/": {
+    "active": true,
+    "album": "Momentum LP - Signed Copy",
+    "artist": "THE ROOP",
+    "artist_path": "/atlikejai/the-roop-dfe577374b65/",
+    "kind": "album"
+  },
   "/albumai/the-vilnius-string-quartet-quartet-no-2-for-two-violins-viola-and-cello-quartet-no-1-for-two-violins-3034e544939f/": {
     "active": true,
     "album": "Quartet No. 2 For Two Violins, Viola And Cello / Quartet No. 1 For Two Violins, Viola And Cello",
@@ -8349,6 +8405,13 @@
     "artist_path": "/atlikejai/vytautas-jurgutis-9d84404b1284/",
     "kind": "album"
   },
+  "/albumai/vytautas-kernagis-baltas-paukstis-2025-1de589bf071c/": {
+    "active": true,
+    "album": "„Baltas paukštis” 2025 / 2LP",
+    "artist": "Vytautas Kernagis",
+    "artist_path": "/atlikejai/vytautas-kernagis-8335e61d7250/",
+    "kind": "album"
+  },
   "/albumai/vytautas-kernagis-dainos-teatras-39a0c85564b5/": {
     "active": true,
     "album": "Dainos teatras (4 LP) BOX",
@@ -8381,8 +8444,8 @@
   },
   "/albumai/vytautas-kernagis-jubiliejinis-rinkinys-dainos-teatras-fotoalbumas-019613e0bb86/": {
     "active": true,
-    "album": "JUBILIEJINIS RINKINYS „DAINOS TEATRAS” + FOTOALBUMAS 4 LP BOX",
-    "artist": "VYTAUTAS KERNAGIS",
+    "album": "Jubiliejinis rinkinys „Dainos teatras” 4 LP + fotoalbumas",
+    "artist": "Vytautas Kernagis",
     "artist_path": "/atlikejai/vytautas-kernagis-8335e61d7250/",
     "kind": "album"
   },
@@ -8525,6 +8588,13 @@
     "album": "Ū-Žas",
     "artist": "ŽAS",
     "artist_path": "/atlikejai/zas-693c278188ea/",
+    "kind": "album"
+  },
+  "/albumai/zemaitukai-dvigubas-zemaitukai-149b9f0d1fe2/": {
+    "active": true,
+    "album": "Dvigubas vinilas „ŽEMAITUKAI“",
+    "artist": "Žemaitukai",
+    "artist_path": "/atlikejai/zemaitukai-4be57056519c/",
     "kind": "album"
   },
   "/albumai/zemyna-ir-donis-gimimo-ir-mirties-ea6cdb0846e0/": {
@@ -9255,7 +9325,7 @@
     "kind": "artist"
   },
   "/atlikejai/diktatura-54672c96dd0e/": {
-    "active": true,
+    "active": false,
     "artist": "DIKTATŪRA",
     "kind": "artist"
   },
@@ -9297,6 +9367,11 @@
   "/atlikejai/dominykas-norkus-c522221de802/": {
     "active": true,
     "artist": "DOMINYKAS NORKUS",
+    "kind": "artist"
+  },
+  "/atlikejai/donatas-montvydas-fdd4b3614bad/": {
+    "active": true,
+    "artist": "Donatas Montvydas",
     "kind": "artist"
   },
   "/atlikejai/donatas-petreikis-2c91d636ba57/": {
@@ -10185,7 +10260,7 @@
     "kind": "artist"
   },
   "/atlikejai/kostas-kubilinskas-fb1329a7225a/": {
-    "active": false,
+    "active": true,
     "artist": "Kostas Kubilinskas",
     "kind": "artist"
   },
@@ -10995,7 +11070,7 @@
     "kind": "artist"
   },
   "/atlikejai/polifonija-ad3516f06923/": {
-    "active": true,
+    "active": false,
     "artist": "Polifonija",
     "kind": "artist"
   },
@@ -12036,7 +12111,7 @@
   },
   "/atlikejai/vytautas-kernagis-8335e61d7250/": {
     "active": true,
-    "artist": "VYTAUTAS KERNAGIS",
+    "artist": "Vytautas Kernagis",
     "kind": "artist"
   },
   "/atlikejai/vytautas-kernagis-dainos-teatras-0c6e69a7a2a7/": {
@@ -12102,6 +12177,11 @@
   "/atlikejai/zas-693c278188ea/": {
     "active": true,
     "artist": "ŽAS",
+    "kind": "artist"
+  },
+  "/atlikejai/zemaitukai-4be57056519c/": {
+    "active": true,
+    "artist": "Žemaitukai",
     "kind": "artist"
   },
   "/atlikejai/zemyna-ir-donis-c9b6aaf01f4d/": {
