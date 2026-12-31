@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-30T23:45:23.870457+00:00",
-  "last_attempt": "2026-12-30T22:55:28.479330+00:00",
-  "total_records": 2140,
-  "new_records": 0,
+  "last_check": "2026-12-31T23:37:16.447028+00:00",
+  "last_attempt": "2026-12-31T22:47:26.593859+00:00",
+  "total_records": 2139,
+  "new_records": 3,
   "discounted_records": 0,
   "records": [
     {
@@ -27726,28 +27726,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:32757",
-      "artist": "Bad Boys Blue",
-      "album": "Game Of Love (Reissue Collector’s Edition White Vinyl) (LP)",
-      "price": "41.65 €",
-      "price_value": 41.65,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2024",
-      "record_label": "Maschina – LPMSCN328W",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/bad-boys-blue-game-of-love-reissue-collectors-edition-white-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/07/bad-boys-blue-game-of-love-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:32775",
       "artist": "Freedom’s Children",
       "album": "Galactic Vibes (Reissue Limited Edition Remastered) (LP)",
@@ -33864,28 +33842,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:35970",
-      "artist": "Frank Sinatra",
-      "album": "Around The World With Frank (Reissue Lucky Dip Eco Marble Vinyl) [Jazz] (LP)",
-      "price": "22.95 €",
-      "price_value": 22.95,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2025",
-      "record_label": "Marathon Media – 02067-LP-CV",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/frank-sinatra-around-the-world-with-frank-reissue-lucky-dip-eco-marble-vinyl-jazz-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/12/frank-sinatra-around-the-world-with-frank-lucky-dip-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:35980",
       "artist": "New Inspiration",
       "album": "New Inspiration (Reissue Limited Edition) (LP)",
@@ -34803,28 +34759,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/robin-gibb-how-old-are-you-reissue-limited-numbered-edition-crystal-splatter-vinyl-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2026/01/robin-gibb-how-old-are-you-clear-splatter-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:36599",
-      "artist": "Dirkschneider & The Old Gang",
-      "album": "Babylon (Gold Opaque Vinyl) (2LP)",
-      "price": "39.10 €",
-      "price_value": 39.1,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2025",
-      "record_label": "Reigning Phoenix Music – 1.0222, 1.0222.101.01",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/dirkschneider-the-old-gang-babylon-gold-opaque-vinyl-2lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/01/dirkschneider-and-the-old-gang-babylon-gold-opaque-1.webp",
       "lpmanija_categories": [
         "33"
       ],
@@ -41806,28 +41740,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:40359",
-      "artist": "Army Of Lovers",
-      "album": "Sexodus (Collector’s Edition Red Vinyl) (LP)",
-      "price": "44.20 €",
-      "price_value": 44.2,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2024",
-      "record_label": "Maschina – LPMSCN274R",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/army-of-lovers-sexodus-collectors-edition-red-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/08/army-of-lovers-sexodus-red-1.webp",
-      "lpmanija_categories": [
-        "33"
-      ],
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:40366",
       "artist": "Captain Jack",
       "album": "Operation Dance (Reissue Remastered Limited Edition) (LP)",
@@ -47083,6 +46995,72 @@
         "33"
       ],
       "first_seen": "2026-12-19T08:00:55.864253+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42969",
+      "artist": "Baltic Balkan",
+      "album": "Drumbacelė (Grey Marbled Vinyl) (EP)",
+      "price": "38.25 €",
+      "price_value": 38.25,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2025",
+      "record_label": "Muzikos Herojai, Baltic Balkan – none",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/baltic-balkan-drumbacele-grey-marbled-vinyl-ep/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/baltic-balkan-drumbacele-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-31T22:47:26.593859+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42974",
+      "artist": "Cirith Ungol",
+      "album": "All The Shadows (LP)",
+      "price": "34.00 €",
+      "price_value": 34.0,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "No Remorse Records – 0723803981986",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/cirith-ungol-all-the-shadows-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/cirith-ungol-all-the-shadows-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-31T22:47:26.593859+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42979",
+      "artist": "Def Dames Dope",
+      "album": "It’s A Girl: The Album (Limited Edition) (LP)",
+      "price": "39.10 €",
+      "price_value": 39.1,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2025",
+      "record_label": "Maschina Records – LPMSCN364",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/def-dames-dope-its-a-girl-the-album-limited-edition-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/def-dames-dope-its-a-girl-the-album-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2026-12-31T22:47:26.593859+00:00",
       "previous_price": null
     }
   ],
@@ -60346,22 +60324,40 @@
       "price": "34.00 €",
       "previous_price": null,
       "price_changes": []
+    },
+    "LPManija:42969": {
+      "first_seen": "2026-12-31T22:47:26.593859+00:00",
+      "price": "38.25 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42974": {
+      "first_seen": "2026-12-31T22:47:26.593859+00:00",
+      "price": "34.00 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42979": {
+      "first_seen": "2026-12-31T22:47:26.593859+00:00",
+      "price": "39.10 €",
+      "previous_price": null,
+      "price_changes": []
     }
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-30T22:55:28.508129+00:00",
-      "last_success": "2026-12-30T23:41:19.618728+00:00",
-      "count": 2110,
+      "last_attempt": "2026-12-31T22:47:26.642795+00:00",
+      "last_success": "2026-12-31T23:33:12.203754+00:00",
+      "count": 2109,
       "failures": 0,
-      "day": "2026-12-31"
+      "day": "2027-01-01"
     },
     "31": {
-      "last_attempt": "2026-12-30T23:41:19.618765+00:00",
-      "last_success": "2026-12-30T23:45:23.868415+00:00",
+      "last_attempt": "2026-12-31T23:33:12.203781+00:00",
+      "last_success": "2026-12-31T23:37:16.441675+00:00",
       "count": 30,
       "failures": 0,
-      "day": "2026-12-31"
+      "day": "2027-01-01"
     }
   },
   "errors": []
