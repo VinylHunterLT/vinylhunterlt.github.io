@@ -1,0 +1,16 @@
+name: Refresh catalogue after Mamontovas integration
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/refresh-mamontovas.yml']
+permissions:
+  contents: write
+jobs:
+  refresh:
+    uses: ./.github/workflows/free-hunter.yml
+    with:
+      task: catalogue
+      force: true
+      publish: true
+    secrets:
+      ENGINE_READ_TOKEN: ${{ secrets.ENGINE_READ_TOKEN }}
