@@ -1591,7 +1591,7 @@
     "kind": "album"
   },
   "/albumai/butkute-dzordana-dzordana-14dcb19affef/": {
-    "active": true,
+    "active": false,
     "album": "DŽORDANA LP",
     "artist": "BUTKUTĖ DŽORDANA",
     "artist_path": "/atlikejai/butkute-dzordana-b2448bdbadac/",
@@ -4891,7 +4891,7 @@
     "kind": "album"
   },
   "/albumai/lukas-pilkauskas-ciao-ciao-404b43ffc654/": {
-    "active": true,
+    "active": false,
     "album": "CIAO CIAO",
     "artist": "LUKAS PILKAUSKAS",
     "artist_path": "/atlikejai/lukas-pilkauskas-d9a67038e179/",
@@ -9085,7 +9085,7 @@
     "kind": "artist"
   },
   "/atlikejai/butkute-dzordana-b2448bdbadac/": {
-    "active": true,
+    "active": false,
     "artist": "BUTKUTĖ DŽORDANA",
     "kind": "artist"
   },
@@ -10475,7 +10475,7 @@
     "kind": "artist"
   },
   "/atlikejai/lukas-pilkauskas-d9a67038e179/": {
-    "active": true,
+    "active": false,
     "artist": "LUKAS PILKAUSKAS",
     "kind": "artist"
   },
