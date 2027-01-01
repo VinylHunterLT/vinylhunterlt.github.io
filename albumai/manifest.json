@@ -1043,6 +1043,13 @@
     "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
     "kind": "album"
   },
+  "/albumai/atlikejas-nepatikslintas-stadium-arcadium-canary-yellow-apple-red-edition-e844a44893cc/": {
+    "active": true,
+    "album": "Stadium Arcadium (Canary Yellow & Apple Red Vinyl Edition) 4LP Box",
+    "artist": "Atlikėjas nepatikslintas",
+    "artist_path": "/atlikejai/atlikejas-nepatikslintas-b0d191e8428b/",
+    "kind": "album"
+  },
   "/albumai/atlikejas-nepatikslintas-techno-pop-12-inches-x-12-songs-1904f394834c/": {
     "active": true,
     "album": "Techno Pop 12 Inches X 12 Songs 2LP",
@@ -1305,6 +1312,13 @@
   "/albumai/baltic-balkan-drumbacele-f5baceeacf78/": {
     "active": true,
     "album": "LP „DRUMBACELĖ“",
+    "artist": "Baltic Balkan",
+    "artist_path": "/atlikejai/baltic-balkan-10a959890269/",
+    "kind": "album"
+  },
+  "/albumai/baltic-balkan-drumbacele-grey-marbled-ep-d8550da3fee6/": {
+    "active": true,
+    "album": "Drumbacelė (Grey Marbled Vinyl) (EP)",
     "artist": "Baltic Balkan",
     "artist_path": "/atlikejai/baltic-balkan-10a959890269/",
     "kind": "album"
@@ -4821,7 +4835,7 @@
     "kind": "album"
   },
   "/albumai/lithuanian-hip-hop-3b06aa82d75c/": {
-    "active": true,
+    "active": false,
     "album": "HOP LP",
     "artist": "LITHUANIAN HIP",
     "artist_path": "/atlikejai/lithuanian-hip-afa5b589fc6e/",
@@ -10480,7 +10494,7 @@
     "kind": "artist"
   },
   "/atlikejai/lithuanian-hip-afa5b589fc6e/": {
-    "active": true,
+    "active": false,
     "artist": "LITHUANIAN HIP",
     "kind": "artist"
   },
