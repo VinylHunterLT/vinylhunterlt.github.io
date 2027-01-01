@@ -62264,7 +62264,7 @@
   },
   "Vinyloteka:75261": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
-    "price": "20.00 €",
+    "price": "22.00 €",
     "country_group": "foreign"
   },
   "Vinyloteka:75239": {
@@ -112570,7 +112570,7 @@
   },
   "iMuzika:97377": {
     "first_seen": "2026-12-14T22:01:06.269047+00:00",
-    "price": "15.00 €",
+    "price": "18.00 €",
     "country_group": "foreign"
   },
   "iMuzika:66521": {
@@ -120656,7 +120656,7 @@
   },
   "Muzika1.lt:1018": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "24.49 €",
+    "price": "38.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:1185": {
@@ -121831,7 +121831,7 @@
   },
   "Muzika1.lt:2770": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "19.99 €",
+    "price": "16.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:2846": {
@@ -122591,7 +122591,7 @@
   },
   "Muzika1.lt:3293": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "37.99 €",
+    "price": "41.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:3428": {
@@ -123511,7 +123511,7 @@
   },
   "Muzika1.lt:773": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "31.49 €",
+    "price": "36.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:803": {
@@ -123911,7 +123911,7 @@
   },
   "Muzika1.lt:3402": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "58.49 €",
+    "price": "61.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:3958": {
@@ -125431,7 +125431,7 @@
   },
   "Muzika1.lt:3340": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "32.99 €",
+    "price": "35.49 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:3385": {
@@ -131301,7 +131301,7 @@
   },
   "Muzika1.lt:1142": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "31.49 €",
+    "price": "36.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:943": {
@@ -131331,7 +131331,7 @@
   },
   "Muzika1.lt:8912": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "32.99 €",
+    "price": "36.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:3613": {
@@ -131811,7 +131811,7 @@
   },
   "Muzika1.lt:3411": {
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
-    "price": "37.49 €",
+    "price": "18.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:1261": {
@@ -135051,7 +135051,7 @@
   },
   "Muzika1.lt:6192": {
     "first_seen": "2026-12-21T22:01:19.793724+00:00",
-    "price": "41.49 €",
+    "price": "44.99 €",
     "country_group": "foreign"
   },
   "Muzika1.lt:6885": {
@@ -159123,5 +159123,60 @@
     "first_seen": "2027-01-01T17:59:56.789759+00:00",
     "price": "20.00 €",
     "country_group": "lt"
+  },
+  "Vinilo zona:32336": {
+    "first_seen": "2027-01-01T22:01:14.005205+00:00",
+    "price": "28.00 €",
+    "country_group": "foreign"
+  },
+  "iMuzika:98558": {
+    "first_seen": "2027-01-01T22:01:14.005205+00:00",
+    "price": "79.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:139047": {
+    "first_seen": "2027-01-01T22:01:14.005205+00:00",
+    "price": "79.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:139042": {
+    "first_seen": "2027-01-01T22:01:14.005205+00:00",
+    "price": "89.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:139037": {
+    "first_seen": "2027-01-01T22:01:14.005205+00:00",
+    "price": "99.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:139034": {
+    "first_seen": "2027-01-01T22:01:14.005205+00:00",
+    "price": "59.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:139023": {
+    "first_seen": "2027-01-01T22:01:14.005205+00:00",
+    "price": "12.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:139015": {
+    "first_seen": "2027-01-01T22:01:14.005205+00:00",
+    "price": "10.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:139005": {
+    "first_seen": "2027-01-01T22:01:14.005205+00:00",
+    "price": "16.00 €",
+    "country_group": "foreign"
+  },
+  "Vinyloteka:77055": {
+    "first_seen": "2027-01-01T22:01:14.005205+00:00",
+    "price": "39.00 €",
+    "country_group": "lt"
+  },
+  "Muzika1.lt:2830": {
+    "first_seen": "2027-01-01T22:01:14.005205+00:00",
+    "price": "53.49 €",
+    "country_group": "foreign"
   }
 }
