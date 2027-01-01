@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-31T23:37:16.447028+00:00",
-  "last_attempt": "2026-12-31T22:47:26.593859+00:00",
-  "total_records": 2139,
-  "new_records": 3,
+  "last_check": "2027-01-01T23:42:31.882336+00:00",
+  "last_attempt": "2027-01-01T22:52:38.752730+00:00",
+  "total_records": 2141,
+  "new_records": 2,
   "discounted_records": 0,
   "records": [
     {
@@ -47062,6 +47062,50 @@
       ],
       "first_seen": "2026-12-31T22:47:26.593859+00:00",
       "previous_price": null
+    },
+    {
+      "id": "LPManija:42990",
+      "artist": "Eagles",
+      "album": "One Of Those Nights: Volume III (Magenta Transparent Marble Vinyl) (LP)",
+      "price": "20.40 €",
+      "price_value": 20.4,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Second Records – SRFM0065ME",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/eagles-one-of-those-nights-volume-iii-magenta-transparent-marble-vinyl-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2027/01/eagles-one-of-those-nights-vol-iii-magenta-marble-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2027-01-01T22:52:38.752730+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42996",
+      "artist": "Pink Floyd",
+      "album": "Animals In Cleveland Volume Two (Unofficial) (2LP)",
+      "price": "38.25 €",
+      "price_value": 38.25,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Parachute Recording Company – PARA672LP",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/pink-floyd-animals-in-cleveland-volume-two-unofficial-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2027/01/pink-floyd-animals-in-cleveland-volume-two-1.webp",
+      "lpmanija_categories": [
+        "33"
+      ],
+      "first_seen": "2027-01-01T22:52:38.752730+00:00",
+      "previous_price": null
     }
   ],
   "history": {
@@ -60342,22 +60386,34 @@
       "price": "39.10 €",
       "previous_price": null,
       "price_changes": []
+    },
+    "LPManija:42990": {
+      "first_seen": "2027-01-01T22:52:38.752730+00:00",
+      "price": "20.40 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42996": {
+      "first_seen": "2027-01-01T22:52:38.752730+00:00",
+      "price": "38.25 €",
+      "previous_price": null,
+      "price_changes": []
     }
   },
   "category_status": {
     "33": {
-      "last_attempt": "2026-12-31T22:47:26.642795+00:00",
-      "last_success": "2026-12-31T23:33:12.203754+00:00",
-      "count": 2109,
+      "last_attempt": "2027-01-01T22:52:38.781046+00:00",
+      "last_success": "2027-01-01T23:38:28.449868+00:00",
+      "count": 2111,
       "failures": 0,
-      "day": "2027-01-01"
+      "day": "2027-01-02"
     },
     "31": {
-      "last_attempt": "2026-12-31T23:33:12.203781+00:00",
-      "last_success": "2026-12-31T23:37:16.441675+00:00",
+      "last_attempt": "2027-01-01T23:38:28.449900+00:00",
+      "last_success": "2027-01-01T23:42:31.880341+00:00",
       "count": 30,
       "failures": 0,
-      "day": "2027-01-01"
+      "day": "2027-01-02"
     }
   },
   "errors": []
