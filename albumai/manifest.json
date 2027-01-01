@@ -498,7 +498,7 @@
     "kind": "album"
   },
   "/albumai/antikvariniai-kaspirovskio-dantys-dantu-plokstele-2017-2021-630bd613380b/": {
-    "active": true,
+    "active": false,
     "album": "„Dantų plokštelė“ LP, 2017/2021",
     "artist": "Antikvariniai Kašpirovskio dantys",
     "artist_path": "/atlikejai/antikvariniai-kaspirovskio-dantys-006e4aacfbb3/",
@@ -5023,6 +5023,13 @@
     "artist_path": "/atlikejai/m-k-ciurlionis-9f7aafec92ca/",
     "kind": "album"
   },
+  "/albumai/m-k-ciurlionis-kuriniai-styginiam-kvartetui-vilniaus-kvartetas-ed1d2ea09ed7/": {
+    "active": true,
+    "album": "Kūriniai styginiam kvartetui (Vilniaus kvartetas)",
+    "artist": "M. K. Čiurlionis",
+    "artist_path": "/atlikejai/m-k-ciurlionis-9f7aafec92ca/",
+    "kind": "album"
+  },
   "/albumai/m-k-ciurlionis-kvartetas-c-moll-lietuviu-liaudies-dainos-3b957cb83a5c/": {
     "active": true,
     "album": "Kvartetas C-Moll / Lietuvių Liaudies Dainos",
@@ -6207,7 +6214,7 @@
     "kind": "album"
   },
   "/albumai/praurime-ragas-yra-salis-lithuanian-songs-and-arias-45f3c8be3fe0/": {
-    "active": true,
+    "active": false,
     "album": "YRA ŠALIS - LITHUANIAN SONGS AND ARIAS 1LP",
     "artist": "PRAURIMĖ RAGAS",
     "artist_path": "/atlikejai/praurime-ragas-ddff923cdd15/",
@@ -11114,7 +11121,7 @@
     "kind": "artist"
   },
   "/atlikejai/praurime-ragas-ddff923cdd15/": {
-    "active": true,
+    "active": false,
     "artist": "PRAURIMĖ RAGAS",
     "kind": "artist"
   },
