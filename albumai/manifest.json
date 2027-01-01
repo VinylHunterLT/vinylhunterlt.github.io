@@ -8091,7 +8091,7 @@
     "kind": "album"
   },
   "/albumai/viktorija-ir-vitrazas-viktorija-ir-vitrazas-96b2bcfdcdb0/": {
-    "active": true,
+    "active": false,
     "album": "VIKTORIJA IR VITRAŽAS 1LP",
     "artist": "VIKTORIJA IR VITRAŽAS",
     "artist_path": "/atlikejai/viktorija-ir-vitrazas-c65b9e848fed/",
@@ -11955,7 +11955,7 @@
   },
   "/atlikejai/viktorija-ir-vitrazas-c65b9e848fed/": {
     "active": true,
-    "artist": "VIKTORIJA IR VITRAŽAS",
+    "artist": "Viktorija ir Vitražas",
     "kind": "artist"
   },
   "/atlikejai/viktorija-ir-vitrazas-lp-481d5633e3c0/": {
