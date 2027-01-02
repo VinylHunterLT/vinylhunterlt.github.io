@@ -159178,5 +159178,10 @@
     "first_seen": "2027-01-01T22:01:14.005205+00:00",
     "price": "53.49 €",
     "country_group": "foreign"
+  },
+  "LPManija:43020": {
+    "first_seen": "2027-01-02T12:02:12.141100+00:00",
+    "price": "37.40 €",
+    "country_group": "lt"
   }
 }
