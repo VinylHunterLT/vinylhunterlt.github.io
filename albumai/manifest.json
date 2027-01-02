@@ -498,7 +498,7 @@
     "kind": "album"
   },
   "/albumai/antikvariniai-kaspirovskio-dantys-dantu-plokstele-2017-2021-630bd613380b/": {
-    "active": false,
+    "active": true,
     "album": "„Dantų plokštelė“ LP, 2017/2021",
     "artist": "Antikvariniai Kašpirovskio dantys",
     "artist_path": "/atlikejai/antikvariniai-kaspirovskio-dantys-006e4aacfbb3/",
